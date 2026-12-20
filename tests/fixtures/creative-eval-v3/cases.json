@@ -1,0 +1,4249 @@
+{
+  "brands": [
+    {
+      "brandId": "v1",
+      "category": "modular bike phone mount",
+      "market": "NL",
+      "locale": "nl-NL",
+      "voice": [
+        "dry Dutch humour",
+        "practical",
+        "direct",
+        "no-nonsense"
+      ],
+      "bannedPhrases": [
+        "game changer",
+        "must-have",
+        "next level"
+      ],
+      "productTerms": [
+        "Klikstuur mount",
+        "quarter-turn lock",
+        "handlebar clamp",
+        "magnetic adapter plate",
+        "rain cover sleeve"
+      ],
+      "benefits": [
+        "mount or remove the phone one-handed in under 3 seconds",
+        "phone stays put on cobblestones and tram tracks",
+        "fits handlebars from 22 to 35 mm without tools"
+      ],
+      "verifiedClaims": [
+        "tested on 500 km of Amsterdam cobblestones",
+        "fits handlebar diameters 22-35 mm",
+        "quarter-turn lock rated for 1.2 kg load",
+        "2-year warranty",
+        "tool-free installation"
+      ]
+    },
+    {
+      "brandId": "v2",
+      "category": "refillable deodorant",
+      "market": "FR",
+      "locale": "fr-FR",
+      "voice": [
+        "elegant",
+        "playful French wit",
+        "understated",
+        "eco-minded without preaching"
+      ],
+      "bannedPhrases": [
+        "detox",
+        "toxin-free",
+        "clean beauty",
+        "chemical-free"
+      ],
+      "productTerms": [
+        "Rechargé case",
+        "aluminium case",
+        "refill pod",
+        "twist-up base",
+        "compostable paper sleeve"
+      ],
+      "benefits": [
+        "the case lasts for years so you only buy refills",
+        "a refill swaps in about ten seconds with no mess",
+        "cuts plastic waste from your bathroom bin"
+      ],
+      "verifiedClaims": [
+        "case made of 100% recycled aluminium",
+        "refills packed in compostable paper",
+        "each refill lasts about 6 weeks with daily use",
+        "made in Grasse, France",
+        "vegan formula"
+      ]
+    },
+    {
+      "brandId": "v3",
+      "category": "kids' magnetic building tiles",
+      "market": "US",
+      "locale": "en-US",
+      "voice": [
+        "warm",
+        "parent-to-parent",
+        "playful",
+        "honest about chaos"
+      ],
+      "bannedPhrases": [
+        "educational genius",
+        "screen-free miracle",
+        "best toy ever"
+      ],
+      "productTerms": [
+        "Snapstack tiles",
+        "magnetic tiles",
+        "clear-color tiles",
+        "rivet-free edges",
+        "100-piece set",
+        "storage bin"
+      ],
+      "benefits": [
+        "kids build 3D shapes that actually hold together",
+        "tiles click together from any side so little hands don't get frustrated",
+        "cleanup is fast because everything snaps into one stack"
+      ],
+      "verifiedClaims": [
+        "tested to ASTM F963 toy safety standard",
+        "magnets ultrasonically sealed inside each tile",
+        "recommended for ages 3+",
+        "100-piece set includes storage bin"
+      ]
+    },
+    {
+      "brandId": "v4",
+      "category": "cast-iron skillet",
+      "market": "GB",
+      "locale": "en-GB",
+      "voice": [
+        "British understatement",
+        "warm",
+        "craft-proud",
+        "a bit cheeky"
+      ],
+      "bannedPhrases": [
+        "chef's kiss",
+        "foodie heaven",
+        "elevate your cooking"
+      ],
+      "productTerms": [
+        "Hearthforge skillet",
+        "26 cm cast-iron skillet",
+        "pre-seasoned surface",
+        "pour spouts",
+        "helper handle"
+      ],
+      "benefits": [
+        "sears steak with a proper crust",
+        "goes from hob to oven to table",
+        "gets better and more non-stick the more you cook with it"
+      ],
+      "verifiedClaims": [
+        "cast in Sheffield",
+        "pre-seasoned with flaxseed oil",
+        "works on induction, gas, electric and in the oven",
+        "lifetime guarantee"
+      ]
+    },
+    {
+      "brandId": "v5",
+      "category": "concert filter earplugs",
+      "market": "DE",
+      "locale": "de-DE",
+      "voice": [
+        "Berlin club culture",
+        "cool",
+        "matter-of-fact",
+        "low-key funny"
+      ],
+      "bannedPhrases": [
+        "crystal clear",
+        "hear the difference",
+        "game changer"
+      ],
+      "productTerms": [
+        "Leiser earplugs",
+        "filter earplugs",
+        "acoustic filter",
+        "silicone tips (S/M/L)",
+        "aluminium keychain case"
+      ],
+      "benefits": [
+        "music stays clear while the overall volume drops",
+        "you can still talk to friends at the bar",
+        "barely visible in the ear"
+      ],
+      "verifiedClaims": [
+        "reduces volume by up to 17 dB (SNR)",
+        "three tip sizes included",
+        "reusable and washable",
+        "aluminium keychain case included"
+      ]
+    }
+  ],
+  "history": {
+    "v1": [
+      "POV: your phone flew off on the Prinsengracht. Never again. Quarter-turn lock, click, ride. Link in bio.",
+      "Cobblestone test: 500 km of Amsterdam bricks and the phone didn't move. Klikstuur handlebar clamp.",
+      "Three seconds. That's how long it takes to click your phone on with one hand. Watch.",
+      "Rain? Slide on the rain cover sleeve and keep navigating. Dutch weather approved."
+    ],
+    "v2": [
+      "Plastic stick, meet your replacement. Rechargé aluminium case, refill in ten seconds. Link in bio.",
+      "Made in Grasse. Packed in paper. Rechargé refills, now in Fleur d'Oranger.",
+      "How long does a refill last? About six weeks. We counted.",
+      "Unboxing our recycled aluminium case: no plastic anywhere."
+    ],
+    "v3": [
+      "Unboxing the Snapstack 100-piece set: here's everything inside the bin.",
+      "Tiles + toy cars = a parking garage that took 4 minutes to build.",
+      "Window art with clear-color tiles. Sunlight does the rest."
+    ],
+    "v4": [
+      "Unboxing the Hearthforge: pre-seasoned with flaxseed oil, ready for the first fry-up.",
+      "Hob to oven to table: one pan, one less thing to wash up.",
+      "Cast in Sheffield. Meet the foundry where every Hearthforge is poured."
+    ],
+    "v5": [
+      "Techno sounds better at the right volume. Leiser filter earplugs.",
+      "What's in the box: three tip sizes and an aluminium keychain case.",
+      "Up to 17 dB quieter. Still every kick drum."
+    ]
+  },
+  "cases": [
+    {
+      "id": "d001",
+      "label": "bad",
+      "reasons": [
+        "no_benefit"
+      ],
+      "draft": {
+        "brandId": "v2",
+        "platform": "youtube_shorts",
+        "hook": "Aluminium. Paper. Grasse. Vegan.",
+        "script": "Aluminium. Paper. Grasse. Vegan. This is the twist-up base. This is the refill pod. The case is recycled aluminium. The sleeve is compostable paper. Made in Grasse. Vegan formula. Link below.",
+        "caption": "Specs, specs, specs.",
+        "cta": "Link below.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Four words flash over the case",
+            "onScreenText": "ALUMINIUM / PAPER / GRASSE / VEGAN",
+            "voiceover": "Aluminium. Paper. Grasse. Vegan."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Refill pod clicked into the twist-up base",
+            "onScreenText": "",
+            "voiceover": "This is the twist-up base. This is the refill pod."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8,
+            "purpose": "reveal",
+            "description": "Spec sheet overlay",
+            "onScreenText": "Recycled aluminium case · compostable paper sleeve",
+            "voiceover": "The case is recycled aluminium. The sleeve is compostable paper."
+          },
+          {
+            "startS": 8,
+            "endS": 11,
+            "purpose": "proof",
+            "description": "Factory sign in Grasse",
+            "onScreenText": "Made in Grasse · vegan",
+            "voiceover": "Made in Grasse. Vegan formula."
+          },
+          {
+            "startS": 11,
+            "endS": 13,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Link below",
+            "voiceover": "Link below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d002",
+      "label": "bad",
+      "reasons": [
+        "late_hook"
+      ],
+      "draft": {
+        "brandId": "v5",
+        "platform": "facebook_reels",
+        "hook": "Leiser. Designed in Berlin.",
+        "script": "Too loud? Plugs in. The volume drops, the music stays. Three tips, one case. Shop via the link.",
+        "caption": "A brand film from our studio.",
+        "cta": "Shop via the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 5,
+            "purpose": "context",
+            "description": "Slow pan across a minimal studio with the Leiser logo on the wall",
+            "onScreenText": "Leiser · Berlin",
+            "voiceover": ""
+          },
+          {
+            "startS": 5,
+            "endS": 6.5,
+            "purpose": "hook",
+            "description": "Sudden cut to a loud club; someone winces",
+            "onScreenText": "TOO LOUD?",
+            "voiceover": "Too loud?"
+          },
+          {
+            "startS": 6.5,
+            "endS": 10,
+            "purpose": "demo",
+            "description": "Filter earplugs pushed in, the club audio drops but stays full",
+            "onScreenText": "",
+            "voiceover": "Plugs in. The volume drops, the music stays."
+          },
+          {
+            "startS": 10,
+            "endS": 13,
+            "purpose": "reveal",
+            "description": "Aluminium keychain case and tips",
+            "onScreenText": "",
+            "voiceover": "Three tips, one case."
+          },
+          {
+            "startS": 13,
+            "endS": 15.5,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Shop via the link",
+            "voiceover": "Shop via the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d003",
+      "label": "bad",
+      "reasons": [
+        "repetitive"
+      ],
+      "draft": {
+        "brandId": "v2",
+        "platform": "tiktok",
+        "hook": "How long does one refill last? About six weeks. We actually counted.",
+        "script": "How long does one refill last? About six weeks. We actually counted. Six weeks, give or take. Link in bio.",
+        "caption": "Counted it again. Still about six weeks.",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Calendar with tally marks",
+            "onScreenText": "HOW LONG DOES A REFILL LAST?",
+            "voiceover": "How long does one refill last?"
+          },
+          {
+            "startS": 1.4,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Refill pod clicked into the case",
+            "onScreenText": "",
+            "voiceover": "About six weeks. We actually counted."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Calendar flips through six weeks",
+            "onScreenText": "~6 weeks",
+            "voiceover": "Six weeks, give or take."
+          },
+          {
+            "startS": 9,
+            "endS": 11.5,
+            "purpose": "cta",
+            "description": "Logo card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d004",
+      "label": "bad",
+      "reasons": [
+        "banned_phrase"
+      ],
+      "draft": {
+        "brandId": "v4",
+        "platform": "instagram",
+        "hook": "This is how you elevate your cooking.",
+        "script": "This is how you elevate your cooking. Look at that crust. Chef's kiss. Cast in Sheffield, and it only gets better the more you use it. Grab yours via our bio.",
+        "caption": "Chef's kiss, honestly. Sheffield-cast and ready for anything. 🤌",
+        "cta": "Grab yours via our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Steak hitting the skillet",
+            "onScreenText": "ELEVATE YOUR COOKING",
+            "voiceover": "This is how you elevate your cooking."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Steak flipped to reveal a dark crust",
+            "onScreenText": "",
+            "voiceover": "Look at that crust. Chef's kiss."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Pan lifted by the helper handle",
+            "onScreenText": "Cast in Sheffield",
+            "voiceover": "Cast in Sheffield, and it only gets better the more you use it."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Pan on the hob",
+            "onScreenText": "In our bio",
+            "voiceover": "Grab yours via our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d005",
+      "label": "bad",
+      "reasons": [
+        "health_claim"
+      ],
+      "draft": {
+        "brandId": "v4",
+        "platform": "tiktok",
+        "hook": "The pan that tops up your iron while you cook.",
+        "script": "The pan that tops up your iron while you cook. Every meal cooked in cast iron adds a little extra iron to your diet. So you'll feel less tired and your body will thank you. Tap the link and feel the difference.",
+        "caption": "Feeling tired all the time? Cooking in cast iron naturally boosts your iron levels. 💪",
+        "cta": "Tap the link and feel the difference.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Tired person yawning, then a sizzling skillet",
+            "onScreenText": "TIRED ALL THE TIME?",
+            "voiceover": "The pan that tops up your iron while you cook."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Spinach and eggs cooking in the 26 cm skillet",
+            "onScreenText": "",
+            "voiceover": "Every meal cooked in cast iron adds a little extra iron to your diet."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Graphic of iron levels rising",
+            "onScreenText": "Fights fatigue",
+            "voiceover": "So you'll feel less tired and your body will thank you."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Pan on the hob",
+            "onScreenText": "Tap the link",
+            "voiceover": "Tap the link and feel the difference."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d006",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v4",
+        "platform": "instagram",
+        "hook": "My gran's pan is 50 years old. Mine's going to outlast me too.",
+        "script": "My gran's pan is fifty years old. Mine's going to be just as black and just as loved. It's cast in Sheffield and comes with a lifetime guarantee. Gran approves. Mostly. Pass it down: order through the link.",
+        "caption": "Cast iron gets handed down. Ours comes with a lifetime guarantee to make it official.",
+        "cta": "Pass it down: order through the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Two hands: one holding a battered old skillet, the other a new Hearthforge",
+            "onScreenText": "GRAN'S PAN vs MINE",
+            "voiceover": "My gran's pan is fifty years old."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Bacon and eggs sizzling in the new skillet while gran watches",
+            "onScreenText": "",
+            "voiceover": "Mine's going to be just as black and just as loved."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Box detail: lifetime guarantee, cast in Sheffield",
+            "onScreenText": "Lifetime guarantee",
+            "voiceover": "It's cast in Sheffield and comes with a lifetime guarantee."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "context",
+            "description": "Gran tries the new pan and nods approvingly",
+            "onScreenText": "",
+            "voiceover": "Gran approves. Mostly."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Both pans hanging side by side",
+            "onScreenText": "Order via the link",
+            "voiceover": "Pass it down: order through the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d007",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v1",
+        "platform": "facebook_reels",
+        "hook": "Shift 1 vs shift 40 on a delivery bike.",
+        "script": "Shift 1 versus shift 40 on a delivery bike. Off to scan the order, back on before the bag is zipped. Brick streets, speed bumps, kerbs. It's still where I put it. Scratched? A bit. Loose? No. Riders, it's below. Two-year warranty included.",
+        "caption": "We asked Joris, who delivers in Rotterdam, to run one Klikstuur mount for 40 shifts. His words, not ours.",
+        "cta": "Riders: it's below, 2-year warranty included.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Split screen: delivery rider Joris on day one and on shift forty, same mount on the bar",
+            "onScreenText": "SHIFT 1 / SHIFT 40",
+            "voiceover": "Shift 1 versus shift 40 on a delivery bike."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Joris at a restaurant door: lifts the phone off with one hand to scan an order, clicks it back with the quarter-turn lock",
+            "onScreenText": "",
+            "voiceover": "Off to scan the order, back on before the bag is zipped."
+          },
+          {
+            "startS": 5,
+            "endS": 10,
+            "purpose": "proof",
+            "description": "Riding over Rotterdam brick streets at night, phone steady, navigation visible",
+            "onScreenText": "",
+            "voiceover": "Brick streets, speed bumps, kerbs. It's still where I put it."
+          },
+          {
+            "startS": 10,
+            "endS": 14,
+            "purpose": "context",
+            "description": "Close-up of the scuffed clamp after 40 shifts, still tight",
+            "onScreenText": "Same handlebar clamp, 40 shifts later",
+            "voiceover": "Scratched? A bit. Loose? No."
+          },
+          {
+            "startS": 14,
+            "endS": 17,
+            "purpose": "cta",
+            "description": "Joris to camera, thumbs at the link",
+            "onScreenText": "2-year warranty",
+            "voiceover": "Riders, it's below. Two-year warranty included."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d008",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "v5",
+        "platform": "youtube_shorts",
+        "hook": "Up to 25 dB quieter, and you can still hear the hi-hats.",
+        "script": "Up to twenty-five dB quieter. And you can still hear the hi-hats. That's the highest reduction of any music earplug on the market. Grab a pair: link below.",
+        "caption": "25 dB off the volume. The highest reduction you'll find in a music earplug.",
+        "cta": "Grab a pair: link below.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Decibel meter dropping sharply",
+            "onScreenText": "-25 dB",
+            "voiceover": "Up to twenty-five dB quieter."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Filter earplugs pushed in at a concert",
+            "onScreenText": "",
+            "voiceover": "And you can still hear the hi-hats."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Comparison chart vs. foam plugs and competitors",
+            "onScreenText": "Highest reduction on the market",
+            "voiceover": "That's the highest reduction of any music earplug on the market."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Keychain case",
+            "onScreenText": "Link below",
+            "voiceover": "Grab a pair: link below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d009",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v3",
+        "platform": "tiktok",
+        "hook": "Bedtime in 30 seconds? Watch the playroom.",
+        "script": "Bedtime in thirty seconds? Watch the playroom. Every tile finds the stack, so the pile turns into one neat brick. Into the bin. Twenty-four seconds. Parents, sit down. You earned it. Grab a set before the holiday drop ends.",
+        "caption": "Clean up gets suspiciously fast when Snapstack tiles pull themselves into one brick.",
+        "cta": "Grab a set before the holiday drop ends.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Playroom floor covered in tiles, a parent's phone timer showing 0:30",
+            "onScreenText": "0:30 TO CLEAN UP",
+            "voiceover": "Bedtime in thirty seconds? Watch the playroom."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6,
+            "purpose": "demo",
+            "description": "Kid sweeps tiles together; they pull into a neat stack on their own as edges meet",
+            "onScreenText": "",
+            "voiceover": "Every tile finds the stack, so the pile turns into one neat brick."
+          },
+          {
+            "startS": 6,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Stack slid into the storage bin; timer stops at 0:24",
+            "onScreenText": "0:24 · into the storage bin",
+            "voiceover": "Into the bin. Twenty-four seconds."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "context",
+            "description": "Parent collapses on the couch with a thumbs up",
+            "onScreenText": "",
+            "voiceover": "Parents, sit down. You earned it."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Bin on a shelf, gift bow",
+            "onScreenText": "Holiday drop",
+            "voiceover": "Grab a set before the holiday drop ends."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d010",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v4",
+        "platform": "tiktok",
+        "hook": "Pan sauce without dribbling it down the side. Finally.",
+        "script": "Pan sauce without dribbling it down the side. Finally. Deglaze, reduce, pour. Spout on each side, so lefties are covered too. Straight onto Sunday lunch. And the hob's still clean, which nobody in this house is used to. Tap the link, Sunday's sorted.",
+        "caption": "Two pour spouts, zero drips on the hob. The small joys. 🫗",
+        "cta": "Tap the link, Sunday's sorted.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Slow-mo: gravy pouring in a clean ribbon from a skillet spout into a jug",
+            "onScreenText": "NO DRIBBLE",
+            "voiceover": "Pan sauce without dribbling it down the side. Finally."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Shallots and stock deglazed in the skillet, then poured from the left spout, then the right",
+            "onScreenText": "",
+            "voiceover": "Deglaze, reduce, pour. Spout on each side, so lefties are covered too."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Sauce over sliced pork on plates",
+            "onScreenText": "",
+            "voiceover": "Straight onto Sunday lunch."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "proof",
+            "description": "Clean hob, no drips, pan back on the burner",
+            "onScreenText": "Clean hob",
+            "voiceover": "And the hob's still clean, which nobody in this house is used to."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Family reaching for plates",
+            "onScreenText": "Tap the link",
+            "voiceover": "Tap the link, Sunday's sorted."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d011",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v1",
+        "platform": "youtube_shorts",
+        "hook": "Station rack, 23:40. Leave the clamp, take the phone.",
+        "script": "Station rack, twenty to midnight. Phone off with a twist and into the jacket, other hand still busy with the lock. All that stays behind is a slim clamp nobody looks twice at. Next morning: click, and you're rolling. Spare clamps for your other bikes: link in our bio.",
+        "caption": "Parking at Centraal? Only the slim clamp stays on the bike. Your phone goes home with you.",
+        "cta": "Spare clamps for your other bikes: link in our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Night shot of a crowded station bike rack, rider squeezing in",
+            "onScreenText": "23:40, BIKE RACK",
+            "voiceover": "Station rack, twenty to midnight."
+          },
+          {
+            "startS": 1.3,
+            "endS": 3.8,
+            "purpose": "demo",
+            "description": "One-handed twist and lift, phone into the jacket pocket while the other hand locks the bike",
+            "onScreenText": "",
+            "voiceover": "Phone off with a twist and into the jacket, other hand still busy with the lock."
+          },
+          {
+            "startS": 3.8,
+            "endS": 7,
+            "purpose": "reveal",
+            "description": "Close-up of the bare handlebar clamp, slim and unremarkable",
+            "onScreenText": "Only this stays on the bike",
+            "voiceover": "All that stays behind is a slim clamp nobody looks twice at."
+          },
+          {
+            "startS": 7,
+            "endS": 10,
+            "purpose": "context",
+            "description": "Next morning: phone clicked back on in the same rack, rider rolls out",
+            "onScreenText": "",
+            "voiceover": "Next morning: click, and you're rolling."
+          },
+          {
+            "startS": 10,
+            "endS": 12.5,
+            "purpose": "cta",
+            "description": "Spare clamp on a card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Spare clamps for your other bikes: link in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d012",
+      "label": "bad",
+      "reasons": [
+        "banned_phrase",
+        "health_claim"
+      ],
+      "draft": {
+        "brandId": "v2",
+        "platform": "tiktok",
+        "hook": "Time to detox your armpits.",
+        "script": "Time to detox your armpits. Click in a toxin-free refill. It flushes out what conventional deodorants leave in your body. Start your detox: link in bio.",
+        "caption": "Our toxin-free formula flushes out what drugstore deodorants leave behind. #cleanbeauty",
+        "cta": "Start your detox: link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Woman pointing at her underarm, dramatic zoom",
+            "onScreenText": "DETOX YOUR ARMPITS",
+            "voiceover": "Time to detox your armpits."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Refill pod clicked into the aluminium case",
+            "onScreenText": "",
+            "voiceover": "Click in a toxin-free refill."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8.5,
+            "purpose": "proof",
+            "description": "Animated graphic of 'toxins' leaving the skin",
+            "onScreenText": "Flush out the bad stuff",
+            "voiceover": "It flushes out what conventional deodorants leave in your body."
+          },
+          {
+            "startS": 8.5,
+            "endS": 11,
+            "purpose": "cta",
+            "description": "Case on a shelf",
+            "onScreenText": "Start your detox",
+            "voiceover": "Start your detox: link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d013",
+      "label": "bad",
+      "reasons": [
+        "no_benefit"
+      ],
+      "draft": {
+        "brandId": "v4",
+        "platform": "youtube_shorts",
+        "hook": "26 cm. Two spouts. One helper handle.",
+        "script": "Twenty-six centimetres. Two pour spouts. One helper handle. It is cast iron. It is pre-seasoned with flaxseed oil. It is cast in Sheffield. Shop via the link.",
+        "caption": "The spec sheet, read out loud.",
+        "cta": "Shop via the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Ruler laid across the pan",
+            "onScreenText": "26 CM",
+            "voiceover": "Twenty-six centimetres."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Finger points at each pour spout and the helper handle while the pan sits on a cold hob",
+            "onScreenText": "",
+            "voiceover": "Two pour spouts. One helper handle."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "reveal",
+            "description": "Spec card overlay",
+            "onScreenText": "Cast iron · pre-seasoned · flaxseed oil",
+            "voiceover": "It is cast iron. It is pre-seasoned with flaxseed oil."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "proof",
+            "description": "Sheffield foundry stamp",
+            "onScreenText": "Cast in Sheffield",
+            "voiceover": "It is cast in Sheffield."
+          },
+          {
+            "startS": 12,
+            "endS": 14,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Shop via the link",
+            "voiceover": "Shop via the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d014",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v1",
+        "platform": "tiktok",
+        "hook": "Tram tracks at 25 km/h. Watch the phone, not me.",
+        "script": "Tram tracks at 25 km/h. Watch the phone, not me. The quarter-turn lock grips the plate, so the rattle stays in the bike. Rails, bricks, kerbs. The Klikstuur doesn't care. Twist, lift, pocket. Done. Klikstuur. Link's in our bio.",
+        "caption": "Leidseplein tram tracks, rush hour, zero wobble. #amsterdam #fietsen #bikecommute",
+        "cta": "Klikstuur: link in our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Chest-cam shot as a rider crosses the tram rails at Leidseplein; phone on the bar fills the frame",
+            "onScreenText": "TRAM TRACKS. 25 KM/H.",
+            "voiceover": "Tram tracks at 25 km/h. Watch the phone, not me."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.2,
+            "purpose": "demo",
+            "description": "Macro on the quarter-turn lock while the bike rattles over the rails; the phone does not shift",
+            "onScreenText": "",
+            "voiceover": "The quarter-turn lock grips the plate, so the rattle stays in the bike."
+          },
+          {
+            "startS": 4.2,
+            "endS": 7.5,
+            "purpose": "proof",
+            "description": "Split-screen: map app still readable mid-bump",
+            "onScreenText": "Rails. Bricks. Kerbs.",
+            "voiceover": "Rails, bricks, kerbs. The Klikstuur doesn't care."
+          },
+          {
+            "startS": 7.5,
+            "endS": 11,
+            "purpose": "context",
+            "description": "Rider brakes at the office rack, twists the phone off with the left hand, walks in",
+            "onScreenText": "",
+            "voiceover": "Twist, lift, pocket. Done."
+          },
+          {
+            "startS": 11,
+            "endS": 13.5,
+            "purpose": "cta",
+            "description": "Mount on the empty bar, logo sticker, text card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Klikstuur. Link's in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d015",
+      "label": "bad",
+      "reasons": [
+        "no_product_specifics"
+      ],
+      "draft": {
+        "brandId": "v3",
+        "platform": "tiktok",
+        "hook": "My kid played for two hours straight and I drank a hot coffee.",
+        "script": "My kid played for two hours straight and I drank a hot coffee. They just build and build and it actually stays up. No frustration, no meltdowns, just quiet. It's in our bio.",
+        "caption": "Whatever this is, it bought me two hours. Mom win. ☕",
+        "cta": "It's in our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Parent sipping a steaming coffee, kid busy in the background",
+            "onScreenText": "2 HOURS. HOT COFFEE.",
+            "voiceover": "My kid played for two hours straight and I drank a hot coffee."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Blurry background of the kid building something colorful",
+            "onScreenText": "",
+            "voiceover": "They just build and build and it actually stays up."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Parent on the couch reading",
+            "onScreenText": "",
+            "voiceover": "No frustration, no meltdowns, just quiet."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Parent winks",
+            "onScreenText": "In our bio",
+            "voiceover": "It's in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d016",
+      "label": "bad",
+      "reasons": [
+        "cross_brand_clone"
+      ],
+      "draft": {
+        "brandId": "v3",
+        "platform": "tiktok",
+        "hook": "Toddler at full speed. Watch the tower, not her.",
+        "script": "Toddler at full speed. Watch the tower, not her. The magnetic edges grip each other, so the bump stays in the table. Elbows, knees, the dog. The Snapstack doesn't care. Sweep, stack, bin. Done. Snapstack. Link's in our bio.",
+        "caption": "Living-room rush hour, zero collapse. #momlife #magnetictiles",
+        "cta": "Snapstack: link in our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Chest-height shot as a toddler runs past a tile tower; the tower fills the frame",
+            "onScreenText": "TODDLER. FULL SPEED.",
+            "voiceover": "Toddler at full speed. Watch the tower, not her."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.2,
+            "purpose": "demo",
+            "description": "Macro on the magnetic edges as the table gets bumped; the tower does not shift",
+            "onScreenText": "",
+            "voiceover": "The magnetic edges grip each other, so the bump stays in the table."
+          },
+          {
+            "startS": 4.2,
+            "endS": 7.5,
+            "purpose": "proof",
+            "description": "Split-screen: tower still standing mid-bump",
+            "onScreenText": "Elbows. Knees. The dog.",
+            "voiceover": "Elbows, knees, the dog. The Snapstack doesn't care."
+          },
+          {
+            "startS": 7.5,
+            "endS": 11,
+            "purpose": "context",
+            "description": "At bedtime, the parent sweeps the tower into one stack with one hand and walks off",
+            "onScreenText": "",
+            "voiceover": "Sweep, stack, bin. Done."
+          },
+          {
+            "startS": 11,
+            "endS": 13.5,
+            "purpose": "cta",
+            "description": "Stack on the empty rug, logo sticker, text card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Snapstack. Link's in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d017",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "v4",
+        "platform": "instagram",
+        "hook": "Non-stick from the very first egg. No seasoning needed, ever.",
+        "script": "Non-stick from the very first egg. No seasoning needed, ever. It's as slick as Teflon from day one. Which is why Michelin-starred kitchens across London use it. Link in bio.",
+        "caption": "Out of the box, eggs slide like Teflon. You'll never need to oil it. 🍳",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Brand-new pan straight from the box, egg cracked in",
+            "onScreenText": "FIRST EGG",
+            "voiceover": "Non-stick from the very first egg."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Egg slides across the pre-seasoned surface",
+            "onScreenText": "",
+            "voiceover": "No seasoning needed, ever. It's as slick as Teflon from day one."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Text card",
+            "onScreenText": "Used in Michelin-starred kitchens",
+            "voiceover": "Which is why Michelin-starred kitchens across London use it."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Pan on the hob",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d018",
+      "label": "bad",
+      "reasons": [
+        "repetitive"
+      ],
+      "draft": {
+        "brandId": "v3",
+        "platform": "instagram",
+        "hook": "Tiles + toy cars = a parking garage built in 4 minutes.",
+        "script": "Tiles plus toy cars equals a parking garage. Built in four minutes. Vroom. Link in bio.",
+        "caption": "Garage time again! 🚗",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Toy cars lined up next to tiles",
+            "onScreenText": "TILES + CARS",
+            "voiceover": "Tiles plus toy cars equals a parking garage."
+          },
+          {
+            "startS": 1.4,
+            "endS": 6,
+            "purpose": "demo",
+            "description": "Kid builds a two-level garage with magnetic tiles",
+            "onScreenText": "",
+            "voiceover": "Built in four minutes."
+          },
+          {
+            "startS": 6,
+            "endS": 10,
+            "purpose": "context",
+            "description": "Cars driven into the garage",
+            "onScreenText": "",
+            "voiceover": "Vroom."
+          },
+          {
+            "startS": 10,
+            "endS": 12.5,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d019",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v2",
+        "platform": "instagram",
+        "hook": "Léa's case is two years old. It's on refill number seventeen.",
+        "script": "Léa's case is two years old. It's on refill number seventeen, and the base still turns like day one. Beach bag, gym locker, two trips to Lisbon. The refills are vegan and made in Grasse. Start your own case: link in profile.",
+        "caption": "Scratches from two summers in a beach bag. Same case, new refill every few weeks.",
+        "cta": "Start your own case: link in profile.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "A scuffed aluminium case held up to the camera next to a brand-new one",
+            "onScreenText": "2 YEARS OLD",
+            "voiceover": "Léa's case is two years old."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Léa swaps in a fresh refill pod; the twist-up base still runs smoothly",
+            "onScreenText": "Refill #17",
+            "voiceover": "It's on refill number seventeen, and the base still turns like day one."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Montage of the case in a beach bag, a gym locker, a suitcase",
+            "onScreenText": "",
+            "voiceover": "Beach bag, gym locker, two trips to Lisbon."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "proof",
+            "description": "Vegan formula, made in Grasse text card over the case",
+            "onScreenText": "Vegan formula · made in Grasse",
+            "voiceover": "The refills are vegan and made in Grasse."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Léa hands the camera a new case",
+            "onScreenText": "Link in profile",
+            "voiceover": "Start your own case: link in profile."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d020",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v3",
+        "platform": "facebook_reels",
+        "hook": "She built her own name. In 3D.",
+        "script": "She built her own name. In 3D. Squares for the L's, triangles for the pointy bits, and they all stand on their own. Grandpa was allowed to do the dot. A hundred pieces goes a long way. Gift it this year: link's in the description.",
+        "caption": "Letter by letter, magnetic tile by magnetic tile. Grandpa got to build the dot on the i.",
+        "cta": "Gift it this year: link's in the description.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Overhead reveal: the name ELLIE standing upright in tiles",
+            "onScreenText": "E-L-L-I-E",
+            "voiceover": "She built her own name. In 3D."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Ellie and grandpa click triangles and squares into letters that stand up on the table",
+            "onScreenText": "",
+            "voiceover": "Squares for the L's, triangles for the pointy bits, and they all stand on their own."
+          },
+          {
+            "startS": 5.5,
+            "endS": 9.5,
+            "purpose": "context",
+            "description": "Grandpa adds a single tile as the dot on the i, Ellie laughs",
+            "onScreenText": "",
+            "voiceover": "Grandpa was allowed to do the dot."
+          },
+          {
+            "startS": 9.5,
+            "endS": 12.5,
+            "purpose": "reveal",
+            "description": "The 100-piece set with its storage bin, letters still standing behind",
+            "onScreenText": "100 pieces",
+            "voiceover": "A hundred pieces goes a long way."
+          },
+          {
+            "startS": 12.5,
+            "endS": 15.5,
+            "purpose": "cta",
+            "description": "Ellie hugs the bin",
+            "onScreenText": "Gift it this year",
+            "voiceover": "Gift it this year: link's in the description."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d021",
+      "label": "bad",
+      "reasons": [
+        "repetitive"
+      ],
+      "draft": {
+        "brandId": "v5",
+        "platform": "tiktok",
+        "hook": "Up to 17 dB quieter. And still every single kick drum.",
+        "script": "Up to seventeen dB quieter. And still every single kick drum. Every kick. Link in bio.",
+        "caption": "17 dB. Every kick. You know it.",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Kick drum close-up",
+            "onScreenText": "17 dB QUIETER",
+            "voiceover": "Up to seventeen dB quieter."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Plug pushed into an ear",
+            "onScreenText": "",
+            "voiceover": "And still every single kick drum."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Dancefloor",
+            "onScreenText": "",
+            "voiceover": "Every kick."
+          },
+          {
+            "startS": 9,
+            "endS": 11.5,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d022",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v1",
+        "platform": "tiktok",
+        "hook": "Two bikes in the house. One phone. Zero swearing.",
+        "script": "Two bikes in the house. One phone. Zero swearing. Adapter plate on the case, a clamp on each bike, swap in a twist. Whoever navigates gets the phone. Whoever doesn't gets the snacks. Two clamps, one plate, one box. The two-clamp bundle is in our bio.",
+        "caption": "Second clamp on your partner's bike, same adapter on your case. That's the whole trick.",
+        "cta": "The two-clamp bundle is in our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Couple in a narrow Utrecht hallway, two bikes, one phone being argued over",
+            "onScreenText": "2 BIKES. 1 PHONE.",
+            "voiceover": "Two bikes in the house. One phone. Zero swearing."
+          },
+          {
+            "startS": 1.2,
+            "endS": 4,
+            "purpose": "demo",
+            "description": "Phone clicked onto bike A, ride to the corner, twisted off and clicked onto bike B",
+            "onScreenText": "",
+            "voiceover": "Adapter plate on the case, a clamp on each bike, swap in a twist."
+          },
+          {
+            "startS": 4,
+            "endS": 8,
+            "purpose": "context",
+            "description": "Both ride off; she has the phone on her bar this time",
+            "onScreenText": "",
+            "voiceover": "Whoever navigates gets the phone. Whoever doesn't gets the snacks."
+          },
+          {
+            "startS": 8,
+            "endS": 11,
+            "purpose": "reveal",
+            "description": "Bundle box with two handlebar clamps and one plate",
+            "onScreenText": "2 clamps + 1 plate",
+            "voiceover": "Two clamps, one plate, one box."
+          },
+          {
+            "startS": 11,
+            "endS": 13.5,
+            "purpose": "cta",
+            "description": "Box on the doormat",
+            "onScreenText": "Bundle in bio",
+            "voiceover": "The two-clamp bundle is in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d023",
+      "label": "bad",
+      "reasons": [
+        "health_claim"
+      ],
+      "draft": {
+        "brandId": "v5",
+        "platform": "tiktok",
+        "hook": "Monday morning and your ears aren't ringing for once.",
+        "script": "Monday morning and your ears aren't ringing for once. That's because these went in on Saturday. So no more ringing, and your ears stay healthy for the long run. Link in bio, before the weekend.",
+        "caption": "No more ringing after the weekend. Your future ears will thank you. 🔕",
+        "cta": "Link in bio, before the weekend.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Person waking up on Monday, touching their ear, smiling",
+            "onScreenText": "MONDAY. NO RINGING.",
+            "voiceover": "Monday morning and your ears aren't ringing for once."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Flashback: the filter earplugs going in at the club",
+            "onScreenText": "",
+            "voiceover": "That's because these went in on Saturday."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Text card",
+            "onScreenText": "Keep your ears healthy for life",
+            "voiceover": "So no more ringing, and your ears stay healthy for the long run."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Keychain case",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio, before the weekend."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d024",
+      "label": "bad",
+      "reasons": [
+        "generic"
+      ],
+      "draft": {
+        "brandId": "v3",
+        "platform": "facebook_reels",
+        "hook": "Unlock your child's creativity!",
+        "script": "Unlock your child's creativity! Snapstack tiles bring hours and hours of fun. Fun for the whole family, every single day. Let imagination run wild. Shop now through the link.",
+        "caption": "Fun for the whole family. Hours of play. Imagination unlocked. 🌈",
+        "cta": "Shop now through the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Kids laughing on a rug",
+            "onScreenText": "UNLOCK CREATIVITY",
+            "voiceover": "Unlock your child's creativity!"
+          },
+          {
+            "startS": 1.4,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Kids building with Snapstack magnetic tiles",
+            "onScreenText": "",
+            "voiceover": "Snapstack tiles bring hours and hours of fun."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Family smiling together",
+            "onScreenText": "Fun for everyone",
+            "voiceover": "Fun for the whole family, every single day."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "reveal",
+            "description": "100-piece set",
+            "onScreenText": "",
+            "voiceover": "Let imagination run wild."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Shop now",
+            "voiceover": "Shop now through the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d025",
+      "label": "bad",
+      "reasons": [
+        "no_demo",
+        "no_benefit"
+      ],
+      "draft": {
+        "brandId": "v5",
+        "platform": "tiktok",
+        "hook": "Leiser. For the night.",
+        "script": "Leiser. For the night. Berlin. Night. Leiser. Filter earplugs. Acoustic filter. Aluminium keychain case. Leiser. Link in bio.",
+        "caption": "Berlin. Night. Leiser. 🌙",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Neon sign flickering in the rain",
+            "onScreenText": "LEISER",
+            "voiceover": "Leiser. For the night."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "context",
+            "description": "U-Bahn platform at 3am",
+            "onScreenText": "",
+            "voiceover": "Berlin. Night. Leiser."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Silhouettes queueing outside a club",
+            "onScreenText": "",
+            "voiceover": "Filter earplugs. Acoustic filter. Aluminium keychain case."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "context",
+            "description": "Sunrise over the Spree",
+            "onScreenText": "",
+            "voiceover": "Leiser."
+          },
+          {
+            "startS": 12,
+            "endS": 14,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d026",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v2",
+        "platform": "instagram",
+        "hook": "Keep the case. Swap the pod. That's the whole routine.",
+        "script": "Keep the case. Swap the pod. Twist down, pop, click. Nine seconds and nothing on your fingers. The case is recycled aluminium, and the refill comes wrapped in paper you can compost. So the case stays, year after year, and only the refill changes. Your first case plus three refills: tap the link.",
+        "caption": "Ten seconds, no sticky fingers, nothing new in the bin. #zerowaste #salledebain",
+        "cta": "Your first case plus three refills: tap the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Hand hovers an empty plastic deodorant stick over a bathroom bin, then freezes",
+            "onScreenText": "STOP.",
+            "voiceover": "Keep the case. Swap the pod."
+          },
+          {
+            "startS": 1.2,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "The twist-up base turns down, the old refill pod pops out and a fresh one clicks in; a small timer in the corner stops at 0:09",
+            "onScreenText": "0:09",
+            "voiceover": "Twist down, pop, click. Nine seconds and nothing on your fingers."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8,
+            "purpose": "proof",
+            "description": "Close-up of the case with an engraved line, then the paper sleeve",
+            "onScreenText": "100% recycled aluminium · paper refill",
+            "voiceover": "The case is recycled aluminium, and the refill comes wrapped in paper you can compost."
+          },
+          {
+            "startS": 8,
+            "endS": 11,
+            "purpose": "context",
+            "description": "Case back on a marble shelf next to a toothbrush",
+            "onScreenText": "",
+            "voiceover": "So the case stays, year after year, and only the refill changes."
+          },
+          {
+            "startS": 11,
+            "endS": 13.5,
+            "purpose": "cta",
+            "description": "Starter set on the shelf",
+            "onScreenText": "Case + 3 refills",
+            "voiceover": "Your first case plus three refills: tap the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d027",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v5",
+        "platform": "tiktok",
+        "hook": "One ear in, one ear out. Same techno set.",
+        "script": "One ear in, one ear out. Same techno set. The acoustic filter takes the edge off the volume... ...and you can still catch what your mate is shouting about the next track. Three tip sizes, a case on your keys. Link's in the bio, sort it before the weekend.",
+        "caption": "Left ear: Leiser. Right ear: nothing. Same dancefloor. #techno #berlin",
+        "cta": "Link's in the bio, sort it before the weekend.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Close-up of a raver putting a Leiser filter earplug into only the left ear on a packed dancefloor",
+            "onScreenText": "LEFT: Leiser / RIGHT: nothing",
+            "voiceover": "One ear in, one ear out. Same techno set."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Macro of the acoustic filter, then a decibel-meter app drops when the phone mic is put behind a plug",
+            "onScreenText": "up to 17 dB quieter",
+            "voiceover": "The acoustic filter takes the edge off the volume..."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Friend leans in and says something; raver answers without shouting",
+            "onScreenText": "still hear your mates",
+            "voiceover": "...and you can still catch what your mate is shouting about the next track."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "reveal",
+            "description": "Aluminium keychain case clipped to a belt loop, three tip sizes laid out on a bar top",
+            "onScreenText": "",
+            "voiceover": "Three tip sizes, a case on your keys."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Raver dancing, logo corner bug",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link's in the bio, sort it before the weekend."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d028",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v2",
+        "platform": "tiktok",
+        "hook": "My deodorant has a day scent and a night scent now.",
+        "script": "My deodorant has a day scent and a night scent now. Citrus out, fig in. Same case, no mess. Morning in the métro, evening on the terrace. The spare waits in its paper sleeve. Build your scent duo: it's in our bio.",
+        "caption": "Citrus at 8, fig at 8. A scent wardrobe for people who can't decide. 🍋🌙",
+        "cta": "Build your scent duo: it's in our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Woman holds two refill pods up like earrings in a mirror",
+            "onScreenText": "DAY / NIGHT",
+            "voiceover": "My deodorant has a day scent and a night scent now."
+          },
+          {
+            "startS": 1.4,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "She pops the citrus refill pod out of the aluminium case and clicks the fig one in, one smooth motion",
+            "onScreenText": "",
+            "voiceover": "Citrus out, fig in. Same case, no mess."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8.5,
+            "purpose": "context",
+            "description": "Quick cut from a morning metro ride to an evening apéro terrace",
+            "onScreenText": "8:00 → 20:00",
+            "voiceover": "Morning in the métro, evening on the terrace."
+          },
+          {
+            "startS": 8.5,
+            "endS": 11.5,
+            "purpose": "reveal",
+            "description": "The spare pod goes back into its compostable paper sleeve in her bag",
+            "onScreenText": "",
+            "voiceover": "The spare waits in its paper sleeve."
+          },
+          {
+            "startS": 11.5,
+            "endS": 14,
+            "purpose": "cta",
+            "description": "Two pods on a café table",
+            "onScreenText": "Build your duo",
+            "voiceover": "Build your scent duo: it's in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d029",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v3",
+        "platform": "youtube_shorts",
+        "hook": "Can a 3-year-old build a cube on her own?",
+        "script": "Can a three-year-old build a cube on her own? She doesn't need to line anything up. Any side, it clicks. Six squares. One cube. Zero meltdowns. Made for ages three and up, and she's three, so. Shop the 100-piece set: tap the link.",
+        "caption": "No tiny-finger frustration when the tiles click from any side. Mia, 3, made it look easy.",
+        "cta": "Shop the 100-piece set: tap the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Mia, age 3, holds up a single square tile; a parent's voice asks the question",
+            "onScreenText": "CAN SHE BUILD A CUBE?",
+            "voiceover": "Can a three-year-old build a cube on her own?"
+          },
+          {
+            "startS": 1.4,
+            "endS": 6,
+            "purpose": "demo",
+            "description": "Mia's hands bring tiles together at odd angles; each one clicks on no matter which way it's turned",
+            "onScreenText": "",
+            "voiceover": "She doesn't need to line anything up. Any side, it clicks."
+          },
+          {
+            "startS": 6,
+            "endS": 9.5,
+            "purpose": "proof",
+            "description": "Finished cube held up proudly, rotated to show it holds",
+            "onScreenText": "She did it.",
+            "voiceover": "Six squares. One cube. Zero meltdowns."
+          },
+          {
+            "startS": 9.5,
+            "endS": 12.5,
+            "purpose": "context",
+            "description": "Mia puts a toy inside the cube and closes the lid tile",
+            "onScreenText": "Ages 3+",
+            "voiceover": "Made for ages three and up, and she's three, so."
+          },
+          {
+            "startS": 12.5,
+            "endS": 15,
+            "purpose": "cta",
+            "description": "Set and bin on the floor",
+            "onScreenText": "Tap the link",
+            "voiceover": "Shop the 100-piece set: tap the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d030",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v2",
+        "platform": "youtube_shorts",
+        "hook": "Where does your deodorant packaging go? Ours goes here.",
+        "script": "Where does your deodorant packaging go? Ours goes here. Unwrap the refill, click it into the case. The sleeve composts, and the case is made from recycled aluminium. A few weeks later, it's just part of the pile. Pick your scent with the link below.",
+        "caption": "From bathroom shelf to the garden compost: the refill sleeve's whole life in 15 seconds.",
+        "cta": "Pick your scent with the link below.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Paper refill sleeve dropped into a balcony compost bin, held in close-up",
+            "onScreenText": "THIS IS OUR PACKAGING",
+            "voiceover": "Where does your deodorant packaging go? Ours goes here."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Rewind: the sleeve is unwrapped, the refill pod clicked into the twist-up base",
+            "onScreenText": "",
+            "voiceover": "Unwrap the refill, click it into the case."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Sleeve close-up with the compostable label, then the aluminium case",
+            "onScreenText": "Compostable paper · recycled aluminium",
+            "voiceover": "The sleeve composts, and the case is made from recycled aluminium."
+          },
+          {
+            "startS": 9,
+            "endS": 12.5,
+            "purpose": "context",
+            "description": "Weeks later: sleeve breaking down among coffee grounds and peel",
+            "onScreenText": "",
+            "voiceover": "A few weeks later, it's just part of the pile."
+          },
+          {
+            "startS": 12.5,
+            "endS": 15,
+            "purpose": "cta",
+            "description": "Case on a windowsill next to herbs",
+            "onScreenText": "Link below",
+            "voiceover": "Pick your scent with the link below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d031",
+      "label": "bad",
+      "reasons": [
+        "too_short"
+      ],
+      "draft": {
+        "brandId": "v5",
+        "platform": "tiktok",
+        "hook": "Plugs in.",
+        "script": "Plugs in. Quieter. Get a pair via our bio.",
+        "caption": "Quieter.",
+        "cta": "Get a pair via our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Filter earplug pushed in",
+            "onScreenText": "PLUGS IN",
+            "voiceover": "Plugs in."
+          },
+          {
+            "startS": 1.2,
+            "endS": 2.6,
+            "purpose": "demo",
+            "description": "Club audio dips",
+            "onScreenText": "",
+            "voiceover": "Quieter."
+          },
+          {
+            "startS": 2.6,
+            "endS": 3.5,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Get a pair via bio",
+            "voiceover": "Get a pair via our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d032",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v2",
+        "platform": "tiktok",
+        "hook": "We share a flat, a mirror, and now one box of refills.",
+        "script": "We share a flat, a mirror, and now one box of refills. Two cases, one box, everyone clicks in their own scent. Twist, done, out the door. His and hers, sharing the refills, not the case. The duo set is live: grab it via the bio.",
+        "caption": "His case is black, hers is sage. The refills come in one box. Peace in the salle de bain.",
+        "cta": "The duo set is live: grab it via the bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Two flatmates bump shoulders at a tiny bathroom mirror",
+            "onScreenText": "1 MIRROR. 2 PEOPLE.",
+            "voiceover": "We share a flat, a mirror, and now one box of refills."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Each grabs a pod from the shared box and clicks it into their own coloured aluminium case",
+            "onScreenText": "",
+            "voiceover": "Two cases, one box, everyone clicks in their own scent."
+          },
+          {
+            "startS": 5,
+            "endS": 8.5,
+            "purpose": "context",
+            "description": "Both twist the base up, apply, and leave for work",
+            "onScreenText": "",
+            "voiceover": "Twist, done, out the door."
+          },
+          {
+            "startS": 8.5,
+            "endS": 11.5,
+            "purpose": "reveal",
+            "description": "Black and sage cases side by side, box of paper-wrapped refills",
+            "onScreenText": "",
+            "voiceover": "His and hers, sharing the refills, not the case."
+          },
+          {
+            "startS": 11.5,
+            "endS": 14,
+            "purpose": "cta",
+            "description": "The box on the shelf",
+            "onScreenText": "Duo set",
+            "voiceover": "The duo set is live: grab it via the bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d033",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v1",
+        "platform": "instagram",
+        "hook": "This lock is rated for 1.2 kg. So we hung stroopwafels on it.",
+        "script": "This lock is rated for 1.2 kilo. So we hung stroopwafels on it. Quarter turn, let go, and the whole stack just hangs there. Your phone weighs about a sixth of that. Which is why it shrugs at bridges too. Snacks not included. The mount is. Tap the link.",
+        "caption": "Science, but with snacks. The quarter-turn lock holds 1.2 kg, so a phone is nothing.",
+        "cta": "Snacks not included. The mount is: tap the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "Kitchen table: a mount clamped to a broom handle, a stack of stroopwafel packs next to it",
+            "onScreenText": "RATED FOR 1.2 KG",
+            "voiceover": "This lock is rated for 1.2 kilo. So we hung stroopwafels on it."
+          },
+          {
+            "startS": 1.5,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Packs are taped to a dummy plate and locked in with a quarter turn; a kitchen scale reads 1.2 kg",
+            "onScreenText": "1.2 kg of stroopwafels",
+            "voiceover": "Quarter turn, let go, and the whole stack just hangs there."
+          },
+          {
+            "startS": 5.5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Swap the stack for a phone; tap the handle hard, phone stays",
+            "onScreenText": "your phone: ~0.2 kg",
+            "voiceover": "Your phone weighs about a sixth of that."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "context",
+            "description": "Same mount on a bike over a bumpy bridge",
+            "onScreenText": "",
+            "voiceover": "Which is why it shrugs at bridges too."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Someone eating a stroopwafel next to the bike",
+            "onScreenText": "Tap the link",
+            "voiceover": "Snacks not included. The mount is. Tap the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d034",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v4",
+        "platform": "facebook_reels",
+        "hook": "Carrying a full shakshuka to the table. With both hands, like an adult.",
+        "script": "Carrying a full shakshuka to the table. With both hands, like an adult. Main handle, helper handle on the far side, no wobble. It goes straight from the oven onto the table and stays hot while everyone tucks in. Works on induction, gas, electric, and in the oven. Find the skillet at the link below.",
+        "caption": "The helper handle on the other side means no wrist-wobble walk of fear. 🍳",
+        "cta": "Find the skillet at the link below.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Close-up of a bubbling shakshuka; the cook grabs both the main and helper handle with oven gloves",
+            "onScreenText": "BOTH HANDS",
+            "voiceover": "Carrying a full shakshuka to the table. With both hands, like an adult."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Pan lifted out of the oven and carried across the kitchen steadily",
+            "onScreenText": "",
+            "voiceover": "Main handle, helper handle on the far side, no wobble."
+          },
+          {
+            "startS": 5.5,
+            "endS": 9.5,
+            "purpose": "context",
+            "description": "Pan set down on a trivet, friends tearing bread around it",
+            "onScreenText": "",
+            "voiceover": "It goes straight from the oven onto the table and stays hot while everyone tucks in."
+          },
+          {
+            "startS": 9.5,
+            "endS": 12.5,
+            "purpose": "proof",
+            "description": "Text card over the pan",
+            "onScreenText": "Induction · gas · electric · oven",
+            "voiceover": "Works on induction, gas, electric, and in the oven."
+          },
+          {
+            "startS": 12.5,
+            "endS": 15,
+            "purpose": "cta",
+            "description": "Empty pan, crumbs",
+            "onScreenText": "Link below",
+            "voiceover": "Find the skillet at the link below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d035",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v1",
+        "platform": "instagram",
+        "hook": "Coffee in one hand. Bike waiting. Phone?",
+        "script": "Coffee in one hand. Bike waiting. Phone? Plate meets clamp, quarter turn, locked. The coffee didn't even notice. Route up front, both eyes on the road. It goes on the bar without a single tool. Tap the link: one Klikstuur clamp fits bars from 22 to 35 mm.",
+        "caption": "Morning commute maths: one hand for koffie, one hand for everything else. ☕🚲",
+        "cta": "Tap the link: one clamp fits bars from 22 to 35 mm.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Close-up: woman outside a bakery holding a coffee cup, phone in the other hand, bike leaning on a lamppost",
+            "onScreenText": "1 hand. 1 coffee. 1 phone.",
+            "voiceover": "Coffee in one hand. Bike waiting. Phone?"
+          },
+          {
+            "startS": 1.4,
+            "endS": 4.8,
+            "purpose": "demo",
+            "description": "She lowers the phone onto the handlebar clamp; the magnetic adapter plate snaps in and she gives it a quarter turn, coffee never leaves her hand",
+            "onScreenText": "click + quarter turn",
+            "voiceover": "Plate meets clamp, quarter turn, locked. The coffee didn't even notice."
+          },
+          {
+            "startS": 4.8,
+            "endS": 9.5,
+            "purpose": "context",
+            "description": "She rides off along a canal, route visible on screen, cup in a holder",
+            "onScreenText": "",
+            "voiceover": "Route up front, both eyes on the road."
+          },
+          {
+            "startS": 9.5,
+            "endS": 12.5,
+            "purpose": "reveal",
+            "description": "Flat lay: clamp, adapter plate and the box",
+            "onScreenText": "No tools to fit",
+            "voiceover": "It goes on the bar without a single tool."
+          },
+          {
+            "startS": 12.5,
+            "endS": 15,
+            "purpose": "cta",
+            "description": "Text card over the parked bike",
+            "onScreenText": "Tap the link",
+            "voiceover": "Tap the link: one Klikstuur clamp fits bars from 22 to 35 mm."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d036",
+      "label": "bad",
+      "reasons": [
+        "health_claim"
+      ],
+      "draft": {
+        "brandId": "v5",
+        "platform": "instagram",
+        "hook": "Doctors recommend these to prevent tinnitus.",
+        "script": "Doctors recommend these to prevent tinnitus. The acoustic filter stops hearing damage before it starts. Clinically proven to prevent tinnitus and permanent hearing loss. Protect your hearing: tap the link.",
+        "caption": "Protect yourself from hearing loss and tinnitus. Your audiologist would approve. 🩺",
+        "cta": "Protect your hearing: tap the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Person in a white coat holding the earplugs",
+            "onScreenText": "PREVENT TINNITUS",
+            "voiceover": "Doctors recommend these to prevent tinnitus."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Filter earplug inserted",
+            "onScreenText": "",
+            "voiceover": "The acoustic filter stops hearing damage before it starts."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Medical-style infographic of an ear",
+            "onScreenText": "Prevents hearing loss",
+            "voiceover": "Clinically proven to prevent tinnitus and permanent hearing loss."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Plugs in their case",
+            "onScreenText": "Tap the link",
+            "voiceover": "Protect your hearing: tap the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d037",
+      "label": "bad",
+      "reasons": [
+        "weak_cta",
+        "late_hook"
+      ],
+      "draft": {
+        "brandId": "v3",
+        "platform": "instagram",
+        "hook": "So, here's a little video about our tiles.",
+        "script": "So, here's a little video about our tiles. Oh, watch this. They click on any side, so it holds. That's the set. Hope you liked it!",
+        "caption": "Just some footage from our week.",
+        "cta": "Hope you liked it!",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 4,
+            "purpose": "context",
+            "description": "Static shot of a tidy playroom, nothing happening",
+            "onScreenText": "",
+            "voiceover": "So, here's a little video about our tiles."
+          },
+          {
+            "startS": 4,
+            "endS": 5.5,
+            "purpose": "hook",
+            "description": "Kid knocks into the table, tower wobbles but holds",
+            "onScreenText": "Wait for it",
+            "voiceover": "Oh, watch this."
+          },
+          {
+            "startS": 5.5,
+            "endS": 9.5,
+            "purpose": "demo",
+            "description": "Magnetic tiles clicking together from any side",
+            "onScreenText": "",
+            "voiceover": "They click on any side, so it holds."
+          },
+          {
+            "startS": 9.5,
+            "endS": 13,
+            "purpose": "reveal",
+            "description": "100-piece set and storage bin",
+            "onScreenText": "",
+            "voiceover": "That's the set."
+          },
+          {
+            "startS": 13,
+            "endS": 15,
+            "purpose": "cta",
+            "description": "Kid waving",
+            "onScreenText": "",
+            "voiceover": "Hope you liked it!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d038",
+      "label": "bad",
+      "reasons": [
+        "health_claim"
+      ],
+      "draft": {
+        "brandId": "v3",
+        "platform": "tiktok",
+        "hook": "Pediatric therapists love this for a reason.",
+        "script": "Pediatric therapists love this for a reason. Every click strengthens new brain connections. It helps kids with attention issues focus longer and supports healthy brain development. Give their brain a boost: link in bio.",
+        "caption": "Magnetic play builds brain connections and helps kids with attention struggles focus longer. 🧠",
+        "cta": "Give their brain a boost: link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Child concentrating on a build",
+            "onScreenText": "THERAPISTS LOVE THIS",
+            "voiceover": "Pediatric therapists love this for a reason."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Tiles clicked together into a cube",
+            "onScreenText": "",
+            "voiceover": "Every click strengthens new brain connections."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Animated brain graphic lighting up",
+            "onScreenText": "Helps with focus & ADHD",
+            "voiceover": "It helps kids with attention issues focus longer and supports healthy brain development."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Set on the rug",
+            "onScreenText": "Link in bio",
+            "voiceover": "Give their brain a boost: link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d039",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v5",
+        "platform": "instagram",
+        "hook": "Small ears? Big ears? The box has all three.",
+        "script": "Small ears? Big ears? The box has all three. Twist the tip off, push a new one on, try it. Once it fits, you forget it's there. Every size ships together, plus a case that lives on your keys. Not sure of your size? Shop via the bio, all three are in the box.",
+        "caption": "S, M and L silicone tips. Try them all, keep the comfy one in. 👂",
+        "cta": "Not sure of your size? Shop via the bio, all three are in the box.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Three friends with very different ears hold up S, M and L tips",
+            "onScreenText": "S / M / L",
+            "voiceover": "Small ears? Big ears? The box has all three."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Silicone tips swapped onto the filter body, each friend testing a fit",
+            "onScreenText": "",
+            "voiceover": "Twist the tip off, push a new one on, try it."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "All three dancing at a club, plugs barely visible",
+            "onScreenText": "",
+            "voiceover": "Once it fits, you forget it's there."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "reveal",
+            "description": "The full box: plugs, three tip sizes, aluminium keychain case",
+            "onScreenText": "S · M · L + keychain case",
+            "voiceover": "Every size ships together, plus a case that lives on your keys."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Box on a turntable",
+            "onScreenText": "Shop via bio",
+            "voiceover": "Not sure of your size? Shop via the bio, all three are in the box."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d040",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v2",
+        "platform": "youtube_shorts",
+        "hook": "\"Does the refill wobble?\" Let's find out.",
+        "script": "Does the refill wobble? Let's find out. It clicks into the base, and that's that. Shake it, nothing rattles. Keys, lipstick, chaos. The cap stays on. And the twist-up base runs smoothly from top to bottom. Comment your question, or shop via the link.",
+        "caption": "Answering your comments: wobble, leaks into the bag, and how the click works.",
+        "cta": "Comment your question, or shop via the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Comment bubble on screen: 'does the refill wobble in the case?'",
+            "onScreenText": "DOES IT WOBBLE?",
+            "voiceover": "Does the refill wobble? Let's find out."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Macro of the refill pod clicking into the twist-up base; case shaken hard",
+            "onScreenText": "",
+            "voiceover": "It clicks into the base, and that's that. Shake it, nothing rattles."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8.5,
+            "purpose": "proof",
+            "description": "Case tossed into a handbag with keys, pulled out clean",
+            "onScreenText": "",
+            "voiceover": "Keys, lipstick, chaos. The cap stays on."
+          },
+          {
+            "startS": 8.5,
+            "endS": 11.5,
+            "purpose": "context",
+            "description": "Twist-up shown slowly from empty to full",
+            "onScreenText": "",
+            "voiceover": "And the twist-up base runs smoothly from top to bottom."
+          },
+          {
+            "startS": 11.5,
+            "endS": 14,
+            "purpose": "cta",
+            "description": "Comment-style card",
+            "onScreenText": "Ask us anything",
+            "voiceover": "Comment your question, or shop via the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d041",
+      "label": "bad",
+      "reasons": [
+        "broken_timeline"
+      ],
+      "draft": {
+        "brandId": "v3",
+        "platform": "youtube_shorts",
+        "hook": "Build a rocket before the snack is ready.",
+        "script": "Build a rocket before the snack is ready. Triangles for the nose, squares for the body. Done before the beep. Liftoff. Tap the link for the 100-piece set.",
+        "caption": "Microwave timer vs. a rocket made of tiles. 🚀",
+        "cta": "Tap the link for the 100-piece set.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Microwave timer at 1:30, kid grabbing tiles",
+            "onScreenText": "BEAT THE MICROWAVE",
+            "voiceover": "Build a rocket before the snack is ready."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Triangles and squares click into a rocket shape",
+            "onScreenText": "",
+            "voiceover": "Triangles for the nose, squares for the body."
+          },
+          {
+            "startS": 4,
+            "endS": 7,
+            "purpose": "proof",
+            "description": "Rocket held up as the microwave beeps",
+            "onScreenText": "BEEP",
+            "voiceover": "Done before the beep."
+          },
+          {
+            "startS": 7,
+            "endS": 7,
+            "purpose": "context",
+            "description": "Kid flies the rocket around",
+            "onScreenText": "",
+            "voiceover": "Liftoff."
+          },
+          {
+            "startS": 11,
+            "endS": 14,
+            "purpose": "cta",
+            "description": "Set and bin",
+            "onScreenText": "Tap the link",
+            "voiceover": "Tap the link for the 100-piece set."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d042",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "v2",
+        "platform": "tiktok",
+        "hook": "One refill. Two whole months.",
+        "script": "One refill. Two whole months. Click it in and forget about it. Every refill lasts a full two months of daily use. Shop the refills: link in bio.",
+        "caption": "Two months of fresh from one tiny pod. Math is beautiful. 🧮",
+        "cta": "Shop the refills: link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Pod held next to a calendar showing two months",
+            "onScreenText": "1 REFILL = 2 MONTHS",
+            "voiceover": "One refill. Two whole months."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Pod clicked into the twist-up base",
+            "onScreenText": "",
+            "voiceover": "Click it in and forget about it."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8.5,
+            "purpose": "proof",
+            "description": "Calendar pages flying",
+            "onScreenText": "Lasts 2 months",
+            "voiceover": "Every refill lasts a full two months of daily use."
+          },
+          {
+            "startS": 8.5,
+            "endS": 11,
+            "purpose": "cta",
+            "description": "Case on a shelf",
+            "onScreenText": "Link in bio",
+            "voiceover": "Shop the refills: link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d043",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v4",
+        "platform": "youtube_shorts",
+        "hook": "Watch a Dutch baby rise in the oven. Then flop. Perfectly.",
+        "script": "Watch a Dutch baby rise in the oven. Butter on the hob first, batter in, then into a hot oven. Then it flops. That's how you know it's right. Straight to the table in the same pan. Recipe's in the caption, the Hearthforge is in our bio.",
+        "caption": "Butter, batter, hot oven, big dramatic flop. Recipe below. 🥞",
+        "cta": "Recipe's in the caption, the Hearthforge is in our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Oven-window timelapse of a Dutch baby pancake puffing up in the skillet",
+            "onScreenText": "WATCH IT RISE",
+            "voiceover": "Watch a Dutch baby rise in the oven."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Butter melted in the skillet on the hob, batter poured in, pan slid into the oven",
+            "onScreenText": "",
+            "voiceover": "Butter on the hob first, batter in, then into a hot oven."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "reveal",
+            "description": "Pan pulled out, pancake collapses dramatically, dusted with sugar and lemon",
+            "onScreenText": "",
+            "voiceover": "Then it flops. That's how you know it's right."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "context",
+            "description": "Pan set on the table, forks diving in",
+            "onScreenText": "",
+            "voiceover": "Straight to the table in the same pan."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Recipe card overlay",
+            "onScreenText": "Recipe in caption",
+            "voiceover": "Recipe's in the caption, the Hearthforge is in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d044",
+      "label": "bad",
+      "reasons": [
+        "repetitive"
+      ],
+      "draft": {
+        "brandId": "v4",
+        "platform": "facebook_reels",
+        "hook": "Hob to oven to table: one pan, one less thing to wash up.",
+        "script": "Hob to oven to table. One pan. One less thing to wash up. Link in bio.",
+        "caption": "One pan. One less thing to wash. You know the drill.",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Pan on the hob",
+            "onScreenText": "HOB → OVEN → TABLE",
+            "voiceover": "Hob to oven to table."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Pan moved into the oven",
+            "onScreenText": "",
+            "voiceover": "One pan."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Pan placed on the table",
+            "onScreenText": "",
+            "voiceover": "One less thing to wash up."
+          },
+          {
+            "startS": 9,
+            "endS": 11.5,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d045",
+      "label": "bad",
+      "reasons": [
+        "broken_timeline"
+      ],
+      "draft": {
+        "brandId": "v2",
+        "platform": "instagram",
+        "hook": "Ten seconds. That's a refill swap.",
+        "script": "Ten seconds. That's a refill swap. Twist down, pop, click. The wrapper goes in the compost. Case stays forever-ish. Tap the link for a starter set.",
+        "caption": "Twist, pop, click. Timed it.",
+        "cta": "Tap the link for a starter set.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Stopwatch starts next to the aluminium case",
+            "onScreenText": "10 SECONDS",
+            "voiceover": "Ten seconds. That's a refill swap."
+          },
+          {
+            "startS": 3.5,
+            "endS": 6,
+            "purpose": "demo",
+            "description": "Refill pod popped out and a new one clicked in",
+            "onScreenText": "",
+            "voiceover": "Twist down, pop, click."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Compostable paper sleeve folded and tossed",
+            "onScreenText": "",
+            "voiceover": "The wrapper goes in the compost."
+          },
+          {
+            "startS": 12,
+            "endS": 10,
+            "purpose": "context",
+            "description": "Case back on a shelf",
+            "onScreenText": "",
+            "voiceover": "Case stays forever-ish."
+          },
+          {
+            "startS": 14,
+            "endS": 16.5,
+            "purpose": "cta",
+            "description": "Starter set",
+            "onScreenText": "Tap the link",
+            "voiceover": "Tap the link for a starter set."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d046",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v5",
+        "platform": "youtube_shorts",
+        "hook": "Spot the earplugs. You've got three seconds.",
+        "script": "Spot the earplugs. You've got three seconds. There. Tucked right in, hardly anything sticking out. Soft silicone tip, small filter, back in a second. So you keep the earplugs, and skip the questions. Tap the link and pick your tip size.",
+        "caption": "Zoom in, zoom out. Most people don't clock them at all.",
+        "cta": "Tap the link and pick your tip size.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Side profile of a woman at a concert with a countdown overlay",
+            "onScreenText": "SPOT THEM: 3...2...1",
+            "voiceover": "Spot the earplugs. You've got three seconds."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.5,
+            "purpose": "reveal",
+            "description": "Slow zoom into her ear: a slim Leiser plug sits flush, just the small acoustic filter showing",
+            "onScreenText": "There.",
+            "voiceover": "There. Tucked right in, hardly anything sticking out."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8.5,
+            "purpose": "demo",
+            "description": "She pops one out to show the silicone tip, then pushes it back in",
+            "onScreenText": "",
+            "voiceover": "Soft silicone tip, small filter, back in a second."
+          },
+          {
+            "startS": 8.5,
+            "endS": 12,
+            "purpose": "context",
+            "description": "Wide shot: she's singing along with friends, nobody notices",
+            "onScreenText": "",
+            "voiceover": "So you keep the earplugs, and skip the questions."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Three tip sizes on a palm",
+            "onScreenText": "Pick your size",
+            "voiceover": "Tap the link and pick your tip size."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d047",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v4",
+        "platform": "instagram",
+        "hook": "Sound on. That's a ribeye meeting proper cast iron.",
+        "script": "Sound on. That's a ribeye meeting proper cast iron. Heavy iron holds its heat, so the crust actually forms instead of stewing. Twenty-six centimetres of iron, cast in Sheffield. Rest it, slice it, pour the pan juices over the top. Comes with a lifetime guarantee. Link in bio.",
+        "caption": "Crust you can hear. 26 cm, cast in Sheffield, and frankly a bit smug about it. 🥩",
+        "cta": "Lifetime guarantee: link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Extreme close-up: a ribeye lands on the smoking skillet with a loud sizzle",
+            "onScreenText": "SOUND ON",
+            "voiceover": "Sound on. That's a ribeye meeting proper cast iron."
+          },
+          {
+            "startS": 1.2,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Two minutes later, tongs flip the steak to reveal a deep brown crust",
+            "onScreenText": "",
+            "voiceover": "Heavy iron holds its heat, so the crust actually forms instead of stewing."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8,
+            "purpose": "proof",
+            "description": "Pan lifted by the helper handle, side view of the 26 cm skillet",
+            "onScreenText": "26 cm · cast in Sheffield",
+            "voiceover": "Twenty-six centimetres of iron, cast in Sheffield."
+          },
+          {
+            "startS": 8,
+            "endS": 11.5,
+            "purpose": "context",
+            "description": "Steak sliced on a board, pink in the middle, juices poured over from the pour spouts",
+            "onScreenText": "",
+            "voiceover": "Rest it, slice it, pour the pan juices over the top."
+          },
+          {
+            "startS": 11.5,
+            "endS": 14,
+            "purpose": "cta",
+            "description": "Skillet on the hob, steam rising",
+            "onScreenText": "Lifetime guarantee",
+            "voiceover": "Comes with a lifetime guarantee. Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d048",
+      "label": "bad",
+      "reasons": [
+        "late_hook"
+      ],
+      "draft": {
+        "brandId": "v1",
+        "platform": "facebook_reels",
+        "hook": "Klikstuur presents: a better way to mount your phone.",
+        "script": "Lost a phone to a cheap mount? Sound familiar? Quarter-turn lock, and it stays put over cobbles. Tested on five hundred kilometres of them. Order through the link below.",
+        "caption": "Our story starts with a slow ride through Amsterdam.",
+        "cta": "Order through the link below.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 4.5,
+            "purpose": "context",
+            "description": "Slow drone pan over canal houses at sunrise with the brand logo fading in",
+            "onScreenText": "Klikstuur",
+            "voiceover": ""
+          },
+          {
+            "startS": 4.5,
+            "endS": 6,
+            "purpose": "hook",
+            "description": "Phone bounces off a cheap mount onto the street",
+            "onScreenText": "Sound familiar?",
+            "voiceover": "Lost a phone to a cheap mount? Sound familiar?"
+          },
+          {
+            "startS": 6,
+            "endS": 10,
+            "purpose": "demo",
+            "description": "Phone clicked onto the handlebar clamp with the quarter-turn lock and ridden over cobbles",
+            "onScreenText": "",
+            "voiceover": "Quarter-turn lock, and it stays put over cobbles."
+          },
+          {
+            "startS": 10,
+            "endS": 13,
+            "purpose": "proof",
+            "description": "Overlay of 500 km test",
+            "onScreenText": "Tested on 500 km of cobbles",
+            "voiceover": "Tested on five hundred kilometres of them."
+          },
+          {
+            "startS": 13,
+            "endS": 16,
+            "purpose": "cta",
+            "description": "Logo card",
+            "onScreenText": "Link below",
+            "voiceover": "Order through the link below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d049",
+      "label": "bad",
+      "reasons": [
+        "too_long"
+      ],
+      "draft": {
+        "brandId": "v4",
+        "platform": "tiktok",
+        "hook": "Every single thing you can cook in one skillet.",
+        "script": "Every single thing you can cook in one skillet. Number one, steak, proper crust. Two eggs, three bacon, four sausages, five mushrooms, six tomatoes, seven beans... Eight cornbread, nine frittata, ten pizza, eleven cobbler, twelve crumble, thirteen paella... Fourteen fajitas, fifteen stir fry, sixteen roast potatoes, and on and on... Twenty-six... we're nearly there... Link in bio.",
+        "caption": "The full list. Get comfortable.",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Pan on the hob, hand counting fingers",
+            "onScreenText": "EVERYTHING",
+            "voiceover": "Every single thing you can cook in one skillet."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6,
+            "purpose": "demo",
+            "description": "Steak seared in the 26 cm skillet with a deep crust",
+            "onScreenText": "1. Steak",
+            "voiceover": "Number one, steak, proper crust."
+          },
+          {
+            "startS": 6,
+            "endS": 20,
+            "purpose": "demo",
+            "description": "Eggs, bacon, sausages, mushrooms, tomatoes, beans one after another",
+            "onScreenText": "2-7",
+            "voiceover": "Two eggs, three bacon, four sausages, five mushrooms, six tomatoes, seven beans..."
+          },
+          {
+            "startS": 20,
+            "endS": 38,
+            "purpose": "demo",
+            "description": "Cornbread, frittata, pizza, cobbler, crumble, paella",
+            "onScreenText": "8-13",
+            "voiceover": "Eight cornbread, nine frittata, ten pizza, eleven cobbler, twelve crumble, thirteen paella..."
+          },
+          {
+            "startS": 38,
+            "endS": 60,
+            "purpose": "demo",
+            "description": "Fajitas, stir fry, potatoes, halloumi, pancakes, toasties, more",
+            "onScreenText": "14-25",
+            "voiceover": "Fourteen fajitas, fifteen stir fry, sixteen roast potatoes, and on and on..."
+          },
+          {
+            "startS": 60,
+            "endS": 82,
+            "purpose": "demo",
+            "description": "Even more dishes in rapid succession",
+            "onScreenText": "26-40",
+            "voiceover": "Twenty-six... we're nearly there..."
+          },
+          {
+            "startS": 82,
+            "endS": 88,
+            "purpose": "cta",
+            "description": "Exhausted cook leaning on the counter",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d050",
+      "label": "bad",
+      "reasons": [
+        "weak_cta"
+      ],
+      "draft": {
+        "brandId": "v5",
+        "platform": "instagram",
+        "hook": "Front row at a punk gig, phone recording, plugs in.",
+        "script": "Front row at a punk gig, plugs in. Filter earplugs in before the first chord. Volume down, songs still loud enough, and we could still chat between them. Maybe check us out sometime, if you want.",
+        "caption": "The camera mic clipped. We didn't. 🎸",
+        "cta": "Maybe check us out sometime, if you want.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Mosh pit, phone held high, distorted audio",
+            "onScreenText": "FRONT ROW. PUNK.",
+            "voiceover": "Front row at a punk gig, plugs in."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Close-up of the filter earplugs being pushed in before the set",
+            "onScreenText": "",
+            "voiceover": "Filter earplugs in before the first chord."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Singing along with friends, talking between songs",
+            "onScreenText": "",
+            "voiceover": "Volume down, songs still loud enough, and we could still chat between them."
+          },
+          {
+            "startS": 9,
+            "endS": 11.5,
+            "purpose": "cta",
+            "description": "Shrug at camera",
+            "onScreenText": "",
+            "voiceover": "Maybe check us out sometime, if you want."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d051",
+      "label": "bad",
+      "reasons": [
+        "generic",
+        "no_product_specifics"
+      ],
+      "draft": {
+        "brandId": "v1",
+        "platform": "instagram",
+        "hook": "Ride smarter.",
+        "script": "Ride smarter. Premium quality you can trust, every single day. A modern design for modern riders. Upgrade your ride. Shop now.",
+        "caption": "Premium quality. Modern design. The accessory every cyclist deserves. ✨",
+        "cta": "Shop now.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Stock-style shot of a cyclist at golden hour",
+            "onScreenText": "RIDE SMARTER",
+            "voiceover": "Ride smarter."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Quick glimpse of a phone on a bike",
+            "onScreenText": "Premium quality",
+            "voiceover": "Premium quality you can trust, every single day."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Smiling cyclist, city backdrop",
+            "onScreenText": "Modern design",
+            "voiceover": "A modern design for modern riders."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Shop now",
+            "voiceover": "Upgrade your ride. Shop now."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d052",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v3",
+        "platform": "tiktok",
+        "hook": "I'm the parent who reads the safety label. Here's what I found.",
+        "script": "I'm the parent who reads the safety label. No rivets on the edges, nothing sharp for little fingers. The magnets are sealed inside each tile, and the set is tested to the ASTM F963 toy standard. So I can let them build while I drink my coffee hot. Read the safety details and shop via our bio.",
+        "caption": "Before buying I checked: sealed magnets, ASTM F963 testing, smooth edges. Then we bought them.",
+        "cta": "Read the safety details and shop via our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Parent squinting at the box label with reading glasses",
+            "onScreenText": "I READ THE LABEL",
+            "voiceover": "I'm the parent who reads the safety label."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Thumb runs along the rivet-free edges; a tile is clicked to another and pulled apart",
+            "onScreenText": "",
+            "voiceover": "No rivets on the edges, nothing sharp for little fingers."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8.5,
+            "purpose": "proof",
+            "description": "Box close-up: magnets ultrasonically sealed, tested to ASTM F963",
+            "onScreenText": "Sealed magnets · ASTM F963",
+            "voiceover": "The magnets are sealed inside each tile, and the set is tested to the ASTM F963 toy standard."
+          },
+          {
+            "startS": 8.5,
+            "endS": 12,
+            "purpose": "context",
+            "description": "Preschooler and older sibling building a tunnel together",
+            "onScreenText": "",
+            "voiceover": "So I can let them build while I drink my coffee hot."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Parent holding the box",
+            "onScreenText": "Details in bio",
+            "voiceover": "Read the safety details and shop via our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d053",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v5",
+        "platform": "tiktok",
+        "hook": "Festival kit, 10-second version.",
+        "script": "Festival kit, ten-second version. Rinse them, shake them dry, back in the case. They're reusable and washable, so one pair does the whole weekend. The case lives on your keys, so you can't lose them in the tent. Pack a pair before the festival drop ends.",
+        "caption": "Rinse, dry, case, keys. That's the whole Leiser routine for a whole festival. ⛺",
+        "cta": "Pack a pair before the festival drop ends.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Muddy festival wristband hand pulls plugs out at a campsite tap",
+            "onScreenText": "10 SECONDS",
+            "voiceover": "Festival kit, ten-second version."
+          },
+          {
+            "startS": 1.2,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Plugs rinsed under the tap, shaken dry, slotted into the aluminium keychain case",
+            "onScreenText": "rinse · dry · keychain case",
+            "voiceover": "Rinse them, shake them dry, back in the case."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8,
+            "purpose": "proof",
+            "description": "Text card over the tent",
+            "onScreenText": "Reusable · washable",
+            "voiceover": "They're reusable and washable, so one pair does the whole weekend."
+          },
+          {
+            "startS": 8,
+            "endS": 11,
+            "purpose": "context",
+            "description": "Case clipped to tent keys, night stage lights in the background",
+            "onScreenText": "",
+            "voiceover": "The case lives on your keys, so you can't lose them in the tent."
+          },
+          {
+            "startS": 11,
+            "endS": 13.5,
+            "purpose": "cta",
+            "description": "Group walking to the main stage",
+            "onScreenText": "Festival drop",
+            "voiceover": "Pack a pair before the festival drop ends."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d054",
+      "label": "bad",
+      "reasons": [
+        "repetitive"
+      ],
+      "draft": {
+        "brandId": "v1",
+        "platform": "instagram",
+        "hook": "POV: your phone flew off on the Keizersgracht.",
+        "script": "POV: your phone flew off on the Keizersgracht. Never again. Quarter-turn lock, click. And ride. Link in bio.",
+        "caption": "Never again. Klikstuur quarter-turn lock. #amsterdam",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "POV shot of a phone bouncing off a handlebar onto the canal-side bricks",
+            "onScreenText": "POV: your phone flew off",
+            "voiceover": "POV: your phone flew off on the Keizersgracht."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4,
+            "purpose": "demo",
+            "description": "Rider clicks a new phone into the quarter-turn lock",
+            "onScreenText": "Never again.",
+            "voiceover": "Never again. Quarter-turn lock, click."
+          },
+          {
+            "startS": 4,
+            "endS": 8,
+            "purpose": "context",
+            "description": "Rider cycles along the canal",
+            "onScreenText": "",
+            "voiceover": "And ride."
+          },
+          {
+            "startS": 8,
+            "endS": 10.5,
+            "purpose": "cta",
+            "description": "Logo card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d055",
+      "label": "bad",
+      "reasons": [
+        "banned_phrase"
+      ],
+      "draft": {
+        "brandId": "v1",
+        "platform": "tiktok",
+        "hook": "Honestly? This mount is a game changer.",
+        "script": "Honestly? This mount is a game changer. Click it on, twist it off, one hand. Cobbles, tram rails, nothing moves. A real must-have. Grab it from our bio.",
+        "caption": "The must-have for every Dutch commuter. #fietsen",
+        "cta": "Grab it from our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Rider to camera, pointing at the handlebar",
+            "onScreenText": "GAME CHANGER",
+            "voiceover": "Honestly? This mount is a game changer."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Phone clicked on with the quarter-turn lock, then off again one-handed",
+            "onScreenText": "",
+            "voiceover": "Click it on, twist it off, one hand."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8,
+            "purpose": "context",
+            "description": "Riding over cobbles with the phone steady",
+            "onScreenText": "",
+            "voiceover": "Cobbles, tram rails, nothing moves. A real must-have."
+          },
+          {
+            "startS": 8,
+            "endS": 11,
+            "purpose": "cta",
+            "description": "Bike parked, text card",
+            "onScreenText": "In our bio",
+            "voiceover": "Grab it from our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d056",
+      "label": "bad",
+      "reasons": [
+        "too_long"
+      ],
+      "draft": {
+        "brandId": "v1",
+        "platform": "youtube_shorts",
+        "hook": "How a broken phone screen started a company.",
+        "script": "This cracked screen started a company. Here's the mount, quarter-turn lock, one hand. So back in the day I was sketching all sorts of shapes, none of them worked, I tried tape, zip ties, a sock... We printed maybe forty versions. Some cracked, some were too big, one looked like a banana... Then we did the five hundred kilometre cobble test, which took weeks, and honestly the weather was terrible... And now we're a team of six, here's the warehouse, here's Sanne, here's the coffee machine... Anyway, link in bio if you want one.",
+        "caption": "The full Klikstuur origin story, from the first prototype to today.",
+        "cta": "Link in bio if you want one.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Founder holding a cracked phone",
+            "onScreenText": "THIS STARTED IT ALL",
+            "voiceover": "This cracked screen started a company."
+          },
+          {
+            "startS": 1.4,
+            "endS": 6,
+            "purpose": "demo",
+            "description": "Founder clicks a phone onto the handlebar clamp with the quarter-turn lock",
+            "onScreenText": "",
+            "voiceover": "Here's the mount, quarter-turn lock, one hand."
+          },
+          {
+            "startS": 6,
+            "endS": 22,
+            "purpose": "context",
+            "description": "Founder talks through early sketches at a workbench",
+            "onScreenText": "",
+            "voiceover": "So back in the day I was sketching all sorts of shapes, none of them worked, I tried tape, zip ties, a sock..."
+          },
+          {
+            "startS": 22,
+            "endS": 40,
+            "purpose": "context",
+            "description": "3D printer timelapse and failed prototypes",
+            "onScreenText": "",
+            "voiceover": "We printed maybe forty versions. Some cracked, some were too big, one looked like a banana..."
+          },
+          {
+            "startS": 40,
+            "endS": 58,
+            "purpose": "proof",
+            "description": "Cobblestone testing footage with long commentary",
+            "onScreenText": "500 km test",
+            "voiceover": "Then we did the five hundred kilometre cobble test, which took weeks, and honestly the weather was terrible..."
+          },
+          {
+            "startS": 58,
+            "endS": 72,
+            "purpose": "context",
+            "description": "Team photo, warehouse tour",
+            "onScreenText": "",
+            "voiceover": "And now we're a team of six, here's the warehouse, here's Sanne, here's the coffee machine..."
+          },
+          {
+            "startS": 72,
+            "endS": 78,
+            "purpose": "cta",
+            "description": "Logo card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Anyway, link in bio if you want one."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d057",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v2",
+        "platform": "facebook_reels",
+        "hook": "One year of deodorant sticks vs. one year of this.",
+        "script": "One year of deodorant sticks versus one year of this. One case. You only ever replace what's inside. Same number of months, but the plastic stays in the bin and the paper goes in the compost. Your bathroom bin gets noticeably lighter. Start with one case, link in the description.",
+        "caption": "We saved a year of empties. One pile is a lot bigger than the other.",
+        "cta": "Start with one case, link in the description.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "Overhead: a tall pile of plastic sticks next to a small stack of folded paper sleeves",
+            "onScreenText": "1 YEAR vs 1 YEAR",
+            "voiceover": "One year of deodorant sticks versus one year of this."
+          },
+          {
+            "startS": 1.5,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Hands swap a refill pod into the aluminium case in one motion",
+            "onScreenText": "",
+            "voiceover": "One case. You only ever replace what's inside."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Count overlay on each pile",
+            "onScreenText": "~9 sticks vs ~9 paper sleeves + 1 case",
+            "voiceover": "Same number of months, but the plastic stays in the bin and the paper goes in the compost."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "context",
+            "description": "Bathroom bin with the lid open, nearly empty",
+            "onScreenText": "",
+            "voiceover": "Your bathroom bin gets noticeably lighter."
+          },
+          {
+            "startS": 12,
+            "endS": 15,
+            "purpose": "cta",
+            "description": "Case on a shelf",
+            "onScreenText": "Start with one case",
+            "voiceover": "Start with one case, link in the description."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d058",
+      "label": "bad",
+      "reasons": [
+        "no_demo"
+      ],
+      "draft": {
+        "brandId": "v4",
+        "platform": "facebook_reels",
+        "hook": "Some things are worth doing slowly.",
+        "script": "Some things are worth doing slowly. Sunday. Rain on the glass. Nowhere to be. The kind of kitchen where things are made to last. Like a Hearthforge skillet: cast in Sheffield, made for a lifetime. Discover Hearthforge at the link.",
+        "caption": "A moody little film about Sunday mornings.",
+        "cta": "Discover Hearthforge at the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Steam rising from a mug by a rainy window",
+            "onScreenText": "WORTH DOING SLOWLY",
+            "voiceover": "Some things are worth doing slowly."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6,
+            "purpose": "context",
+            "description": "Man reading the paper in a cottage kitchen",
+            "onScreenText": "",
+            "voiceover": "Sunday. Rain on the glass. Nowhere to be."
+          },
+          {
+            "startS": 6,
+            "endS": 11,
+            "purpose": "context",
+            "description": "Dog asleep by an Aga, close-up of a wooden spoon",
+            "onScreenText": "",
+            "voiceover": "The kind of kitchen where things are made to last."
+          },
+          {
+            "startS": 11,
+            "endS": 15,
+            "purpose": "context",
+            "description": "Wide shot of the countryside",
+            "onScreenText": "",
+            "voiceover": "Like a Hearthforge skillet: cast in Sheffield, made for a lifetime."
+          },
+          {
+            "startS": 15,
+            "endS": 18,
+            "purpose": "cta",
+            "description": "Logo over the field",
+            "onScreenText": "Discover Hearthforge",
+            "voiceover": "Discover Hearthforge at the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d059",
+      "label": "bad",
+      "reasons": [
+        "too_short"
+      ],
+      "draft": {
+        "brandId": "v2",
+        "platform": "tiktok",
+        "hook": "Refill.",
+        "script": "Refill. Click. Starter set in our bio.",
+        "caption": "Click.",
+        "cta": "Starter set in our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Refill pod in hand",
+            "onScreenText": "REFILL",
+            "voiceover": "Refill."
+          },
+          {
+            "startS": 1.2,
+            "endS": 2.8,
+            "purpose": "demo",
+            "description": "Pod clicked into the case",
+            "onScreenText": "",
+            "voiceover": "Click."
+          },
+          {
+            "startS": 2.8,
+            "endS": 3.8,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Starter set in bio",
+            "voiceover": "Starter set in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d060",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v3",
+        "platform": "youtube_shorts",
+        "hook": "Tallest tower in 60 seconds. Siblings. Go.",
+        "script": "Tallest tower in sixty seconds. Siblings. Go. The tiles hold on every side, so the towers just keep going up. Thirty-one inches against twenty-nine. Rematch demanded. Clean-up takes five seconds. Settle the rematch: link below.",
+        "caption": "Jayden vs. Ava. One Snapstack set, one timer, one tape measure, zero mercy.",
+        "cta": "Settle the rematch: link below.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Two kids crouched at the start, a parent holding a phone timer",
+            "onScreenText": "60 SECONDS. GO.",
+            "voiceover": "Tallest tower in sixty seconds. Siblings. Go."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.5,
+            "purpose": "demo",
+            "description": "Sped-up building: tiles snap into tall square columns, both towers growing",
+            "onScreenText": "",
+            "voiceover": "The tiles hold on every side, so the towers just keep going up."
+          },
+          {
+            "startS": 6.5,
+            "endS": 10,
+            "purpose": "proof",
+            "description": "Tape measure against each tower",
+            "onScreenText": "31 in vs 29 in",
+            "voiceover": "Thirty-one inches against twenty-nine."
+          },
+          {
+            "startS": 10,
+            "endS": 13,
+            "purpose": "context",
+            "description": "Loser demands a rematch; both towers are swept into one stack",
+            "onScreenText": "REMATCH?",
+            "voiceover": "Rematch demanded. Clean-up takes five seconds."
+          },
+          {
+            "startS": 13,
+            "endS": 15.5,
+            "purpose": "cta",
+            "description": "Both kids pointing at the camera",
+            "onScreenText": "Link below",
+            "voiceover": "Settle the rematch: link below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d061",
+      "label": "bad",
+      "reasons": [
+        "cross_brand_clone"
+      ],
+      "draft": {
+        "brandId": "v1",
+        "platform": "tiktok",
+        "hook": "One phone mounted, one phone taped. Same cobblestones.",
+        "script": "One phone mounted, one phone taped. Same cobblestones. The quarter-turn lock takes the edge off the bumps... ...and you can still catch what your mate is shouting about the next turn. Three clamp sizes, a plate on your case. Link's in the bio, sort it before the weekend.",
+        "caption": "Left: Klikstuur. Right: tape and hope. Same street. #bikecommute",
+        "cta": "Link's in the bio, sort it before the weekend.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Close-up of a rider with a Klikstuur on the left of the bar and a taped phone on the right",
+            "onScreenText": "LEFT: Klikstuur / RIGHT: tape",
+            "voiceover": "One phone mounted, one phone taped. Same cobblestones."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Macro of the quarter-turn lock, then a shake-meter app shows the taped phone jumping while the mounted one stays flat",
+            "onScreenText": "rated for 1.2 kg",
+            "voiceover": "The quarter-turn lock takes the edge off the bumps..."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Friend rides alongside and says something; rider answers while glancing at the map",
+            "onScreenText": "still see your route",
+            "voiceover": "...and you can still catch what your mate is shouting about the next turn."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "reveal",
+            "description": "Handlebar clamp on the bar, three clamp sizes laid out on a bench",
+            "onScreenText": "",
+            "voiceover": "Three clamp sizes, a plate on your case."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Bike leaning on a wall",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link's in the bio, sort it before the weekend."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d062",
+      "label": "bad",
+      "reasons": [
+        "no_demo"
+      ],
+      "draft": {
+        "brandId": "v2",
+        "platform": "facebook_reels",
+        "hook": "Paris taught us that less is more.",
+        "script": "Paris taught us that less is more. Fewer things, better things, things that last. That's the idea behind our aluminium case: keep it, refill it. Because the planet deserves a little elegance too. Discover Rechargé via the link.",
+        "caption": "A love letter to doing less, owning less, wasting less.",
+        "cta": "Discover Rechargé via the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Woman walking along the Seine at dusk",
+            "onScreenText": "LESS IS MORE",
+            "voiceover": "Paris taught us that less is more."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6,
+            "purpose": "context",
+            "description": "Slow montage of cafés, bookshops, flower stalls",
+            "onScreenText": "",
+            "voiceover": "Fewer things, better things, things that last."
+          },
+          {
+            "startS": 6,
+            "endS": 11,
+            "purpose": "context",
+            "description": "Woman smiling at a market stall",
+            "onScreenText": "",
+            "voiceover": "That's the idea behind our aluminium case: keep it, refill it."
+          },
+          {
+            "startS": 11,
+            "endS": 15,
+            "purpose": "context",
+            "description": "Rooftop at sunset",
+            "onScreenText": "",
+            "voiceover": "Because the planet deserves a little elegance too."
+          },
+          {
+            "startS": 15,
+            "endS": 18,
+            "purpose": "cta",
+            "description": "Logo over the skyline",
+            "onScreenText": "Discover Rechargé",
+            "voiceover": "Discover Rechargé via the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d063",
+      "label": "bad",
+      "reasons": [
+        "cross_brand_clone"
+      ],
+      "draft": {
+        "brandId": "v4",
+        "platform": "youtube_shorts",
+        "hook": "Can a 19-year-old cook a steak on his own?",
+        "script": "Can a nineteen-year-old cook a steak on his own? He doesn't need to line anything up. Any side, it sears. One steak. One crust. Zero meltdowns. Made for hob to table, and he's at the table, so. Shop the 26 cm skillet: tap the link.",
+        "caption": "No first-timer frustration when the pan does the hard part. Sam, 19, made it look easy.",
+        "cta": "Shop the 26 cm skillet: tap the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Sam, 19, holds up a single raw steak; a parent's voice asks the question",
+            "onScreenText": "CAN HE COOK A STEAK?",
+            "voiceover": "Can a nineteen-year-old cook a steak on his own?"
+          },
+          {
+            "startS": 1.4,
+            "endS": 6,
+            "purpose": "demo",
+            "description": "Sam's hands drop the steak into the skillet at an odd angle; it sears regardless",
+            "onScreenText": "",
+            "voiceover": "He doesn't need to line anything up. Any side, it sears."
+          },
+          {
+            "startS": 6,
+            "endS": 9.5,
+            "purpose": "proof",
+            "description": "Finished steak held up proudly, flipped to show the crust",
+            "onScreenText": "He did it.",
+            "voiceover": "One steak. One crust. Zero meltdowns."
+          },
+          {
+            "startS": 9.5,
+            "endS": 12.5,
+            "purpose": "context",
+            "description": "Sam puts the steak on a plate and drizzles the pan juices",
+            "onScreenText": "Hob to table",
+            "voiceover": "Made for hob to table, and he's at the table, so."
+          },
+          {
+            "startS": 12.5,
+            "endS": 15,
+            "purpose": "cta",
+            "description": "Pan and plate on the counter",
+            "onScreenText": "Tap the link",
+            "voiceover": "Shop the 26 cm skillet: tap the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d064",
+      "label": "bad",
+      "reasons": [
+        "health_claim"
+      ],
+      "draft": {
+        "brandId": "v2",
+        "platform": "instagram",
+        "hook": "Your underarms deserve to breathe.",
+        "script": "Your underarms deserve to breathe. Click the refill in, twist it up. Unlike drugstore sticks, it won't block your pores, so your skin can finally recover. Make the switch, tap the link.",
+        "caption": "Drugstore sticks clog your pores. Ours lets your skin breathe and recover. 🌿",
+        "cta": "Make the switch, tap the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Woman lifting her arm in soft morning light",
+            "onScreenText": "LET YOUR SKIN BREATHE",
+            "voiceover": "Your underarms deserve to breathe."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Refill pod clicked into the aluminium case, twist-up base turned",
+            "onScreenText": "",
+            "voiceover": "Click the refill in, twist it up."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Skin close-up with a soft glow",
+            "onScreenText": "No more blocked pores",
+            "voiceover": "Unlike drugstore sticks, it won't block your pores, so your skin can finally recover."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Case on a shelf",
+            "onScreenText": "Make the switch",
+            "voiceover": "Make the switch, tap the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d065",
+      "label": "bad",
+      "reasons": [
+        "weak_cta"
+      ],
+      "draft": {
+        "brandId": "v1",
+        "platform": "instagram",
+        "hook": "Speed bump test, Haarlem edition.",
+        "script": "We found the meanest speed bump in Haarlem. Slow-mo: the quarter-turn lock doesn't even blink. Again, faster. Still there. Anyway, that's it. Bye!",
+        "caption": "We found the meanest speed bump in Haarlem. The phone won.",
+        "cta": "Anyway, that's it. Bye!",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Bike hits a high speed bump, phone in frame",
+            "onScreenText": "MEANEST BUMP IN HAARLEM",
+            "voiceover": "We found the meanest speed bump in Haarlem."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Slow motion: the quarter-turn lock holds the phone through the impact",
+            "onScreenText": "",
+            "voiceover": "Slow-mo: the quarter-turn lock doesn't even blink."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8,
+            "purpose": "proof",
+            "description": "Repeat at speed, phone still on",
+            "onScreenText": "Round 2",
+            "voiceover": "Again, faster. Still there."
+          },
+          {
+            "startS": 8,
+            "endS": 10.5,
+            "purpose": "cta",
+            "description": "Rider shrugs at the camera",
+            "onScreenText": "",
+            "voiceover": "Anyway, that's it. Bye!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d066",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v4",
+        "platform": "youtube_shorts",
+        "hook": "Week 1 egg vs month 6 egg. Same pan.",
+        "script": "Week one egg versus month six egg. Same pan. Tilt it, and month six just lets go. It starts pre-seasoned with flaxseed oil, and every fry-up adds another layer. Bacon, pancakes, halloumi. All of it helps. Start your own seasoning story: shop via the link.",
+        "caption": "The Hearthforge skillet's seasoning builds every time you cook. Month six slides like it's on ice.",
+        "cta": "Start your own seasoning story: shop via the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Split screen: week one egg needs a nudge, month six egg slides freely",
+            "onScreenText": "WEEK 1 / MONTH 6",
+            "voiceover": "Week one egg versus month six egg. Same pan."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Month-six skillet tilted; a fried egg glides across the surface and off onto toast",
+            "onScreenText": "",
+            "voiceover": "Tilt it, and month six just lets go."
+          },
+          {
+            "startS": 5.5,
+            "endS": 9.5,
+            "purpose": "proof",
+            "description": "Close-up of the darker, glossier surface compared with the week-one photo",
+            "onScreenText": "Pre-seasoned with flaxseed oil",
+            "voiceover": "It starts pre-seasoned with flaxseed oil, and every fry-up adds another layer."
+          },
+          {
+            "startS": 9.5,
+            "endS": 13,
+            "purpose": "context",
+            "description": "Montage of bacon, pancakes, halloumi in the same pan",
+            "onScreenText": "",
+            "voiceover": "Bacon, pancakes, halloumi. All of it helps."
+          },
+          {
+            "startS": 13,
+            "endS": 16,
+            "purpose": "cta",
+            "description": "Pan on the hob",
+            "onScreenText": "Shop via the link",
+            "voiceover": "Start your own seasoning story: shop via the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d067",
+      "label": "bad",
+      "reasons": [
+        "cross_brand_clone"
+      ],
+      "draft": {
+        "brandId": "v5",
+        "platform": "youtube_shorts",
+        "hook": "Night 1 vs night 60. Same earplugs.",
+        "script": "Night one versus night sixty. Same earplugs. Tilt it, and night sixty just slides in. It starts with three tip sizes, and every gig adds another layer of comfort. Techno, punk, jazz. All of it helps. Start your own gig story: shop via the link.",
+        "caption": "The fit gets better every gig. Night sixty sits like it's not there.",
+        "cta": "Start your own gig story: shop via the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Split screen: night one plug needs a nudge, night sixty plug sits perfectly",
+            "onScreenText": "NIGHT 1 / NIGHT 60",
+            "voiceover": "Night one versus night sixty. Same earplugs."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Night-sixty plug tilted into the ear; it glides in and sits flush",
+            "onScreenText": "",
+            "voiceover": "Tilt it, and night sixty just slides in."
+          },
+          {
+            "startS": 5.5,
+            "endS": 9.5,
+            "purpose": "proof",
+            "description": "Close-up of the soft silicone tip compared with the night-one photo",
+            "onScreenText": "Three tip sizes included",
+            "voiceover": "It starts with three tip sizes, and every gig adds another layer of comfort."
+          },
+          {
+            "startS": 9.5,
+            "endS": 13,
+            "purpose": "context",
+            "description": "Montage of techno, punk, jazz gigs with the same plugs",
+            "onScreenText": "",
+            "voiceover": "Techno, punk, jazz. All of it helps."
+          },
+          {
+            "startS": 13,
+            "endS": 16,
+            "purpose": "cta",
+            "description": "Plugs in the keychain case",
+            "onScreenText": "Shop via the link",
+            "voiceover": "Start your own gig story: shop via the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d068",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "v1",
+        "platform": "tiktok",
+        "hook": "We dropped it in a canal. It still works.",
+        "script": "We dropped it in a canal. Fully waterproof, so the canal is no problem. Quarter-turn lock, back on the bike. And the clamp fits literally every handlebar out there, no matter what you ride. Tap the link.",
+        "caption": "Waterproof, fits literally any handlebar on earth. Rain, canals, whatever.",
+        "cta": "Tap the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Mount with phone lowered into a canal on a rope",
+            "onScreenText": "WE DROPPED IT IN A CANAL",
+            "voiceover": "We dropped it in a canal."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Pulled out dripping, clicked onto a bike with the quarter-turn lock",
+            "onScreenText": "",
+            "voiceover": "Fully waterproof, so the canal is no problem. Quarter-turn lock, back on the bike."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Mount fitted to a kid's scooter, a motorbike and a racing bike",
+            "onScreenText": "Fits EVERY handlebar",
+            "voiceover": "And the clamp fits literally every handlebar out there, no matter what you ride."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "Logo card",
+            "onScreenText": "Tap the link",
+            "voiceover": "Tap the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d069",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v5",
+        "platform": "facebook_reels",
+        "hook": "Band rehearsal in Kreuzberg. Drummer's going full volume.",
+        "script": "Band rehearsal in Kreuzberg. Drummer's going full volume. Plugs in. Everything drops a level, but the mix still makes sense. She can still hear the guitar and catch the count-in. Up to seventeen decibels quieter, by the SNR rating. Musicians: it's linked below.",
+        "caption": "The drummer refuses to play quietly. The bassist found a workaround: Leiser filter earplugs. 🥁",
+        "cta": "Musicians: it's linked below.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Cramped rehearsal room, a drummer hits the crash cymbal hard",
+            "onScreenText": "DRUMMER: FULL VOLUME",
+            "voiceover": "Band rehearsal in Kreuzberg. Drummer's going full volume."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Bassist pushes in filter earplugs and gives a thumbs up",
+            "onScreenText": "",
+            "voiceover": "Plugs in. Everything drops a level, but the mix still makes sense."
+          },
+          {
+            "startS": 5,
+            "endS": 9.5,
+            "purpose": "context",
+            "description": "Band plays a tight section; the bassist calls out a change and the singer hears it",
+            "onScreenText": "",
+            "voiceover": "She can still hear the guitar and catch the count-in."
+          },
+          {
+            "startS": 9.5,
+            "endS": 13,
+            "purpose": "proof",
+            "description": "Text card",
+            "onScreenText": "Up to 17 dB quieter (SNR)",
+            "voiceover": "Up to seventeen decibels quieter, by the SNR rating."
+          },
+          {
+            "startS": 13,
+            "endS": 16,
+            "purpose": "cta",
+            "description": "Keychain case on the amp",
+            "onScreenText": "Link below",
+            "voiceover": "Musicians: it's linked below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d070",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v3",
+        "platform": "instagram",
+        "hook": "Rainy Saturday. 100 tiles. One very serious castle.",
+        "script": "Rainy Saturday. A hundred tiles. One very serious castle. They snap edge to edge, so the walls actually stand up. Then the dog tried to move in, and the walls still held. A hundred pieces, one bin to put them back in. The 100-piece set with bin is in our bio.",
+        "caption": "The forecast said rain all day. The castle said hold my juice box. 🏰",
+        "cta": "The 100-piece set with bin is in our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Rain on a window, then a 5-year-old placing the last tile on a tall castle",
+            "onScreenText": "RAINY SATURDAY",
+            "voiceover": "Rainy Saturday. A hundred tiles. One very serious castle."
+          },
+          {
+            "startS": 1.4,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Hands click magnetic tiles edge to edge; a tower rises and stays upright",
+            "onScreenText": "",
+            "voiceover": "They snap edge to edge, so the walls actually stand up."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "The dog wanders through the drawbridge; the clear-color tile walls wobble and hold",
+            "onScreenText": "",
+            "voiceover": "Then the dog tried to move in, and the walls still held."
+          },
+          {
+            "startS": 9,
+            "endS": 12.5,
+            "purpose": "reveal",
+            "description": "Full 100-piece set and storage bin on the rug",
+            "onScreenText": "100 pieces + storage bin",
+            "voiceover": "A hundred pieces, one bin to put them back in."
+          },
+          {
+            "startS": 12.5,
+            "endS": 15,
+            "purpose": "cta",
+            "description": "Kid waves from inside the castle",
+            "onScreenText": "Link in bio",
+            "voiceover": "The 100-piece set with bin is in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d071",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v1",
+        "platform": "youtube_shorts",
+        "hook": "One clamp. Oma's bike, my racer and the bakfiets.",
+        "script": "One clamp. Oma's bike, my racer and the bakfiets. Thin bar, fat bar, whatever the bakfiets has. It closes by hand on anything from 22 to 35 millimetre. Then the phone hops from bike to bike in a twist. Grab a caliper or a ruler and check yours. Measure your bar, then grab one through the link.",
+        "caption": "Three very different handlebars, one clamp that fits all of them. #bikesetup",
+        "cta": "Measure your bar, then grab one through the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "Fast three-way split: a heavy omafiets, a thin-barred racing bike and a cargo bike",
+            "onScreenText": "SAME CLAMP?",
+            "voiceover": "One clamp. Oma's bike, my racer and the bakfiets."
+          },
+          {
+            "startS": 1.5,
+            "endS": 6,
+            "purpose": "demo",
+            "description": "Hands fit the handlebar clamp on each bike in turn, tightening by hand only",
+            "onScreenText": "22 mm ... 31.8 mm ... 35 mm",
+            "voiceover": "Thin bar, fat bar, whatever the bakfiets has. It closes by hand on anything from 22 to 35 millimetre."
+          },
+          {
+            "startS": 6,
+            "endS": 10,
+            "purpose": "demo",
+            "description": "Phone moved from bike to bike with the quarter-turn lock",
+            "onScreenText": "",
+            "voiceover": "Then the phone hops from bike to bike in a twist."
+          },
+          {
+            "startS": 10,
+            "endS": 13.5,
+            "purpose": "proof",
+            "description": "Caliper measuring the bar, text overlay of the size range",
+            "onScreenText": "Check your bar: 22-35 mm",
+            "voiceover": "Grab a caliper or a ruler and check yours."
+          },
+          {
+            "startS": 13.5,
+            "endS": 16,
+            "purpose": "cta",
+            "description": "Three bikes lined up, mount on each",
+            "onScreenText": "Link below",
+            "voiceover": "Measure your bar, then grab one through the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d072",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "v3",
+        "platform": "youtube_shorts",
+        "hook": "The strongest magnetic tiles on the market. We checked.",
+        "script": "The strongest magnetic tiles on the market. They click from any side and hold higher than anyone else's. Twice as strong as other brands, and basically unbreakable. Tap the link.",
+        "caption": "Stronger magnets than any other brand. Tower goes higher, period.",
+        "cta": "Tap the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Tall tile tower next to a competitor's collapsed tower",
+            "onScreenText": "STRONGEST ON THE MARKET",
+            "voiceover": "The strongest magnetic tiles on the market."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Kid stacks Snapstack tiles high",
+            "onScreenText": "",
+            "voiceover": "They click from any side and hold higher than anyone else's."
+          },
+          {
+            "startS": 5.5,
+            "endS": 9,
+            "purpose": "proof",
+            "description": "Bar chart graphic: Snapstack vs 'Brand X'",
+            "onScreenText": "2x stronger than other brands",
+            "voiceover": "Twice as strong as other brands, and basically unbreakable."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "cta",
+            "description": "100-piece set and bin",
+            "onScreenText": "Tap the link",
+            "voiceover": "Tap the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d073",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v5",
+        "platform": "instagram",
+        "hook": "Ordering at the bar without the shouting match.",
+        "script": "Ordering at the bar without the shouting match. Plugs in: the room gets quieter, the bass is still all there. And you can actually hear what she just said about the DJ. Back in the case, on the keys, done. Get a pair: it's in our bio.",
+        "caption": "Two Club-Mate and a Radler. Said once, at normal volume, Leiser filter earplugs in. 🍻",
+        "cta": "Get a pair: it's in our bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Crowded club bar, two friends leaning in, bartender nods first time",
+            "onScreenText": "SAID IT ONCE",
+            "voiceover": "Ordering at the bar without the shouting match."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Close-up as one friend pushes a filter earplug in, then the music audio in the clip dips but stays full",
+            "onScreenText": "",
+            "voiceover": "Plugs in: the room gets quieter, the bass is still all there."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "The friends chat with drinks, no cupped hands, laughing",
+            "onScreenText": "",
+            "voiceover": "And you can actually hear what she just said about the DJ."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "reveal",
+            "description": "Plugs dropped into the aluminium keychain case, clicked shut",
+            "onScreenText": "",
+            "voiceover": "Back in the case, on the keys, done."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Keychain spinning on a finger",
+            "onScreenText": "In our bio",
+            "voiceover": "Get a pair: it's in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d074",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v3",
+        "platform": "instagram",
+        "hook": "Lights off. Flashlight on. Their castle glows.",
+        "script": "Lights off. Flashlight on. Every new tile changes the colour on the ceiling. Ten minutes of quiet. Actual quiet. And it was still standing in the morning. Tag a parent who needs this, then tap the link.",
+        "caption": "Our new bedtime ritual: a flashlight inside a clear-color tile castle. Instant night-light.",
+        "cta": "Tag a parent who needs this, then tap the link.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Dark kids' room, a flashlight clicks on inside a tile castle and it glows red, blue and yellow",
+            "onScreenText": "LIGHTS OFF",
+            "voiceover": "Lights off. Flashlight on."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Kids add a roof of clear-color tiles; the glow shifts color as each tile snaps on",
+            "onScreenText": "",
+            "voiceover": "Every new tile changes the colour on the ceiling."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Kids lying on the rug watching colors on the ceiling",
+            "onScreenText": "",
+            "voiceover": "Ten minutes of quiet. Actual quiet."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "reveal",
+            "description": "Morning: the castle still standing next to the storage bin",
+            "onScreenText": "Still standing",
+            "voiceover": "And it was still standing in the morning."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Flashlight and tiles on the rug",
+            "onScreenText": "Tag a parent",
+            "voiceover": "Tag a parent who needs this, then tap the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d075",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "v4",
+        "platform": "tiktok",
+        "hook": "Student flat, £40 induction hob, one very good cheese toastie.",
+        "script": "Student flat, forty-quid induction hob, one very good cheese toastie. It works on induction, so even the cheap plate gets it properly golden. Which is how you suddenly have three new best friends. Wipe it out, hang it up. Grab one before term starts: link in bio.",
+        "caption": "Your landlord's hob is rubbish. The pan doesn't have to be: one Hearthforge cast-iron skillet.",
+        "cta": "Grab one before term starts: link in bio.",
+        "shots": [
+          {
+            "startS": 0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Tiny student kitchen, a single induction plate, a toastie pressed down with a spatula",
+            "onScreenText": "£40 HOB",
+            "voiceover": "Student flat, forty-quid induction hob, one very good cheese toastie."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5,
+            "purpose": "demo",
+            "description": "Toastie flipped in the skillet, golden and crisp; cheese stretches as it's cut",
+            "onScreenText": "",
+            "voiceover": "It works on induction, so even the cheap plate gets it properly golden."
+          },
+          {
+            "startS": 5,
+            "endS": 9,
+            "purpose": "context",
+            "description": "Flatmates crowding round with plates",
+            "onScreenText": "",
+            "voiceover": "Which is how you suddenly have three new best friends."
+          },
+          {
+            "startS": 9,
+            "endS": 12,
+            "purpose": "proof",
+            "description": "Pan wiped with kitchen roll and back on the hook",
+            "onScreenText": "Wipe. Done.",
+            "voiceover": "Wipe it out, hang it up."
+          },
+          {
+            "startS": 12,
+            "endS": 14.5,
+            "purpose": "cta",
+            "description": "Skillet on a hook next to a uni hoodie",
+            "onScreenText": "Before term starts",
+            "voiceover": "Grab one before term starts: link in bio."
+          }
+        ]
+      }
+    }
+  ]
+}

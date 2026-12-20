@@ -1,0 +1,136 @@
+{
+ "name": "OGE WF05 Production",
+ "nodes": [
+  {
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "oge-wf05",
+    "authentication": "headerAuth",
+    "responseMode": "onReceived"
+   },
+   "name": "Trigger",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "credentials": {
+    "httpHeaderAuth": {
+     "name": "OGE inbound webhook (ref)"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "=http://127.0.0.1:55470/v1/videos/generate",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "Idempotency-Key",
+       "value": "={{ 'WF05-' + $execution.id }}"
+      }
+     ]
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{ JSON.stringify($json) }}",
+    "options": {
+     "timeout": 30000,
+     "response": {
+      "response": {
+       "neverError": false
+      }
+     }
+    }
+   },
+   "name": "Call OGE API",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    260,
+    0
+   ],
+   "onError": "continueErrorOutput",
+   "credentials": {
+    "httpHeaderAuth": {
+     "name": "OGE API token (ref keychain:oge/api/n8n)"
+    }
+   }
+  },
+  {
+   "parameters": {},
+   "name": "Accepted (job queued — not completion)",
+   "type": "n8n-nodes-base.noOp",
+   "typeVersion": 1,
+   "position": [
+    520,
+    -100
+   ]
+  },
+  {
+   "parameters": {
+    "errorMessage": "={{ 'WF05 failed: ' + ($json.error ?? 'unknown') }}"
+   },
+   "name": "Error branch",
+   "type": "n8n-nodes-base.stopAndError",
+   "typeVersion": 1,
+   "position": [
+    520,
+    100
+   ]
+  }
+ ],
+ "connections": {
+  "Trigger": {
+   "main": [
+    [
+     {
+      "node": "Call OGE API",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Call OGE API": {
+   "main": [
+    [
+     {
+      "node": "Accepted (job queued — not completion)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Error branch",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionTimeout": 120,
+  "saveDataErrorExecution": "all",
+  "timezone": "UTC"
+ },
+ "meta": {
+  "oge": {
+   "id": "WF05",
+   "version": 1,
+   "status": "DESIGNED",
+   "trigger": "webhook: brief.approved",
+   "api_route": "/v1/videos/generate",
+   "api_route_implemented": false,
+   "source_of_truth": "OGE PostgreSQL (ADR-002) — an n8n success is not a completed job without readback",
+   "sample_input": "samples/WF05.json"
+  }
+ }
+}

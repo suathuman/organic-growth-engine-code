@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oge.local/schemas/agent-task.v1.schema.json",
+  "title": "OGE agent bridge task contract, version 1",
+  "description": "One production task handed from Claude Code or a human to an executing agent (Codex). Immutable once queued.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract_version", "task_id", "brand", "task_type", "created_by", "owner", "dry_run", "inputs", "constraints", "budget", "output_dir", "acceptance"],
+  "properties": {
+    "contract_version": { "const": "1" },
+    "task_id": { "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" },
+    "brand": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,62}$", "description": "Brand slug; must exist in config/brands/<slug>.json and in oge.brands." },
+    "task_type": {
+      "enum": ["plan.production", "image.catalog", "image.detail", "image.scene", "video.keyframe_chain", "video.loop", "video.edit", "qc.review"]
+    },
+    "created_by": { "enum": ["claude", "human"] },
+    "owner": { "enum": ["codex", "claude", "human"], "description": "Which executor may claim the task." },
+    "dry_run": { "type": "boolean", "description": "true = plan/manifest stub only: no provider calls, no credits, no network." },
+    "max_attempts": { "type": "integer", "minimum": 1, "maximum": 10 },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["brief", "product_refs", "prompt_template_id", "parameters"],
+      "properties": {
+        "brief": { "type": "string", "minLength": 1, "maxLength": 20000 },
+        "product_refs": {
+          "type": "array", "maxItems": 40,
+          "items": { "type": "string", "pattern": "^/Volumes/MENTIS SSD/[^\\u0000]*$" }
+        },
+        "prompt_template_id": { "type": ["string", "null"], "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,40}$" },
+        "parameters": { "type": "object" },
+        "source_task_ids": {
+          "type": "array", "maxItems": 20,
+          "items": { "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" }
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["aspect", "timeout_s"],
+      "properties": {
+        "aspect": { "enum": ["1:1", "4:5", "3:4", "2:3", "9:16", "16:9"] },
+        "duration_s": { "type": ["number", "null"], "minimum": 0, "maximum": 180 },
+        "resolution": { "type": ["string", "null"], "pattern": "^(1k|2k|4k|720p|1080p|2160p)$" },
+        "count": { "type": "integer", "minimum": 1, "maximum": 50 },
+        "timeout_s": { "type": "integer", "minimum": 30, "maximum": 7200 }
+      }
+    },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["estimated_credits", "max_credits"],
+      "properties": {
+        "estimated_credits": { "type": "number", "minimum": 0, "maximum": 100000 },
+        "max_credits": { "type": "number", "minimum": 0, "maximum": 100000 }
+      }
+    },
+    "output_dir": { "type": "string", "pattern": "^/Volumes/MENTIS SSD/[^\\u0000]+$" },
+    "acceptance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["checks"],
+      "properties": {
+        "checks": {
+          "type": "array", "minItems": 1, "maxItems": 30,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "kind", "description"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9_-]{1,40}$" },
+              "kind": { "enum": ["file_exists", "file_count", "aspect", "duration", "matches_reference", "no_text_artifacts", "human_review", "custom"] },
+              "description": { "type": "string", "minLength": 1, "maxLength": 1000 },
+              "value": { "type": ["string", "number", "boolean", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "notes": { "type": "string", "maxLength": 4000 }
+  }
+}

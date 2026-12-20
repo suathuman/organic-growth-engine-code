@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OGE Guardian signer LaunchAgent TEMPLATE (WP-2, ADR-022) — NOT installed, NOT activated. Install only with the user's approval
+     (onboarding-checklist §9), after the admin keychain exists (step 1) and holds guardian/decision-signer + pg/oge_guardian.
+     Ideally under a SEPARATE macOS user (the isolation ADR-022 asks for): copy to that user's ~/Library/LaunchAgents/com.oge.guardian.plist,
+     then: launchctl bootstrap gui/$(id -u <that user>) <that file>. The worker reaches it only through the 0600 Unix socket below.
+     A locked admin keychain makes the privileged reads fail closed (the daemon exits; KeepAlive retries every 60 s). -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.oge.guardian</string>
+  <key>ProgramArguments</key><array>
+    <string>/bin/zsh</string><string>-lc</string>
+    <string>cd "/Volumes/MENTIS SSD/PROJEKTE/organic-growth-engine/code" &amp;&amp; exec pnpm -s tsx scripts/guardian-signerd.ts</string>
+  </array>
+  <key>EnvironmentVariables</key><dict>
+    <key>OGE_DB</key><string>oge_dev</string>
+    <key>OGE_GUARDIAN_SOCKET</key><string>/Volumes/MENTIS SSD/PROJEKTE/organic-growth-engine/daten/run/guardian.sock</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><dict><key>SuccessfulExit</key><false/></dict>
+  <key>ThrottleInterval</key><integer>60</integer>
+  <key>StandardOutPath</key><string>/Volumes/MENTIS SSD/PROJEKTE/organic-growth-engine/daten/logs/guardian.out.log</string>
+  <key>StandardErrorPath</key><string>/Volumes/MENTIS SSD/PROJEKTE/organic-growth-engine/daten/logs/guardian.err.log</string>
+</dict></plist>

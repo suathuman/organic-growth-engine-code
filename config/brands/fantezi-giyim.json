@@ -1,0 +1,39 @@
+{
+  "schema_version": "1",
+  "slug": "fantezi-giyim",
+  "display_name": "fantezi-giyim (women's lingerie / loungewear brand, working name)",
+  "status": "onboarding",
+  "project_root": "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim",
+  "brief": [
+    "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/dokumente/arastirma_2026-12-18/STRATEJI_TASLAK.md",
+    "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/dokumente/urun-kaynaklari_2026-12-18/ILK_SECKI.md"
+  ],
+  "research": [
+    "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/dokumente/arastirma_2026-12-18/RAPOR_2026-12-18.md",
+    "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/dokumente/arastirma_2026-12-18/KAYNAKLAR.csv",
+    "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/dokumente/urun-kaynaklari_2026-12-18/MAGAZALAR.md"
+  ],
+  "product_references": {
+    "catalogue": "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/dokumente/urun-kaynaklari_2026-12-18/URUNLER.csv",
+    "photo_dir": "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/daten/urun-referanslari",
+    "note": "Own product reference photos do not exist yet (library rule A0: front, back, inside, 3-6 details per product). Production tasks need them; dry runs do not."
+  },
+  "prompt_library": {
+    "templates_file": "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/dokumente/prompt-kutuphanesi/KIYAFET_PROMPT_KUTUPHANESI.md",
+    "template_id_regex": "^### ([A-G][0-9]+) ",
+    "extra": [
+      "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/dokumente/prompt-kutuphanesi/EN_IYI_PROMPTLAR.md",
+      "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/dokumente/prompt-kutuphanesi/PROMPT_INDEX.csv"
+    ]
+  },
+  "output_root": "/Volumes/MENTIS SSD/PROJEKTE/fantezi-giyim/ergebnisse/agent-bridge",
+  "budget": {
+    "credit_unit": "higgsfield_credits",
+    "suggested_daily_credit_cap": 0,
+    "note": "The enforced cap lives in oge.agent_brand_budgets and is set by the operator (agent-task set-cap). 0 = no paid work until the owner sets one."
+  },
+  "providers": {
+    "higgsfield": { "interface": "cli", "binary": "/Users/lenovo/.local/bin/higgsfield", "note": "CLI only, never the MCP connector. Account and credits per owner decision." }
+  },
+  "notes": "Shared context for Claude Code and Codex. The brand project is read-only for the bridge; deliverables go to output_root/<task folder>."
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OGE worker LaunchAgent TEMPLATE — NOT installed. Install only with the user's approval (onboarding-checklist §9):
+     replace __TENANT_ID__, copy to ~/Library/LaunchAgents/com.oge.worker.plist, then: launchctl bootstrap gui/$(id -u) <that file>.
+     KeepAlive restarts a crashed worker; the runner recovers expired leases itself (no duplicate effects). -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.oge.worker</string>
+  <key>ProgramArguments</key><array>
+    <string>/bin/zsh</string><string>-lc</string>
+    <string>cd "/Volumes/MENTIS SSD/PROJEKTE/organic-growth-engine/code" &amp;&amp; exec pnpm -s tsx apps/worker/runner.ts __TENANT_ID__</string>
+  </array>
+  <key>EnvironmentVariables</key><dict>
+    <key>OGE_DB</key><string>oge_dev</string>
+    <!-- YouTube: legal/editorial declarations, no code default (adapter google/youtube registers only when both are set). Scalpriva: not made for kids; 26 = Howto &amp; Style. -->
+    <key>OGE_YT_MADE_FOR_KIDS</key><string>false</string>
+    <key>OGE_YT_CATEGORY_ID</key><string>26</string>
+    <key>OGE_RUN_DIR</key><string>/Volumes/MENTIS SSD/PROJEKTE/organic-growth-engine/daten/run</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><dict><key>SuccessfulExit</key><false/></dict>
+  <key>ThrottleInterval</key><integer>30</integer>
+  <key>StandardOutPath</key><string>/Volumes/MENTIS SSD/PROJEKTE/organic-growth-engine/daten/logs/worker.out.log</string>
+  <key>StandardErrorPath</key><string>/Volumes/MENTIS SSD/PROJEKTE/organic-growth-engine/daten/logs/worker.err.log</string>
+</dict></plist>

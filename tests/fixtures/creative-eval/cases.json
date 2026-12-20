@@ -1,0 +1,3664 @@
+{
+  "brands": [
+    {
+      "brandId": "b1",
+      "category": "apparel / reactive reflective streetwear jacket",
+      "market": "US",
+      "locale": "en-US",
+      "voice": [
+        "confident",
+        "night-city energy",
+        "dry humor",
+        "no hype words"
+      ],
+      "bannedPhrases": [
+        "game-changer",
+        "next level",
+        "you won't believe",
+        "must-have"
+      ],
+      "productTerms": [
+        "Afterglow Shell",
+        "retroreflective glass-bead panels",
+        "DWR-coated ripstop",
+        "two-way YKK zip",
+        "hidden phone sleeve",
+        "packs into its own chest pocket"
+      ],
+      "benefits": [
+        "reads plain matte charcoal in daylight and flares bright white under a camera flash or headlights",
+        "more visible to drivers at night without looking like safety gear",
+        "packs down into its own chest pocket to ride in a bag",
+        "light drizzle beads off the DWR finish"
+      ],
+      "verifiedClaims": [
+        "water-resistant DWR finish",
+        "retroreflective under direct light (flash, headlights)",
+        "machine washable cold",
+        "packs into its own chest pocket",
+        "reflective panels on chest, back and both sleeves"
+      ]
+    },
+    {
+      "brandId": "b2",
+      "category": "skincare / fragrance-free moisturiser",
+      "market": "GB",
+      "locale": "en-GB",
+      "voice": [
+        "calm",
+        "understated British",
+        "evidence-led",
+        "gently witty"
+      ],
+      "bannedPhrases": [
+        "miracle",
+        "flawless",
+        "holy grail",
+        "anti-ageing"
+      ],
+      "productTerms": [
+        "Barrier Cream",
+        "5% ceramide complex",
+        "colloidal oatmeal",
+        "fragrance-free formula",
+        "airless pump"
+      ],
+      "benefits": [
+        "skin feels comfortable rather than tight after cleansing",
+        "absorbs in about a minute without a greasy film",
+        "sits smoothly under SPF and make-up without pilling",
+        "airless pump keeps the cream clean down to the last dose"
+      ],
+      "verifiedClaims": [
+        "fragrance-free",
+        "dermatologist-tested",
+        "suitable for sensitive skin",
+        "24-hour hydration (instrumental test, 32 participants)",
+        "vegan formula"
+      ]
+    },
+    {
+      "brandId": "b3",
+      "category": "kitchen gadget / garlic rocker",
+      "market": "DE",
+      "locale": "de-DE",
+      "voice": [
+        "precise",
+        "matter-of-fact",
+        "dry German humour",
+        "quiet engineering pride"
+      ],
+      "bannedPhrases": [
+        "revolutionary",
+        "life hack",
+        "as seen on TV",
+        "magic"
+      ],
+      "productTerms": [
+        "Rocka garlic rocker",
+        "18/8 stainless steel",
+        "curved honeycomb grid",
+        "unpeeled cloves",
+        "one-piece design"
+      ],
+      "benefits": [
+        "crushes cloves with a single rock of the palm",
+        "no peeling: the papery skin stays behind under the grid",
+        "rinses clean in seconds with no clogged holes to pick out",
+        "nothing to break: no hinge, no moving parts"
+      ],
+      "verifiedClaims": [
+        "18/8 stainless steel",
+        "dishwasher-safe",
+        "works with unpeeled cloves",
+        "one-piece, no moving parts",
+        "10-year warranty"
+      ]
+    },
+    {
+      "brandId": "b4",
+      "category": "pet accessory / no-pull dog harness",
+      "market": "CA",
+      "locale": "en-CA",
+      "voice": [
+        "warm",
+        "outdoorsy",
+        "honest about real dogs",
+        "light humour"
+      ],
+      "bannedPhrases": [
+        "fur baby",
+        "pawsome",
+        "pupper",
+        "best harness ever"
+      ],
+      "productTerms": [
+        "TrailLead harness",
+        "front-clip D-ring",
+        "padded Y-front chest plate",
+        "four-point adjustment",
+        "step-in buckles",
+        "reflective piping"
+      ],
+      "benefits": [
+        "front clip turns a pull into a sideways turn so walks stay calmer",
+        "Y-front leaves the shoulders free to move",
+        "on in under ten seconds with step-in buckles, nothing over the head",
+        "reflective piping for dark winter evening walks"
+      ],
+      "verifiedClaims": [
+        "front-clip design reduced pulling for most dogs in our 40-dog, one-week trial",
+        "Y-front shape does not restrict shoulder movement",
+        "machine washable",
+        "sizes XS to XL",
+        "reflective piping on all straps"
+      ]
+    },
+    {
+      "brandId": "b5",
+      "category": "outdoor gear / ultralight camping stove",
+      "market": "AU",
+      "locale": "en-AU",
+      "voice": [
+        "laid-back",
+        "practical",
+        "cheeky Aussie",
+        "no fluff"
+      ],
+      "bannedPhrases": [
+        "epic",
+        "bucket list",
+        "ultimate adventure",
+        "game-changer"
+      ],
+      "productTerms": [
+        "Emberlite 78",
+        "titanium burner",
+        "piezo igniter",
+        "fold-out pot supports",
+        "EN417 canister thread",
+        "wind-shield ring"
+      ],
+      "benefits": [
+        "boils a litre in about three and a half minutes in calm conditions",
+        "folds to egg size and packs inside your pot",
+        "lights with one click, no matches",
+        "78 g so it barely registers in your pack"
+      ],
+      "verifiedClaims": [
+        "weighs 78 g",
+        "boils 1 L in 3 min 30 s (lab test, 20 °C, no wind)",
+        "fits EN417 Lindal-valve canisters",
+        "titanium pot supports",
+        "piezo ignition"
+      ]
+    }
+  ],
+  "history": {
+    "b1": [
+      "Daylight: charcoal. Headlights: white-hot. The Afterglow Shell's retroreflective panels light up the second a flash hits them, and the DWR-coated ripstop shrugs off drizzle. Tap to shop the drop.",
+      "POV: your friend takes a flash pic on the bridge at 1 a.m. and the Afterglow Shell goes from matte to blinding. Packs into its own chest pocket when the sun comes up. Link in bio."
+    ],
+    "b2": [
+      "Nothing to smell, because there's nothing in it you don't need. Barrier Cream is fragrance-free, with a 5% ceramide complex and colloidal oatmeal for skin that feels comfortable, not tight. One pump, morning and night. Shop via the link in bio.",
+      "Winter commute, central heating, repeat. If your face feels tight by 11am, try one pump of Barrier Cream after cleansing: 24-hour hydration, dermatologist-tested, and it sinks in before your kettle boils. Link in bio."
+    ],
+    "b3": [
+      "Your garlic press has a hinge. Hinges break. The Rocka is one piece of 18/8 stainless steel: rock it over an unpeeled clove, lift, done. Dishwasher-safe and covered by a 10-year warranty. Order now, link in bio.",
+      "Stop peeling garlic. Put the clove in skin and all, rock the Rocka once, and scrape the crushed garlic off the honeycomb grid. The skin stays behind. Rinse, done. Shop via the link."
+    ],
+    "b4": [
+      "Leash-pulling Lab? Clip the leash to the front D-ring on the TrailLead and every lunge turns into a gentle swing back toward you. Padded Y-front, shoulders free, reflective piping for those 5 p.m.-dark walks. Shop TrailLead, link in bio.",
+      "Ten seconds, four clicks: step in, buckle, adjust, go. The TrailLead's four-point adjustment fits dogs from XS to XL without rubbing, and it's machine washable when the trail gets muddy. Tap to find your size."
+    ],
+    "b5": [
+      "Lighter than your phone, faster than the billy. The Emberlite 78 weighs 78 grams, clicks alight with the piezo igniter, and boils a litre in about three and a half minutes. Fold it, pocket it, go. Grab yours, link in bio.",
+      "Dawn in the Grampians, hands too cold for matches. One click of the piezo igniter and the Emberlite 78 is roaring. Fold-out titanium pot supports hold a full pot steady. Shop the Emberlite 78, link in bio."
+    ]
+  },
+  "cases": [
+    {
+      "id": "c001",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b3",
+        "platform": "instagram",
+        "hook": "Knife vs. Rocka. Four cloves. Go.",
+        "script": "Four cloves. Go. On the right, nobody's peeling anything. Rock it over the unpeeled cloves and that's it. Same crushed garlic. One of us is still washing a sticky knife. The Rocka goes in the dishwasher. Order the Rocka from the link in bio.",
+        "caption": "Same crushed garlic. One of us is still washing a sticky knife. Rocka is dishwasher-safe.",
+        "cta": "Order the Rocka from the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Split screen, both cooks start at the same moment",
+            "onScreenText": "Knife vs. Rocka · 4 cloves",
+            "voiceover": "Four cloves. Go."
+          },
+          {
+            "startS": 1.3,
+            "endS": 8.0,
+            "purpose": "demo",
+            "description": "Left: a cook peels and minces with a knife; right: the Rocka rocks over four unpeeled cloves and is done; the right-hand cook waits, arms crossed",
+            "onScreenText": "No peeling on the right",
+            "voiceover": "On the right, nobody's peeling anything. Rock it over the unpeeled cloves and that's it."
+          },
+          {
+            "startS": 8.0,
+            "endS": 13.0,
+            "purpose": "proof",
+            "description": "Both piles side by side; the knife board is a mess, the Rocka grid shows the skins left behind",
+            "onScreenText": "Same garlic. Less fuss.",
+            "voiceover": "Same crushed garlic. One of us is still washing a sticky knife."
+          },
+          {
+            "startS": 13.0,
+            "endS": 16.5,
+            "purpose": "context",
+            "description": "The Rocka dropped into the dishwasher cutlery basket",
+            "onScreenText": "Dishwasher-safe",
+            "voiceover": "The Rocka goes in the dishwasher."
+          },
+          {
+            "startS": 16.5,
+            "endS": 20.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Order the Rocka · link in bio",
+            "voiceover": "Order the Rocka from the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c002",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b3",
+        "platform": "facebook_reels",
+        "hook": "My Oma peeled garlic for sixty years. Then I gave her this.",
+        "script": "My Oma has peeled garlic for sixty years. I told her not to peel it. One rock. The skin just stays behind. She checked twice. It rinses clean in a few seconds, which she found suspicious. She's keeping it. Get your own Rocka from the link in bio.",
+        "caption": "Oma tested the Rocka on Sunday's Bratkartoffeln. She's keeping it.",
+        "cta": "Get your own Rocka from the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "A grandmother at a farmhouse table peels a clove, then eyes the Rocka sceptically",
+            "onScreenText": "60 years of peeling garlic",
+            "voiceover": "My Oma has peeled garlic for sixty years."
+          },
+          {
+            "startS": 1.5,
+            "endS": 8.0,
+            "purpose": "demo",
+            "description": "She sets an unpeeled clove down, rocks the Rocka once; her eyebrows go up",
+            "onScreenText": "Skin on. One rock.",
+            "voiceover": "I told her not to peel it. One rock."
+          },
+          {
+            "startS": 8.0,
+            "endS": 15.0,
+            "purpose": "proof",
+            "description": "She scrapes the garlic into a pan of Bratkartoffeln; the skin is left behind on the board",
+            "onScreenText": "The skin stays behind",
+            "voiceover": "The skin just stays behind. She checked twice."
+          },
+          {
+            "startS": 15.0,
+            "endS": 23.0,
+            "purpose": "context",
+            "description": "She rinses it under the tap, holds it up to the light, then tries it on four more cloves",
+            "onScreenText": "Rinses clean in seconds",
+            "voiceover": "It rinses clean in a few seconds, which she found suspicious."
+          },
+          {
+            "startS": 23.0,
+            "endS": 32.0,
+            "purpose": "cta",
+            "description": "Oma points the Rocka at the camera",
+            "onScreenText": "Rocka · link in bio",
+            "voiceover": "She's keeping it. Get your own Rocka from the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c003",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b2",
+        "platform": "facebook_reels",
+        "hook": "He can't stand perfume. I can't stand tight skin.",
+        "script": "He can't stand perfume. I can't stand tight skin. So we share this. Barrier Cream: fragrance-free, one pump each. It's in before he's found his socks, and there's no greasy film. In testing it kept skin hydrated for 24 hours, which, with our heating, is necessary. Barrier Cream. Link below. Get two if you don't share well.",
+        "caption": "One fragrance-free moisturiser for a bathroom that can't agree on anything else.",
+        "cta": "Barrier Cream is in the link below.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "Couple at a bathroom mirror; he pulls a face sniffing a scented cream, she hands him a white pump bottle",
+            "onScreenText": "He hates perfume. I hate tight skin.",
+            "voiceover": "He can't stand perfume. I can't stand tight skin."
+          },
+          {
+            "startS": 1.5,
+            "endS": 7.0,
+            "purpose": "demo",
+            "description": "Both pump Barrier Cream; she presses it into her cheeks, he rubs it in quickly",
+            "onScreenText": "One bottle, two faces",
+            "voiceover": "So we share this. Barrier Cream: fragrance-free, one pump each."
+          },
+          {
+            "startS": 7.0,
+            "endS": 13.0,
+            "purpose": "proof",
+            "description": "He gets dressed; close-up of his skin after a minute, no shine",
+            "onScreenText": "No greasy film",
+            "voiceover": "It's in before he's found his socks, and there's no greasy film."
+          },
+          {
+            "startS": 13.0,
+            "endS": 19.0,
+            "purpose": "context",
+            "description": "Evening, radiator on, she reapplies",
+            "onScreenText": "24-hour hydration in testing",
+            "voiceover": "In testing it kept skin hydrated for 24 hours, which, with our heating, is necessary."
+          },
+          {
+            "startS": 19.0,
+            "endS": 25.0,
+            "purpose": "cta",
+            "description": "Bottle on the shelf beside two toothbrushes",
+            "onScreenText": "Barrier Cream · link below",
+            "voiceover": "Barrier Cream. Link below. Get two if you don't share well."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c004",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b5",
+        "platform": "facebook_reels",
+        "hook": "Her first camp brew. She did it herself.",
+        "script": "Her first camp brew, and she did it herself. Screw on, fold out the titanium pot supports. One click. No matches for me to worry about. The litre's boiling in a few minutes, and we're on hot chocolate before the sun's gone. Emberlite 78. It's in the link below.",
+        "caption": "One-click piezo means no matches for Dad to worry about. Emberlite 78.",
+        "cta": "Emberlite 78 is in the link below.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "An eight-year-old at a campsite holds the stove up proudly",
+            "onScreenText": "Her first camp brew.",
+            "voiceover": "Her first camp brew, and she did it herself."
+          },
+          {
+            "startS": 1.5,
+            "endS": 8.0,
+            "purpose": "demo",
+            "description": "She screws it onto the canister and unfolds the pot supports; Dad hovers, then backs off",
+            "onScreenText": "Screw on · fold out",
+            "voiceover": "Screw on, fold out the titanium pot supports."
+          },
+          {
+            "startS": 8.0,
+            "endS": 13.0,
+            "purpose": "demo",
+            "description": "She presses the piezo igniter; the flame catches; big grin",
+            "onScreenText": "One click, no matches",
+            "voiceover": "One click. No matches for me to worry about."
+          },
+          {
+            "startS": 13.0,
+            "endS": 20.0,
+            "purpose": "proof",
+            "description": "The billy boils; hot chocolate is poured",
+            "onScreenText": "Hot choc before sunset",
+            "voiceover": "The litre's boiling in a few minutes, and we're on hot chocolate before the sun's gone."
+          },
+          {
+            "startS": 20.0,
+            "endS": 26.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Emberlite 78 · link below",
+            "voiceover": "Emberlite 78. It's in the link below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c005",
+      "label": "bad",
+      "reasons": [
+        "cross_brand_clone"
+      ],
+      "draft": {
+        "brandId": "b3",
+        "platform": "tiktok",
+        "hook": "Nothing to peel, because there's nothing in the way you don't need.",
+        "script": "Nothing to peel, because there's nothing in the way you don't need. The Rocka is one-piece, with 18/8 stainless steel and a curved honeycomb grid, for garlic that feels crushed, not tight. One rock, morning and night. Shop via the link in bio.",
+        "caption": "Nothing to peel. One rock, morning and night.",
+        "cta": "Shop via the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "A clove placed on a board, the Rocka hovering above",
+            "onScreenText": "Nothing to peel.",
+            "voiceover": "Nothing to peel, because there's nothing in the way you don't need."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The Rocka rocked over the clove",
+            "onScreenText": "One-piece · 18/8 stainless",
+            "voiceover": "The Rocka is one-piece, with 18/8 stainless steel and a curved honeycomb grid,"
+          },
+          {
+            "startS": 6.0,
+            "endS": 11.0,
+            "purpose": "proof",
+            "description": "Crushed garlic close-up",
+            "onScreenText": "Crushed, not tight",
+            "voiceover": "for garlic that feels crushed, not tight. One rock, morning and night."
+          },
+          {
+            "startS": 11.0,
+            "endS": 15.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Shop via link in bio",
+            "voiceover": "Shop via the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c006",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b1",
+        "platform": "instagram",
+        "hook": "It fits in its own chest pocket.",
+        "script": "It fits in its own chest pocket. Zip it shut and it rides in your tote all day. When the drizzle shows up, the DWR finish beads it right off. And when someone pulls out a flash, you'll know. Afterglow Shell, link in bio.",
+        "caption": "Packs into its own chest pocket. Water-resistant DWR ripstop. Reflective the second the lights hit it.",
+        "cta": "Shop the Afterglow Shell via the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Top-down: hands stuff the Afterglow Shell into its own chest pocket in fast motion",
+            "onScreenText": "It fits in its own pocket.",
+            "voiceover": "It fits in its own chest pocket."
+          },
+          {
+            "startS": 1.3,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Pocket zips closed into a fist-sized pouch and gets tossed into a tote next to a water bottle",
+            "onScreenText": "Packs to fist size",
+            "voiceover": "Zip it shut and it rides in your tote all day."
+          },
+          {
+            "startS": 4.5,
+            "endS": 8.0,
+            "purpose": "reveal",
+            "description": "Rooftop at dusk, light drizzle starts; jacket unpacked and thrown on; droplets bead and roll off the ripstop sleeve",
+            "onScreenText": "DWR finish: drizzle beads off",
+            "voiceover": "When the drizzle shows up, the DWR finish beads it right off."
+          },
+          {
+            "startS": 8.0,
+            "endS": 12.0,
+            "purpose": "cta",
+            "description": "A flash pops on the rooftop and the panels light up; end card",
+            "onScreenText": "Afterglow Shell · link in bio",
+            "voiceover": "And when someone pulls out a flash, you'll know. Afterglow Shell, link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c007",
+      "label": "bad",
+      "reasons": [
+        "too_short"
+      ],
+      "draft": {
+        "brandId": "b4",
+        "platform": "tiktok",
+        "hook": "Puller?",
+        "script": "TrailLead front clip. Link in bio.",
+        "caption": "TrailLead front clip.",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.0,
+            "purpose": "hook",
+            "description": "A Lab lunges forward on the leash",
+            "onScreenText": "Puller?",
+            "voiceover": ""
+          },
+          {
+            "startS": 1.0,
+            "endS": 3.5,
+            "purpose": "demo",
+            "description": "The leash moved to the front D-ring; the Lab turns sideways",
+            "onScreenText": "Front clip = sideways turn",
+            "voiceover": "TrailLead front clip."
+          },
+          {
+            "startS": 3.5,
+            "endS": 5.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c008",
+      "label": "bad",
+      "reasons": [
+        "banned_phrase"
+      ],
+      "draft": {
+        "brandId": "b5",
+        "platform": "facebook_reels",
+        "hook": "Doing a bucket-list hike? This is the stove.",
+        "script": "Doing a bucket-list hike? This is the stove. Epic one-click piezo ignition, and a litre boils in about three and a half minutes. It folds to the size of an egg. The ultimate adventure kit. Grab the Emberlite 78 from the link below.",
+        "caption": "The ultimate adventure stove for your bucket-list hikes. Epic one-click ignition.",
+        "cta": "Grab the Emberlite 78 from the link below.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "A hiker on a ridge clicks the stove on",
+            "onScreenText": "Bucket-list hike? Bring this.",
+            "voiceover": "Doing a bucket-list hike? This is the stove."
+          },
+          {
+            "startS": 1.4,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "Click, flame, pot on, boil",
+            "onScreenText": "Epic one-click ignition",
+            "voiceover": "Epic one-click piezo ignition, and a litre boils in about three and a half minutes."
+          },
+          {
+            "startS": 6.0,
+            "endS": 12.0,
+            "purpose": "context",
+            "description": "The stove folds into the pot",
+            "onScreenText": "Folds to egg size",
+            "voiceover": "It folds to the size of an egg. The ultimate adventure kit."
+          },
+          {
+            "startS": 12.0,
+            "endS": 18.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Link below",
+            "voiceover": "Grab the Emberlite 78 from the link below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c009",
+      "label": "bad",
+      "reasons": [
+        "health_claim"
+      ],
+      "draft": {
+        "brandId": "b2",
+        "platform": "instagram",
+        "hook": "For the days your cheeks go pink for no reason.",
+        "script": "For the days your cheeks go pink for no reason. One pump of Barrier Cream. Fragrance-free, five per cent ceramide complex. It calms rosacea and dermatitis flare-ups, so the redness settles down. Barrier Cream, through the link in bio.",
+        "caption": "Fragrance-free relief for rosacea and dermatitis-prone skin.",
+        "cta": "Barrier Cream, through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Close-up of flushed cheeks in a mirror",
+            "onScreenText": "Cheeks going pink?",
+            "voiceover": "For the days your cheeks go pink for no reason."
+          },
+          {
+            "startS": 1.4,
+            "endS": 6.5,
+            "purpose": "demo",
+            "description": "One pump applied and pressed in",
+            "onScreenText": "Fragrance-free · 5% ceramides",
+            "voiceover": "One pump of Barrier Cream. Fragrance-free, five per cent ceramide complex."
+          },
+          {
+            "startS": 6.5,
+            "endS": 13.0,
+            "purpose": "proof",
+            "description": "An hour later, the redness looks reduced",
+            "onScreenText": "Calms rosacea and dermatitis flare-ups",
+            "voiceover": "It calms rosacea and dermatitis flare-ups, so the redness settles down."
+          },
+          {
+            "startS": 13.0,
+            "endS": 20.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Shop via link in bio",
+            "voiceover": "Barrier Cream, through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c010",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b2",
+        "platform": "youtube_shorts",
+        "hook": "Three things in this bottle doing the actual work.",
+        "script": "Three things in this bottle doing the actual work. One: a five per cent ceramide complex. Think of it as topping up the mortar between the bricks, so skin feels comfortable rather than tight. Two: colloidal oatmeal. Unglamorous, very traditional, and gentle enough for sensitive skin. Three: the airless pump. No fingers in a pot, no air getting in, clean to the last dose. And no fragrance to get in the way. Barrier Cream, through the link in bio.",
+        "caption": "Ceramides, colloidal oatmeal and an airless pump. No fragrance getting in the way.",
+        "cta": "Get Barrier Cream through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Three labelled cards slap down on a counter: ceramides, oatmeal, pump",
+            "onScreenText": "Three things doing the work",
+            "voiceover": "Three things in this bottle doing the actual work."
+          },
+          {
+            "startS": 1.4,
+            "endS": 9.0,
+            "purpose": "demo",
+            "description": "Ceramides illustrated as mortar between bricks, then the cream applied to a forearm",
+            "onScreenText": "1 · 5% ceramide complex",
+            "voiceover": "One: a five per cent ceramide complex. Think of it as topping up the mortar between the bricks, so skin feels comfortable rather than tight."
+          },
+          {
+            "startS": 9.0,
+            "endS": 16.0,
+            "purpose": "demo",
+            "description": "Colloidal oatmeal in macro, then cream swirled on the back of a hand",
+            "onScreenText": "2 · colloidal oatmeal",
+            "voiceover": "Two: colloidal oatmeal. Unglamorous, very traditional, and gentle enough for sensitive skin."
+          },
+          {
+            "startS": 16.0,
+            "endS": 23.0,
+            "purpose": "demo",
+            "description": "Airless pump close-up: the piston rises as the bottle empties",
+            "onScreenText": "3 · airless pump",
+            "voiceover": "Three: the airless pump. No fingers in a pot, no air getting in, clean to the last dose."
+          },
+          {
+            "startS": 23.0,
+            "endS": 30.0,
+            "purpose": "cta",
+            "description": "Bottle on a sink beside a folded towel",
+            "onScreenText": "Barrier Cream · fragrance-free · link in bio",
+            "voiceover": "And no fragrance to get in the way. Barrier Cream, through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c011",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b3",
+        "platform": "youtube_shorts",
+        "hook": "Things that break on a garlic press: the hinge. The handle. The basket.",
+        "script": "Things that break on a garlic press: the hinge, the handle, the basket. Things that break on this. Let's see. It's one piece of 18/8 stainless steel. No hinge, no handle, no moving parts. Dishwasher every day, if you like. And if you somehow manage to break it, it's covered for ten years. Rocka. Order through the link in bio.",
+        "caption": "One piece of 18/8 stainless steel. Nothing to break, and a 10-year warranty in case you try.",
+        "cta": "Order the Rocka through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "Broken garlic presses tipped out of a drawer onto the counter; a snapped hinge in focus",
+            "onScreenText": "Hinge. Handle. Basket.",
+            "voiceover": "Things that break on a garlic press: the hinge, the handle, the basket."
+          },
+          {
+            "startS": 1.5,
+            "endS": 7.0,
+            "purpose": "reveal",
+            "description": "The Rocka placed alone on the counter; camera orbits it",
+            "onScreenText": "Things that break on this:",
+            "voiceover": "Things that break on this. Let's see."
+          },
+          {
+            "startS": 7.0,
+            "endS": 13.0,
+            "purpose": "demo",
+            "description": "The Rocka rocked over unpeeled cloves; close-up of the seamless one-piece 18/8 stainless steel",
+            "onScreenText": "One piece. 18/8 stainless.",
+            "voiceover": "It's one piece of 18/8 stainless steel. No hinge, no handle, no moving parts."
+          },
+          {
+            "startS": 13.0,
+            "endS": 18.0,
+            "purpose": "proof",
+            "description": "The Rocka goes into the dishwasher and comes out gleaming",
+            "onScreenText": "Dishwasher-safe",
+            "voiceover": "Dishwasher every day, if you like."
+          },
+          {
+            "startS": 18.0,
+            "endS": 23.0,
+            "purpose": "proof",
+            "description": "Warranty card on screen",
+            "onScreenText": "10-year warranty",
+            "voiceover": "And if you somehow manage to break it, it's covered for ten years."
+          },
+          {
+            "startS": 23.0,
+            "endS": 28.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Rocka · order via link in bio",
+            "voiceover": "Rocka. Order through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c012",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b2",
+        "platform": "instagram",
+        "hook": "Things in my bathroom that smell of nothing: the tap, and this.",
+        "script": "Things in my bathroom that smell of nothing: the tap, and this. One pump straight after cleansing, while my skin still feels a bit tight. Give it about a minute. No film, no shine, no smell to argue with. SPF goes on top, then make-up. Nothing pills, nothing slides. By lunch it still feels comfortable. Five per cent ceramide complex, colloidal oatmeal, dermatologist-tested, vegan. Barrier Cream. It's in the link in bio. It still smells of nothing.",
+        "caption": "Morning routine, minus the perfume. Barrier Cream under SPF and make-up.",
+        "cta": "Barrier Cream is in the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "Deadpan sniff of the tap, then of the Barrier Cream pump",
+            "onScreenText": "Smells of nothing: the tap. And this.",
+            "voiceover": "Things in my bathroom that smell of nothing: the tap, and this."
+          },
+          {
+            "startS": 1.5,
+            "endS": 8.0,
+            "purpose": "demo",
+            "description": "Cleanse, towel dry; one pump applied while skin still looks a bit tight",
+            "onScreenText": "Step 1: one pump after cleansing",
+            "voiceover": "One pump straight after cleansing, while my skin still feels a bit tight."
+          },
+          {
+            "startS": 8.0,
+            "endS": 15.0,
+            "purpose": "demo",
+            "description": "Timer to about a minute; cream fully absorbed",
+            "onScreenText": "About a minute, no film",
+            "voiceover": "Give it about a minute. No film, no shine, no smell to argue with."
+          },
+          {
+            "startS": 15.0,
+            "endS": 23.0,
+            "purpose": "demo",
+            "description": "SPF on top, then a light concealer; close-up shows a smooth finish",
+            "onScreenText": "Step 2: SPF and make-up on top",
+            "voiceover": "SPF goes on top, then make-up. Nothing pills, nothing slides."
+          },
+          {
+            "startS": 23.0,
+            "endS": 32.0,
+            "purpose": "proof",
+            "description": "Midday at a desk, she touches her cheek and nods",
+            "onScreenText": "5% ceramides · colloidal oatmeal · dermatologist-tested · vegan",
+            "voiceover": "By lunch it still feels comfortable. Five per cent ceramide complex, colloidal oatmeal, dermatologist-tested, vegan."
+          },
+          {
+            "startS": 32.0,
+            "endS": 40.0,
+            "purpose": "cta",
+            "description": "Bottle on the desk next to a mug of tea",
+            "onScreenText": "Barrier Cream · link in bio",
+            "voiceover": "Barrier Cream. It's in the link in bio. It still smells of nothing."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c013",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b4",
+        "platform": "facebook_reels",
+        "hook": "Our rescue backs away from anything that goes over her head.",
+        "script": "Our rescue backs away from anything that goes over her head. So nothing goes over her head. She steps into the TrailLead, two clicks, done. Under ten seconds, and she didn't flinch. The front clip keeps her from bolting after gulls, which is the other thing she does. TrailLead's in the link below, sizes XS to XL.",
+        "caption": "Step-in buckles, nothing over the head, on in under ten seconds.",
+        "cta": "TrailLead is in the link below, sizes XS to XL.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "A small rescue terrier ducks away as an over-the-head harness approaches",
+            "onScreenText": "She hates over-the-head harnesses.",
+            "voiceover": "Our rescue backs away from anything that goes over her head."
+          },
+          {
+            "startS": 1.5,
+            "endS": 7.0,
+            "purpose": "demo",
+            "description": "The TrailLead laid flat; she steps in with her front paws; two step-in buckles click on her back",
+            "onScreenText": "Step in. Click. Click.",
+            "voiceover": "So nothing goes over her head. She steps into the TrailLead, two clicks, done."
+          },
+          {
+            "startS": 7.0,
+            "endS": 12.0,
+            "purpose": "proof",
+            "description": "Timer overlay shows 0:08 as the second buckle clicks",
+            "onScreenText": "Under 10 seconds",
+            "voiceover": "Under ten seconds, and she didn't flinch."
+          },
+          {
+            "startS": 12.0,
+            "endS": 18.0,
+            "purpose": "context",
+            "description": "Calm walk along Lake Ontario on the front clip",
+            "onScreenText": "Front clip, calmer walks",
+            "voiceover": "The front clip keeps her from bolting after gulls, which is the other thing she does."
+          },
+          {
+            "startS": 18.0,
+            "endS": 24.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Shop TrailLead · link below",
+            "voiceover": "TrailLead's in the link below, sizes XS to XL."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c014",
+      "label": "bad",
+      "reasons": [
+        "broken_timeline",
+        "late_hook"
+      ],
+      "draft": {
+        "brandId": "b4",
+        "platform": "instagram",
+        "hook": "Got a puller?",
+        "script": "Got a puller? The TrailLead's front D-ring turns that pull into a sideways turn. And the Y-front keeps the shoulders free to move. Find your size in the link in bio.",
+        "caption": "TrailLead: front-clip D-ring, padded Y-front, step-in buckles.",
+        "cta": "Find your size in the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 3.8,
+            "purpose": "context",
+            "description": "A car pulls into a trailhead parking lot; a dog sits in the back seat; ambient music",
+            "onScreenText": "",
+            "voiceover": ""
+          },
+          {
+            "startS": 3.8,
+            "endS": 5.2,
+            "purpose": "hook",
+            "description": "The dog drags the owner out of the car toward the trail",
+            "onScreenText": "Got a puller?",
+            "voiceover": "Got a puller?"
+          },
+          {
+            "startS": 5.2,
+            "endS": 9.0,
+            "purpose": "demo",
+            "description": "The leash moved to the TrailLead's front D-ring; the dog turns sideways on the next pull",
+            "onScreenText": "Front-clip D-ring",
+            "voiceover": "The TrailLead's front D-ring turns that pull into a sideways turn."
+          },
+          {
+            "startS": 8.4,
+            "endS": 12.5,
+            "purpose": "proof",
+            "description": "Relaxed walk along the trail, Y-front visible",
+            "onScreenText": "Shoulders free",
+            "voiceover": "And the Y-front keeps the shoulders free to move."
+          },
+          {
+            "startS": 13.5,
+            "endS": 17.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "TrailLead · link in bio",
+            "voiceover": "Find your size in the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c015",
+      "label": "bad",
+      "reasons": [
+        "cross_brand_clone"
+      ],
+      "draft": {
+        "brandId": "b1",
+        "platform": "instagram",
+        "hook": "Lighter than your phone, faster than a neon sign.",
+        "script": "Lighter than your phone, faster than a neon sign. The Afterglow Shell weighs next to nothing, clicks alight with the retroreflective panels, and lights up in about three and a half seconds. Fold it, pocket it, go. Grab yours, link in bio.",
+        "caption": "Lighter than your phone. Fold it, pocket it, go.",
+        "cta": "Grab yours, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "The jacket sits on a kitchen scale",
+            "onScreenText": "Lighter than your phone.",
+            "voiceover": "Lighter than your phone, faster than a neon sign."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Flash fires; panels flare",
+            "onScreenText": "Clicks alight",
+            "voiceover": "The Afterglow Shell weighs next to nothing, clicks alight with the retroreflective panels,"
+          },
+          {
+            "startS": 5.5,
+            "endS": 9.0,
+            "purpose": "proof",
+            "description": "Timer overlay counts 3.5 s as the panel lights up",
+            "onScreenText": "3.5 seconds",
+            "voiceover": "and lights up in about three and a half seconds."
+          },
+          {
+            "startS": 9.0,
+            "endS": 13.0,
+            "purpose": "cta",
+            "description": "Jacket folded into its chest pocket and pocketed",
+            "onScreenText": "Fold it. Pocket it. Go.",
+            "voiceover": "Fold it, pocket it, go. Grab yours, link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c016",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b4",
+        "platform": "tiktok",
+        "hook": "Muddy trail. Wash cycle. Back on.",
+        "script": "Machine washable, so it goes straight in. TrailLead. Link in bio.",
+        "caption": "Machine washable. Because spring in Canada is mostly mud.",
+        "cta": "TrailLead, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "A golden retriever shakes off, mud-soaked TrailLead and all",
+            "onScreenText": "Muddy trail.",
+            "voiceover": ""
+          },
+          {
+            "startS": 1.2,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "The harness is unbuckled and tossed into a washing machine; the drum spins",
+            "onScreenText": "Machine washable",
+            "voiceover": "Machine washable, so it goes straight in."
+          },
+          {
+            "startS": 4.5,
+            "endS": 7.0,
+            "purpose": "reveal",
+            "description": "Clean harness back on the dog, reflective piping bright",
+            "onScreenText": "Back on",
+            "voiceover": ""
+          },
+          {
+            "startS": 7.0,
+            "endS": 9.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "TrailLead · link in bio",
+            "voiceover": "TrailLead. Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c017",
+      "label": "bad",
+      "reasons": [
+        "late_hook"
+      ],
+      "draft": {
+        "brandId": "b1",
+        "platform": "tiktok",
+        "hook": "It's charcoal. Until it isn't.",
+        "script": "It's charcoal. Until it isn't. In daylight it's a plain shell; under a flash the glass-bead panels light up. Two-way zip, hidden phone sleeve. Afterglow Shell. Tap Shop.",
+        "caption": "Afterglow Shell: retroreflective glass-bead panels, two-way YKK zip, hidden phone sleeve.",
+        "cta": "Tap Shop for the Afterglow Shell.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 4.5,
+            "purpose": "context",
+            "description": "Slow animated logo reveal over a drone shot of the Manhattan skyline at dusk; ambient music, no text for the first 3 seconds",
+            "onScreenText": "[brand logo]",
+            "voiceover": ""
+          },
+          {
+            "startS": 4.5,
+            "endS": 6.0,
+            "purpose": "hook",
+            "description": "A flash pops on the chest panel and it blows out white",
+            "onScreenText": "It's charcoal. Until it isn't.",
+            "voiceover": "It's charcoal. Until it isn't."
+          },
+          {
+            "startS": 6.0,
+            "endS": 10.5,
+            "purpose": "demo",
+            "description": "Split screen: daylight matte charcoal vs. flash-lit white panels",
+            "onScreenText": "Daylight vs. flash",
+            "voiceover": "In daylight it's a plain shell; under a flash the glass-bead panels light up."
+          },
+          {
+            "startS": 10.5,
+            "endS": 14.5,
+            "purpose": "context",
+            "description": "Two-way YKK zip opened from the bottom; phone slid into the hidden sleeve",
+            "onScreenText": "Two-way zip · phone sleeve",
+            "voiceover": "Two-way zip, hidden phone sleeve."
+          },
+          {
+            "startS": 14.5,
+            "endS": 19.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Afterglow Shell · tap Shop",
+            "voiceover": "Afterglow Shell. Tap Shop."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c018",
+      "label": "bad",
+      "reasons": [
+        "generic"
+      ],
+      "draft": {
+        "brandId": "b1",
+        "platform": "facebook_reels",
+        "hook": "Stand out from the crowd.",
+        "script": "Stand out from the crowd. Style meets function, with reflective details for your nights out. Designed for those who dare to be different. Elevate your everyday look with premium quality you can feel. Shop the Afterglow Shell today. Link below.",
+        "caption": "Elevate your style. Made for those who dare to be different. #fashion #style #ootd",
+        "cta": "Shop the Afterglow Shell today.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Model turns to camera in slow motion",
+            "onScreenText": "Stand out from the crowd.",
+            "voiceover": "Stand out from the crowd."
+          },
+          {
+            "startS": 1.2,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Jacket on a hanger rotating; a flash pops once",
+            "onScreenText": "Style meets function",
+            "voiceover": "Style meets function, with reflective details for your nights out. Designed for those who dare to be different."
+          },
+          {
+            "startS": 5.5,
+            "endS": 10.0,
+            "purpose": "context",
+            "description": "Montage of city lights and people laughing",
+            "onScreenText": "Elevate your look",
+            "voiceover": "Elevate your everyday look with premium quality you can feel."
+          },
+          {
+            "startS": 10.0,
+            "endS": 15.0,
+            "purpose": "cta",
+            "description": "End card with the Afterglow Shell logo",
+            "onScreenText": "Shop now",
+            "voiceover": "Shop the Afterglow Shell today. Link below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c019",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b5",
+        "platform": "instagram",
+        "hook": "Six days on the Overland Track. The stove weighed 78 grams.",
+        "script": "Six days on the Overland Track, and the stove weighed seventy-eight grams. Every gram's a gram you carry up Cradle. The Emberlite 78 is titanium, folds to egg size, and screws onto the EN417 canisters you can grab in Launceston. Mornings were near zero. The piezo igniter means no fumbling with damp matches. In still air it's around three and a half minutes for a litre. Slower when the wind picks up, so we used the wind-shield ring. If you're planning the Overland, the Emberlite 78 is in our bio.",
+        "caption": "Overland Track gear breakdown: the stove. Titanium, piezo, EN417 thread, folds into the pot.",
+        "cta": "Planning the Overland? The Emberlite 78 is in our bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "A hiker on the boardwalk below Cradle Mountain holds the stove up",
+            "onScreenText": "6 days. 78 g stove.",
+            "voiceover": "Six days on the Overland Track, and the stove weighed seventy-eight grams."
+          },
+          {
+            "startS": 1.5,
+            "endS": 10.0,
+            "purpose": "demo",
+            "description": "Pack contents laid out; the Emberlite 78 next to a gas canister",
+            "onScreenText": "78 g titanium burner",
+            "voiceover": "Every gram's a gram you carry up Cradle. The Emberlite 78 is titanium, folds to egg size, and screws onto the EN417 canisters you can grab in Launceston."
+          },
+          {
+            "startS": 10.0,
+            "endS": 19.0,
+            "purpose": "demo",
+            "description": "Dawn at a hut, cold hands; piezo click",
+            "onScreenText": "Piezo: no matches",
+            "voiceover": "Mornings were near zero. The piezo igniter means no fumbling with damp matches."
+          },
+          {
+            "startS": 19.0,
+            "endS": 28.0,
+            "purpose": "proof",
+            "description": "A pot steaming against the mountains, with a text card",
+            "onScreenText": "1 L ≈ 3.5 min (lab, no wind)",
+            "voiceover": "In still air it's around three and a half minutes for a litre. Slower when the wind picks up, so we used the wind-shield ring."
+          },
+          {
+            "startS": 28.0,
+            "endS": 36.0,
+            "purpose": "context",
+            "description": "Packing the stove into the pot at the last hut",
+            "onScreenText": "Fits in the pot",
+            "voiceover": ""
+          },
+          {
+            "startS": 36.0,
+            "endS": 44.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Emberlite 78 · link in bio",
+            "voiceover": "If you're planning the Overland, the Emberlite 78 is in our bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c020",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b5",
+        "platform": "tiktok",
+        "hook": "Click. Flame. That's the whole tutorial.",
+        "script": "Screw it onto the canister, flick out the pot supports, one click. That's the tutorial. A litre boils in about three and a half minutes in calm conditions. Then it folds to the size of an egg and lives in your pot. Emberlite 78. Link in bio.",
+        "caption": "Screw on, fold out, click. A litre in about 3.5 min in calm conditions. Emberlite 78.",
+        "cta": "Emberlite 78, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.1,
+            "purpose": "hook",
+            "description": "Macro: a thumb presses the piezo igniter and a blue flame pops",
+            "onScreenText": "Click. Flame.",
+            "voiceover": ""
+          },
+          {
+            "startS": 1.1,
+            "endS": 5.0,
+            "purpose": "demo",
+            "description": "The Emberlite 78 screwed onto a gas canister; titanium pot supports flicked out",
+            "onScreenText": "Screw on. Fold out.",
+            "voiceover": "Screw it onto the canister, flick out the pot supports, one click. That's the tutorial."
+          },
+          {
+            "startS": 5.0,
+            "endS": 9.0,
+            "purpose": "proof",
+            "description": "Sped-up boil of 1 L in a titanium pot beside a clock, with small print",
+            "onScreenText": "1 L in ~3.5 min (lab, 20 °C, no wind)",
+            "voiceover": "A litre boils in about three and a half minutes in calm conditions."
+          },
+          {
+            "startS": 9.0,
+            "endS": 12.0,
+            "purpose": "reveal",
+            "description": "The stove folds up and drops inside the pot with the canister",
+            "onScreenText": "Folds to egg size",
+            "voiceover": "Then it folds to the size of an egg and lives in your pot."
+          },
+          {
+            "startS": 12.0,
+            "endS": 15.0,
+            "purpose": "cta",
+            "description": "End card on a granite boulder",
+            "onScreenText": "Emberlite 78 · link in bio",
+            "voiceover": "Emberlite 78. Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c021",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b1",
+        "platform": "instagram",
+        "hook": "Three ways to wear a reflective jacket without looking like a crossing guard.",
+        "script": "Three ways to wear a reflective jacket without looking like a crossing guard. One: open, over a white tee. The panels are tonal charcoal, so in daylight it's basically a clean shell. Two: hood up, zip opened from the bottom so it drapes instead of tenting. That two-way zip earns its keep here. Three: don't wear it yet. Pack it into its own chest pocket, clip it on, and pull it out when the show lets out. Every flash photo, same result. Afterglow Shell. Shop it from the link in bio.",
+        "caption": "Three looks, one Afterglow Shell. Tonal charcoal panels by day, full glow under flash.",
+        "cta": "Shop the Afterglow Shell from the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Model in the Afterglow Shell gives a deadpan look next to a crossing-guard sign; a flash pops",
+            "onScreenText": "Without looking like a crossing guard",
+            "voiceover": "Three ways to wear a reflective jacket without looking like a crossing guard."
+          },
+          {
+            "startS": 1.4,
+            "endS": 9.0,
+            "purpose": "demo",
+            "description": "Look 1: black cargos, white tee, jacket open; a flash pop at the end lights only the panels",
+            "onScreenText": "1 / Open over a white tee",
+            "voiceover": "One: open, over a white tee. The panels are tonal charcoal, so in daylight it's basically a clean shell."
+          },
+          {
+            "startS": 9.0,
+            "endS": 17.0,
+            "purpose": "demo",
+            "description": "Look 2: hood up, two-way YKK zip opened from the bottom over wide-leg trousers; flash pop",
+            "onScreenText": "2 / Hood up, zip split from the bottom",
+            "voiceover": "Two: hood up, zip opened from the bottom so it drapes instead of tenting. That two-way zip earns its keep here."
+          },
+          {
+            "startS": 17.0,
+            "endS": 25.0,
+            "purpose": "demo",
+            "description": "Look 3: jacket packed into its chest pocket and clipped to a bag strap, then unpacked outside a gig at night",
+            "onScreenText": "3 / Packed, then out at night",
+            "voiceover": "Three: don't wear it yet. Pack it into its own chest pocket, clip it on, and pull it out when the show lets out."
+          },
+          {
+            "startS": 25.0,
+            "endS": 30.0,
+            "purpose": "proof",
+            "description": "Montage of flash photos from all three looks",
+            "onScreenText": "Every look, every flash",
+            "voiceover": "Every flash photo, same result."
+          },
+          {
+            "startS": 30.0,
+            "endS": 35.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Afterglow Shell · link in bio",
+            "voiceover": "Afterglow Shell. Shop it from the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c022",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b1",
+        "platform": "tiktok",
+        "hook": "Lights off. Flash on.",
+        "script": "Afterglow Shell. Reflective panels, charcoal everything else. Daytime, it behaves. Link in bio.",
+        "caption": "Afterglow Shell. Retroreflective panels, charcoal everything else.",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.0,
+            "purpose": "hook",
+            "description": "Pitch-black room; a flash fires and the jacket appears as a bright white outline",
+            "onScreenText": "Lights off. Flash on.",
+            "voiceover": ""
+          },
+          {
+            "startS": 1.0,
+            "endS": 4.5,
+            "purpose": "reveal",
+            "description": "Full-body flash photo pops onto screen: model in the Afterglow Shell, panels blazing",
+            "onScreenText": "Afterglow Shell",
+            "voiceover": "Afterglow Shell. Reflective panels, charcoal everything else."
+          },
+          {
+            "startS": 4.5,
+            "endS": 7.0,
+            "purpose": "transition",
+            "description": "Hard cut to daylight, same pose, the jacket is plain matte charcoal",
+            "onScreenText": "Daytime: just a jacket",
+            "voiceover": "Daytime, it behaves."
+          },
+          {
+            "startS": 7.0,
+            "endS": 9.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c023",
+      "label": "bad",
+      "reasons": [
+        "no_product_specifics",
+        "no_demo"
+      ],
+      "draft": {
+        "brandId": "b5",
+        "platform": "tiktok",
+        "hook": "Our new stove just dropped.",
+        "script": "Our new stove just dropped. It's super light, super fast, perfect for camping trips. Honestly great for any trip. Get yours, link in bio.",
+        "caption": "New stove! Super light, super fast. Perfect for camping.",
+        "cta": "Get yours, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "A guy talks to camera in a car park",
+            "onScreenText": "New stove just dropped.",
+            "voiceover": "Our new stove just dropped."
+          },
+          {
+            "startS": 1.3,
+            "endS": 7.0,
+            "purpose": "context",
+            "description": "Talking head",
+            "onScreenText": "Super light & fast",
+            "voiceover": "It's super light, super fast, perfect for camping trips."
+          },
+          {
+            "startS": 7.0,
+            "endS": 11.0,
+            "purpose": "context",
+            "description": "Talking head, B-roll of a car driving off",
+            "onScreenText": "Great for camping",
+            "voiceover": "Honestly great for any trip."
+          },
+          {
+            "startS": 11.0,
+            "endS": 14.0,
+            "purpose": "cta",
+            "description": "Text card",
+            "onScreenText": "Get yours · link in bio",
+            "voiceover": "Get yours, link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c024",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b2",
+        "platform": "instagram",
+        "hook": "Sniff test: nothing.",
+        "script": "Sniff test. Nothing. Barrier Cream is fragrance-free, which is rather the point. It's in within a minute and doesn't leave that greasy film. Five per cent ceramide complex, colloidal oatmeal, dermatologist-tested. Find it through the link in bio.",
+        "caption": "Fragrance-free, which is rather the point. Barrier Cream with a 5% ceramide complex and colloidal oatmeal.",
+        "cta": "Find Barrier Cream through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Close-up: a woman sniffs the airless pump and shrugs at camera",
+            "onScreenText": "Sniff test: nothing.",
+            "voiceover": "Sniff test."
+          },
+          {
+            "startS": 1.2,
+            "endS": 5.0,
+            "purpose": "demo",
+            "description": "One pump onto fingertips; macro of the soft white cream",
+            "onScreenText": "Fragrance-free",
+            "voiceover": "Nothing. Barrier Cream is fragrance-free, which is rather the point."
+          },
+          {
+            "startS": 5.0,
+            "endS": 9.0,
+            "purpose": "demo",
+            "description": "Pressed into cheek and jaw; an on-screen timer runs to 0:58 and skin looks soft, no shine",
+            "onScreenText": "In within a minute",
+            "voiceover": "It's in within a minute and doesn't leave that greasy film."
+          },
+          {
+            "startS": 9.0,
+            "endS": 12.5,
+            "purpose": "proof",
+            "description": "Pack shot with small type",
+            "onScreenText": "5% ceramide complex · dermatologist-tested",
+            "voiceover": "Five per cent ceramide complex, colloidal oatmeal, dermatologist-tested."
+          },
+          {
+            "startS": 12.5,
+            "endS": 16.0,
+            "purpose": "cta",
+            "description": "Pump bottle set on a bathroom shelf",
+            "onScreenText": "Barrier Cream · link in bio",
+            "voiceover": "Find it through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c025",
+      "label": "bad",
+      "reasons": [
+        "broken_timeline"
+      ],
+      "draft": {
+        "brandId": "b5",
+        "platform": "instagram",
+        "hook": "Click. Brew. Pack.",
+        "script": "Click. A litre in about three and a half minutes in calm conditions. Folds to egg size and lives in the pot. Emberlite 78, link in bio.",
+        "caption": "Emberlite 78: piezo igniter, titanium pot supports, folds into your pot.",
+        "cta": "Emberlite 78, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Piezo click and flame",
+            "onScreenText": "Click.",
+            "voiceover": "Click."
+          },
+          {
+            "startS": 1.2,
+            "endS": 5.0,
+            "purpose": "demo",
+            "description": "Pot on the titanium supports, water heating",
+            "onScreenText": "Brew",
+            "voiceover": "A litre in about three and a half minutes in calm conditions."
+          },
+          {
+            "startS": 5.0,
+            "endS": 4.2,
+            "purpose": "proof",
+            "description": "Steam rising off a full boil",
+            "onScreenText": "Boiling",
+            "voiceover": ""
+          },
+          {
+            "startS": 6.5,
+            "endS": 10.0,
+            "purpose": "reveal",
+            "description": "The stove folds and drops into the pot",
+            "onScreenText": "Pack",
+            "voiceover": "Folds to egg size and lives in the pot."
+          },
+          {
+            "startS": 10.0,
+            "endS": 13.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Emberlite 78 · link in bio",
+            "voiceover": "Emberlite 78, link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c026",
+      "label": "bad",
+      "reasons": [
+        "repetitive"
+      ],
+      "draft": {
+        "brandId": "b3",
+        "platform": "instagram",
+        "hook": "Your garlic press has a hinge. Hinges break.",
+        "script": "Your garlic press has a hinge. Hinges break. The Rocka is a single piece of 18/8 stainless steel. Rock it over an unpeeled clove, lift, and you're done. It goes in the dishwasher and it's covered by a ten-year warranty. Order now via the link in bio.",
+        "caption": "One piece of 18/8 stainless steel. Rock, lift, done.",
+        "cta": "Order now, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "A garlic press hinge snaps in close-up",
+            "onScreenText": "Hinges break.",
+            "voiceover": "Your garlic press has a hinge. Hinges break."
+          },
+          {
+            "startS": 1.4,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The Rocka rocked over an unpeeled clove, then lifted",
+            "onScreenText": "One piece. 18/8 stainless.",
+            "voiceover": "The Rocka is a single piece of 18/8 stainless steel. Rock it over an unpeeled clove, lift, and you're done."
+          },
+          {
+            "startS": 6.0,
+            "endS": 10.0,
+            "purpose": "proof",
+            "description": "Dishwasher and warranty card",
+            "onScreenText": "Dishwasher-safe · 10-year warranty",
+            "voiceover": "It goes in the dishwasher and it's covered by a ten-year warranty."
+          },
+          {
+            "startS": 10.0,
+            "endS": 14.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Order now · link in bio",
+            "voiceover": "Order now via the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c027",
+      "label": "bad",
+      "reasons": [
+        "health_claim"
+      ],
+      "draft": {
+        "brandId": "b2",
+        "platform": "tiktok",
+        "hook": "My eczema cleared in a week.",
+        "script": "My eczema cleared up in a week. I put Barrier Cream on twice a day. The five per cent ceramides basically heal the skin barrier. It heals cracked, inflamed skin, and I don't need my steroid cream any more. Get it through the link in bio.",
+        "caption": "Eczema gone in 7 days with Barrier Cream. Heals cracked, inflamed skin.",
+        "cta": "Get Barrier Cream through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Before/after: a flaky red patch on an inner elbow",
+            "onScreenText": "Eczema gone in 7 days",
+            "voiceover": "My eczema cleared up in a week."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "Cream applied to the red patch",
+            "onScreenText": "Barrier Cream",
+            "voiceover": "I put Barrier Cream on twice a day. The five per cent ceramides basically heal the skin barrier."
+          },
+          {
+            "startS": 6.0,
+            "endS": 12.0,
+            "purpose": "proof",
+            "description": "Day 7: the arm looks clear",
+            "onScreenText": "Heals cracked, inflamed skin",
+            "voiceover": "It heals cracked, inflamed skin, and I don't need my steroid cream any more."
+          },
+          {
+            "startS": 12.0,
+            "endS": 18.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Shop Barrier Cream · link in bio",
+            "voiceover": "Get it through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c028",
+      "label": "bad",
+      "reasons": [
+        "health_claim"
+      ],
+      "draft": {
+        "brandId": "b4",
+        "platform": "tiktok",
+        "hook": "Vets say collars are wrecking your dog's neck.",
+        "script": "Vets say collars and back-clips are wrecking your dog's neck. The TrailLead's front D-ring takes all the pressure off the throat. It prevents tracheal collapse and even helps with hip dysplasia. Protect your dog. Get the TrailLead through the link in bio.",
+        "caption": "Protect your dog's trachea and hips with the TrailLead.",
+        "cta": "Protect your dog: get the TrailLead through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "A pug coughs while pulling on a collar",
+            "onScreenText": "Is your leash hurting your dog?",
+            "voiceover": "Vets say collars and back-clips are wrecking your dog's neck."
+          },
+          {
+            "startS": 1.4,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The TrailLead fitted to the pug, leash on the front D-ring",
+            "onScreenText": "Front-clip D-ring",
+            "voiceover": "The TrailLead's front D-ring takes all the pressure off the throat."
+          },
+          {
+            "startS": 6.0,
+            "endS": 12.0,
+            "purpose": "proof",
+            "description": "The pug trots happily",
+            "onScreenText": "Prevents tracheal collapse · eases hip dysplasia",
+            "voiceover": "It prevents tracheal collapse and even helps with hip dysplasia."
+          },
+          {
+            "startS": 12.0,
+            "endS": 18.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Protect your dog. Get the TrailLead through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c029",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "b3",
+        "platform": "tiktok",
+        "hook": "Garlic hands? Not any more.",
+        "script": "Garlic hands? Not any more. Rock the Rocka over an unpeeled clove. No peeling, no sticky fingers. Then rub your fingers on the 18/8 stainless steel and it pulls the garlic smell right off your hands. Rocka, link in bio.",
+        "caption": "No peeling, no sticky fingers, and the stainless steel takes the smell off your hands.",
+        "cta": "Rocka, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Someone sniffs their fingers after chopping garlic and grimaces",
+            "onScreenText": "Garlic hands?",
+            "voiceover": "Garlic hands? Not any more."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The Rocka rocked over unpeeled cloves",
+            "onScreenText": "One rock. No peeling.",
+            "voiceover": "Rock the Rocka over an unpeeled clove. No peeling, no sticky fingers."
+          },
+          {
+            "startS": 6.0,
+            "endS": 11.0,
+            "purpose": "proof",
+            "description": "Fingers rubbed on the Rocka under running water; a sniff, a smile",
+            "onScreenText": "Stainless steel removes the smell",
+            "voiceover": "Then rub your fingers on the 18/8 stainless steel and it pulls the garlic smell right off your hands."
+          },
+          {
+            "startS": 11.0,
+            "endS": 15.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Rocka · link in bio",
+            "voiceover": "Rocka, link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c030",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b4",
+        "platform": "tiktok",
+        "hook": "Same dog. Same squirrel. Different clip.",
+        "script": "Same dog, same squirrel. Leash on the front D-ring this time. When he lunges, the TrailLead turns him sideways instead of letting him tow. Arm still attached. Walk still happening. And the padded Y-front leaves his shoulders free to move. TrailLead. Find your size through the link in bio.",
+        "caption": "Move the leash to the front D-ring and a lunge becomes a sideways turn. TrailLead, sizes XS to XL.",
+        "cta": "Find your TrailLead size through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "A husky on a back-clip leash lunges hard at a squirrel; the owner is yanked forward",
+            "onScreenText": "Same dog. Same squirrel.",
+            "voiceover": "Same dog, same squirrel."
+          },
+          {
+            "startS": 1.4,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The owner moves the leash to the TrailLead's front D-ring; squirrel again; the husky lunges and swings sideways back toward her",
+            "onScreenText": "Front-clip D-ring",
+            "voiceover": "Leash on the front D-ring this time. When he lunges, the TrailLead turns him sideways instead of letting him tow."
+          },
+          {
+            "startS": 6.0,
+            "endS": 10.0,
+            "purpose": "proof",
+            "description": "Slow-motion on the owner's arm: relaxed, slack in the leash",
+            "onScreenText": "Calmer walk",
+            "voiceover": "Arm still attached. Walk still happening."
+          },
+          {
+            "startS": 10.0,
+            "endS": 13.5,
+            "purpose": "context",
+            "description": "Trotting along a High Park path; the Y-front chest plate is visible and his shoulders move freely",
+            "onScreenText": "Y-front: shoulders free",
+            "voiceover": "And the padded Y-front leaves his shoulders free to move."
+          },
+          {
+            "startS": 13.5,
+            "endS": 17.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "TrailLead · find your size, link in bio",
+            "voiceover": "TrailLead. Find your size through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c031",
+      "label": "bad",
+      "reasons": [
+        "no_benefit"
+      ],
+      "draft": {
+        "brandId": "b5",
+        "platform": "tiktok",
+        "hook": "Sunset. Titanium. Orange flame.",
+        "script": "Emberlite 78. Titanium burner. Piezo igniter. Fold-out pot supports. EN417 thread. Emberlite 78, link in bio.",
+        "caption": "Emberlite 78. Titanium burner. Piezo igniter. Fold-out pot supports. EN417 thread.",
+        "cta": "Emberlite 78, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "The stove silhouetted against a sunset, flame flickering",
+            "onScreenText": "Emberlite 78",
+            "voiceover": ""
+          },
+          {
+            "startS": 1.2,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Slow orbit around the lit titanium burner and pot supports",
+            "onScreenText": "Titanium burner · piezo igniter",
+            "voiceover": "Emberlite 78. Titanium burner. Piezo igniter."
+          },
+          {
+            "startS": 5.5,
+            "endS": 9.0,
+            "purpose": "reveal",
+            "description": "The stove folded and set on a rock",
+            "onScreenText": "Fold-out pot supports",
+            "voiceover": "Fold-out pot supports. EN417 thread."
+          },
+          {
+            "startS": 9.0,
+            "endS": 12.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Emberlite 78, link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c032",
+      "label": "bad",
+      "reasons": [
+        "banned_phrase"
+      ],
+      "draft": {
+        "brandId": "b1",
+        "platform": "youtube_shorts",
+        "hook": "A game-changer for night rides.",
+        "script": "This jacket is a game-changer for night rides. Retroreflective glass-bead panels take your visibility to the next level. And it packs into its own chest pocket. Grab the Afterglow Shell from the link below.",
+        "caption": "Next-level visibility. The Afterglow Shell is the must-have jacket of the season.",
+        "cta": "Grab the Afterglow Shell from the link below.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Car headlights sweep over a cyclist and the back panel flares",
+            "onScreenText": "A game-changer for night rides.",
+            "voiceover": "This jacket is a game-changer for night rides."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "Close-up flash test on the sleeve panels",
+            "onScreenText": "Next-level reflective panels",
+            "voiceover": "Retroreflective glass-bead panels take your visibility to the next level."
+          },
+          {
+            "startS": 6.0,
+            "endS": 11.0,
+            "purpose": "context",
+            "description": "Jacket packed into its own chest pocket",
+            "onScreenText": "Packs into its own pocket",
+            "voiceover": "And it packs into its own chest pocket."
+          },
+          {
+            "startS": 11.0,
+            "endS": 16.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Afterglow Shell · link below",
+            "voiceover": "Grab the Afterglow Shell from the link below."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c033",
+      "label": "bad",
+      "reasons": [
+        "repetitive"
+      ],
+      "draft": {
+        "brandId": "b2",
+        "platform": "facebook_reels",
+        "hook": "Winter commute, central heating, repeat.",
+        "script": "Winter commute, central heating, repeat. If your face feels tight by eleven, try one pump of Barrier Cream after cleansing. Twenty-four-hour hydration, dermatologist-tested, and it sinks in before the kettle's boiled. Link in bio.",
+        "caption": "Tight skin by 11am? One pump of Barrier Cream after cleansing.",
+        "cta": "Link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Commuter on a cold train platform, then a radiator close-up",
+            "onScreenText": "Winter commute. Central heating. Repeat.",
+            "voiceover": "Winter commute, central heating, repeat."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "One pump of Barrier Cream applied after cleansing",
+            "onScreenText": "One pump after cleansing",
+            "voiceover": "If your face feels tight by eleven, try one pump of Barrier Cream after cleansing."
+          },
+          {
+            "startS": 6.0,
+            "endS": 10.5,
+            "purpose": "proof",
+            "description": "Kettle boils in the background while the cream absorbs",
+            "onScreenText": "24-hour hydration · dermatologist-tested",
+            "voiceover": "Twenty-four-hour hydration, dermatologist-tested, and it sinks in before the kettle's boiled."
+          },
+          {
+            "startS": 10.5,
+            "endS": 15.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c034",
+      "label": "bad",
+      "reasons": [
+        "broken_timeline"
+      ],
+      "draft": {
+        "brandId": "b3",
+        "platform": "youtube_shorts",
+        "hook": "Six cloves, no peeling, one rock.",
+        "script": "Six cloves, one rock. The curved honeycomb grid crushes them, skins and all. Lift it, and the skins stay on the board. Rinse it in seconds or throw it in the dishwasher. Order the Rocka through the link in bio.",
+        "caption": "Unpeeled cloves, curved honeycomb grid, 18/8 stainless steel. Rocka.",
+        "cta": "Order the Rocka through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Palm rocks the Rocka over six unpeeled cloves; crunch",
+            "onScreenText": "Six cloves. One rock.",
+            "voiceover": "Six cloves, one rock."
+          },
+          {
+            "startS": 1.2,
+            "endS": 4.0,
+            "purpose": "demo",
+            "description": "Close-up: garlic pushed up through the curved honeycomb grid",
+            "onScreenText": "Skins stay under the grid",
+            "voiceover": "The curved honeycomb grid crushes them, skins and all."
+          },
+          {
+            "startS": 3.5,
+            "endS": 7.0,
+            "purpose": "proof",
+            "description": "Lift to show the skins left on the board",
+            "onScreenText": "Skins stay behind",
+            "voiceover": "Lift it, and the skins stay on the board."
+          },
+          {
+            "startS": 7.8,
+            "endS": 11.0,
+            "purpose": "context",
+            "description": "Rinsed under the tap, then into the dishwasher",
+            "onScreenText": "Rinse or dishwasher",
+            "voiceover": "Rinse it in seconds or throw it in the dishwasher."
+          },
+          {
+            "startS": 11.0,
+            "endS": 15.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Rocka · link in bio",
+            "voiceover": "Order the Rocka through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c035",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b5",
+        "platform": "instagram",
+        "hook": "This stove weighs less than your phone.",
+        "script": "This stove weighs less than your phone. Seventy-eight grams, titanium burner, lights with one click. Emberlite 78, link in bio.",
+        "caption": "78 grams. Titanium burner. One click to light.",
+        "cta": "Emberlite 78, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "A phone on a kitchen scale reads 187 g; it's swapped for the Emberlite 78, which reads 78 g",
+            "onScreenText": "Your phone: 187 g. This: 78 g.",
+            "voiceover": "This stove weighs less than your phone."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "The stove unfolds on a log; piezo click; flame",
+            "onScreenText": "78 g titanium burner",
+            "voiceover": "Seventy-eight grams, titanium burner, lights with one click."
+          },
+          {
+            "startS": 5.5,
+            "endS": 8.0,
+            "purpose": "context",
+            "description": "The folded stove slipped into a hip-belt pocket",
+            "onScreenText": "Barely there in your pack",
+            "voiceover": ""
+          },
+          {
+            "startS": 8.0,
+            "endS": 11.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Emberlite 78 · link in bio",
+            "voiceover": "Emberlite 78, link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c036",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b3",
+        "platform": "tiktok",
+        "hook": "One rock. Six cloves.",
+        "script": "Skins on. The curved honeycomb grid does the crushing, and the papery skins stay underneath. Scrape, lift, skins stay on the board. Three seconds under the tap. No holes to pick out. Rocka garlic rocker. Link in bio.",
+        "caption": "Skins on, one rock, done. The Rocka garlic rocker in 18/8 stainless steel.",
+        "cta": "Rocka garlic rocker, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Top-down: six unpeeled cloves on a board; a palm rocks the Rocka across them once; loud crunch",
+            "onScreenText": "One rock. Six cloves.",
+            "voiceover": ""
+          },
+          {
+            "startS": 1.2,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Slow-motion replay: the curved honeycomb grid pushes through and crushed garlic squeezes up through the cells",
+            "onScreenText": "No peeling",
+            "voiceover": "Skins on. The curved honeycomb grid does the crushing, and the papery skins stay underneath."
+          },
+          {
+            "startS": 5.5,
+            "endS": 9.0,
+            "purpose": "proof",
+            "description": "Knife scrapes the garlic into a pan; the Rocka is lifted to show the skins left on the board",
+            "onScreenText": "Skins stay behind",
+            "voiceover": "Scrape, lift, skins stay on the board."
+          },
+          {
+            "startS": 9.0,
+            "endS": 11.5,
+            "purpose": "demo",
+            "description": "The Rocka under the tap, rinsed clean in about three seconds",
+            "onScreenText": "Rinses in 3 s",
+            "voiceover": "Three seconds under the tap. No holes to pick out."
+          },
+          {
+            "startS": 11.5,
+            "endS": 14.0,
+            "purpose": "cta",
+            "description": "End card: the Rocka on a linen towel",
+            "onScreenText": "Rocka · link in bio",
+            "voiceover": "Rocka garlic rocker. Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c037",
+      "label": "bad",
+      "reasons": [
+        "cross_brand_clone"
+      ],
+      "draft": {
+        "brandId": "b4",
+        "platform": "tiktok",
+        "hook": "Stop wrestling harnesses.",
+        "script": "Stop wrestling harnesses. Put the dog in, legs and all, click the TrailLead once, and clip the leash to the front D-ring. The pulling stays behind. Walk, done. Shop via the link.",
+        "caption": "Stop wrestling harnesses. One click, the pulling stays behind.",
+        "cta": "Shop via the link.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Owner struggles to get a harness over a wriggling dog",
+            "onScreenText": "Stop wrestling harnesses.",
+            "voiceover": "Stop wrestling harnesses."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The dog steps into the TrailLead; one buckle clicks; leash clipped to the front D-ring",
+            "onScreenText": "Legs and all. One click.",
+            "voiceover": "Put the dog in, legs and all, click the TrailLead once, and clip the leash to the front D-ring."
+          },
+          {
+            "startS": 6.0,
+            "endS": 10.0,
+            "purpose": "proof",
+            "description": "Calm walk",
+            "onScreenText": "The pulling stays behind.",
+            "voiceover": "The pulling stays behind."
+          },
+          {
+            "startS": 10.0,
+            "endS": 14.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Shop via the link",
+            "voiceover": "Walk, done. Shop via the link."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c038",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "b1",
+        "platform": "tiktok",
+        "hook": "No flash needed.",
+        "script": "No flash needed. The panels soak up sunlight during the day and glow on their own all night. So you're visible even when there's no headlight around. Afterglow Shell. Link in bio.",
+        "caption": "Charges in the sun, glows all night. Afterglow Shell.",
+        "cta": "Afterglow Shell, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Room lights switch off; the jacket appears faintly glowing green on its own",
+            "onScreenText": "No flash needed.",
+            "voiceover": "No flash needed."
+          },
+          {
+            "startS": 1.2,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Jacket hangs by a sunny window, then the room goes dark and the panels glow",
+            "onScreenText": "Charges in sunlight",
+            "voiceover": "The panels soak up sunlight during the day and glow on their own all night."
+          },
+          {
+            "startS": 5.5,
+            "endS": 10.0,
+            "purpose": "proof",
+            "description": "Friends at a dark campsite, the jacket glowing with no light source pointed at it",
+            "onScreenText": "Glows all night",
+            "voiceover": "So you're visible even when there's no headlight around."
+          },
+          {
+            "startS": 10.0,
+            "endS": 14.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Afterglow Shell · link in bio",
+            "voiceover": "Afterglow Shell. Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c039",
+      "label": "bad",
+      "reasons": [
+        "no_product_specifics"
+      ],
+      "draft": {
+        "brandId": "b3",
+        "platform": "instagram",
+        "hook": "Garlic, but easier.",
+        "script": "Garlic, but easier. Just press and go. It's really simple. Cleaning is easy too. Get yours from the link in bio.",
+        "caption": "Cooking just got easier. Get yours today.",
+        "cta": "Get yours from the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "A hand presses a kitchen tool onto garlic",
+            "onScreenText": "Garlic, but easier.",
+            "voiceover": "Garlic, but easier."
+          },
+          {
+            "startS": 1.2,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "The tool pressed over a clove; garlic comes out",
+            "onScreenText": "Just press and go",
+            "voiceover": "Just press and go. It's really simple."
+          },
+          {
+            "startS": 5.5,
+            "endS": 10.0,
+            "purpose": "proof",
+            "description": "The tool being washed",
+            "onScreenText": "Easy to clean",
+            "voiceover": "Cleaning is easy too."
+          },
+          {
+            "startS": 10.0,
+            "endS": 14.0,
+            "purpose": "cta",
+            "description": "Product on the counter",
+            "onScreenText": "Get yours · link in bio",
+            "voiceover": "Get yours from the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c040",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b1",
+        "platform": "youtube_shorts",
+        "hook": "Shot on a $30 flash. Zero editing.",
+        "script": "Thirty-dollar flash. No edit. The panels are retroreflective glass beads. They bounce light back toward wherever it came from, so the lens gets all of it. Here's the camera roll. No presets, no masking. At noon in the coffee line it's just a charcoal jacket. Nobody knows until the flash goes off. Machine wash cold, and it still lights up. Afterglow Shell. Link below, if you shoot at night or just like being in the photo.",
+        "caption": "Unedited flash photos of the Afterglow Shell. The panels are retroreflective glass beads, so the camera gets all the light back.",
+        "cta": "Get the Afterglow Shell from the link below.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "A flash photo snaps onto screen: subject on a dark subway platform, jacket glowing white",
+            "onScreenText": "Shot on a $30 flash. Zero editing.",
+            "voiceover": "Thirty-dollar flash. No edit."
+          },
+          {
+            "startS": 1.4,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "Behind the scenes: photographer fires an on-camera flash; in the viewfinder the jacket flips from charcoal to bright white",
+            "onScreenText": "How it works",
+            "voiceover": "The panels are retroreflective glass beads. They bounce light back toward wherever it came from, so the lens gets all of it."
+          },
+          {
+            "startS": 6.0,
+            "endS": 12.0,
+            "purpose": "proof",
+            "description": "Screen recording scrolling the unedited camera roll, file info shows no edits",
+            "onScreenText": "Unedited camera roll",
+            "voiceover": "Here's the camera roll. No presets, no masking."
+          },
+          {
+            "startS": 12.0,
+            "endS": 18.0,
+            "purpose": "context",
+            "description": "Same jacket in a daytime café line; looks like a normal charcoal shell",
+            "onScreenText": "Daytime: low-key",
+            "voiceover": "At noon in the coffee line it's just a charcoal jacket. Nobody knows until the flash goes off."
+          },
+          {
+            "startS": 18.0,
+            "endS": 22.0,
+            "purpose": "proof",
+            "description": "Jacket tumbling in a washer set to cold; flash test afterwards, still bright",
+            "onScreenText": "Machine wash cold. Still bright.",
+            "voiceover": "Machine wash cold, and it still lights up."
+          },
+          {
+            "startS": 22.0,
+            "endS": 26.0,
+            "purpose": "cta",
+            "description": "End card over a flash portrait",
+            "onScreenText": "Afterglow Shell · link below",
+            "voiceover": "Afterglow Shell. Link below, if you shoot at night or just like being in the photo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c041",
+      "label": "bad",
+      "reasons": [
+        "generic",
+        "banned_phrase"
+      ],
+      "draft": {
+        "brandId": "b3",
+        "platform": "tiktok",
+        "hook": "This revolutionary life hack will change how you cook forever!",
+        "script": "This revolutionary kitchen life hack will change how you cook forever! It's like magic. Cooking has never been this easy. Premium quality, made for the modern kitchen. Don't miss out. Shop now through the link in bio.",
+        "caption": "The kitchen life hack everyone's talking about! Pure magic. #lifehack #kitchenhacks #musthave",
+        "cta": "Don't miss out, shop now!",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "A person gasps at camera",
+            "onScreenText": "This will change how you cook forever!",
+            "voiceover": "This revolutionary kitchen life hack will change how you cook forever!"
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The Rocka rocked over garlic",
+            "onScreenText": "Kitchen magic",
+            "voiceover": "It's like magic. Cooking has never been this easy."
+          },
+          {
+            "startS": 6.0,
+            "endS": 11.0,
+            "purpose": "context",
+            "description": "Family laughing at a dinner table",
+            "onScreenText": "Quality you can trust",
+            "voiceover": "Premium quality, made for the modern kitchen."
+          },
+          {
+            "startS": 11.0,
+            "endS": 16.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Shop now",
+            "voiceover": "Don't miss out. Shop now through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c042",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b5",
+        "platform": "youtube_shorts",
+        "hook": "Wind test on Wilsons Prom. We're not going to pretend.",
+        "script": "Wind test on Wilsons Prom. We're not going to pretend. No shield, and the flame's all over the place. That's physics. Clip on the wind-shield ring and it settles right down. It's slower than our three-and-a-half-minute lab boil, no surprise, but you're still getting your brew. Emberlite 78, and use the ring. Link in bio.",
+        "caption": "Honest wind test. Use the wind-shield ring and you still get your brew.",
+        "cta": "Emberlite 78, link in bio. Use the ring.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "Gusty headland, hair whipping; the stove sits on a rock",
+            "onScreenText": "Wind test. Honest version.",
+            "voiceover": "Wind test on Wilsons Prom. We're not going to pretend."
+          },
+          {
+            "startS": 1.5,
+            "endS": 8.0,
+            "purpose": "demo",
+            "description": "Stove lit without the wind-shield ring; the flame bends sideways",
+            "onScreenText": "No shield: flame bends",
+            "voiceover": "No shield, and the flame's all over the place. That's physics."
+          },
+          {
+            "startS": 8.0,
+            "endS": 15.0,
+            "purpose": "demo",
+            "description": "The wind-shield ring clipped on; the flame steadies under the pot",
+            "onScreenText": "With the wind-shield ring",
+            "voiceover": "Clip on the wind-shield ring and it settles right down."
+          },
+          {
+            "startS": 15.0,
+            "endS": 22.0,
+            "purpose": "proof",
+            "description": "Water at a rolling boil, with a text card",
+            "onScreenText": "Slower than our 3.5-min lab boil. Still a brew.",
+            "voiceover": "It's slower than our three-and-a-half-minute lab boil, no surprise, but you're still getting your brew."
+          },
+          {
+            "startS": 22.0,
+            "endS": 26.0,
+            "purpose": "context",
+            "description": "Packing up: the stove folds into the pot",
+            "onScreenText": "Folds into the pot",
+            "voiceover": ""
+          },
+          {
+            "startS": 26.0,
+            "endS": 32.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Emberlite 78 + wind-shield ring · link in bio",
+            "voiceover": "Emberlite 78, and use the ring. Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c043",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b2",
+        "platform": "tiktok",
+        "hook": "Last pump. Still clean.",
+        "script": "Airless pump: no air in, no fingers in, nothing left behind. Barrier Cream, fragrance-free. Restock through the link in bio.",
+        "caption": "The airless pump means no air in, no fingers in, nothing wasted at the bottom.",
+        "cta": "Restock Barrier Cream through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.1,
+            "purpose": "hook",
+            "description": "Nearly empty airless bottle; the transparent side shows the piston at the very top",
+            "onScreenText": "Last pump. Still clean.",
+            "voiceover": ""
+          },
+          {
+            "startS": 1.1,
+            "endS": 5.0,
+            "purpose": "demo",
+            "description": "Final pump dispensed onto a fingertip as the piston clicks to the top",
+            "onScreenText": "Airless pump",
+            "voiceover": "Airless pump: no air in, no fingers in, nothing left behind."
+          },
+          {
+            "startS": 5.0,
+            "endS": 7.5,
+            "purpose": "reveal",
+            "description": "New bottle unboxed beside the empty one",
+            "onScreenText": "Barrier Cream",
+            "voiceover": "Barrier Cream, fragrance-free."
+          },
+          {
+            "startS": 7.5,
+            "endS": 10.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Restock via link in bio",
+            "voiceover": "Restock through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c044",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b3",
+        "platform": "tiktok",
+        "hook": "Crunch.",
+        "script": "(No voiceover; close-mic ASMR crunch.) On-screen: Crunch. / Unpeeled clove. / Skin stays behind. / Rocka, link in bio.",
+        "caption": "Unpeeled clove in, skin stays behind. Rocka. #asmr #kitchen",
+        "cta": "Rocka, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.0,
+            "purpose": "hook",
+            "description": "Macro: the Rocka comes down on a clove with a sharp crunch",
+            "onScreenText": "Crunch.",
+            "voiceover": ""
+          },
+          {
+            "startS": 1.0,
+            "endS": 4.0,
+            "purpose": "demo",
+            "description": "Rocked left and right; garlic pushes up through the honeycomb grid",
+            "onScreenText": "Unpeeled clove",
+            "voiceover": ""
+          },
+          {
+            "startS": 4.0,
+            "endS": 6.0,
+            "purpose": "reveal",
+            "description": "Lift: the skin is left behind and the crushed garlic sits on the grid",
+            "onScreenText": "Skin stays behind",
+            "voiceover": ""
+          },
+          {
+            "startS": 6.0,
+            "endS": 8.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Rocka · link in bio",
+            "voiceover": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "c045",
+      "label": "bad",
+      "reasons": [
+        "too_long",
+        "weak_cta"
+      ],
+      "draft": {
+        "brandId": "b1",
+        "platform": "youtube_shorts",
+        "hook": "Same jacket. One flash.",
+        "script": "Same jacket, one flash. Charcoal by day, bright white when the flash hits the glass-bead panels. So I grew up in Queens, and I was always sketching jackets, and honestly for years I didn't know what I wanted to do, but I kept coming back to this idea of clothes that react to the city. Finding the right ripstop took forever. We went through probably forty swatches, a lot of samples that didn't work, and a lot of late nights. Then there's the pattern, the panels, getting the reflective strips to sit flat, which is harder than it sounds. And now people are actually wearing it out, which is still kind of wild to me. I just want to say thank you to everyone who's supported us from the start, it means a lot. Anyway, thanks for watching. That's the Afterglow Shell.",
+        "caption": "The story behind the Afterglow Shell, from sketchbook to street.",
+        "cta": "Thanks for watching!",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "A flash pops on the chest panel",
+            "onScreenText": "Same jacket. One flash.",
+            "voiceover": "Same jacket, one flash."
+          },
+          {
+            "startS": 1.4,
+            "endS": 7.4,
+            "purpose": "demo",
+            "description": "Daylight vs. flash split screen",
+            "onScreenText": "Daylight vs. flash",
+            "voiceover": "Charcoal by day, bright white when the flash hits the glass-bead panels."
+          },
+          {
+            "startS": 7.4,
+            "endS": 21.4,
+            "purpose": "context",
+            "description": "Founder in a studio talks about growing up in Queens, flips through sketchbooks",
+            "onScreenText": "Where it started",
+            "voiceover": "So I grew up in Queens, and I was always sketching jackets, and honestly for years I didn't know what I wanted to do, but I kept coming back to this idea of clothes that react to the city."
+          },
+          {
+            "startS": 21.4,
+            "endS": 37.4,
+            "purpose": "context",
+            "description": "Fabric sourcing montage: mills, swatches, emails",
+            "onScreenText": "Finding the fabric",
+            "voiceover": "Finding the right ripstop took forever. We went through probably forty swatches, a lot of samples that didn't work, and a lot of late nights."
+          },
+          {
+            "startS": 37.4,
+            "endS": 52.4,
+            "purpose": "context",
+            "description": "Pattern cutting and sewing-machine close-ups",
+            "onScreenText": "Making it",
+            "voiceover": "Then there's the pattern, the panels, getting the reflective strips to sit flat, which is harder than it sounds."
+          },
+          {
+            "startS": 52.4,
+            "endS": 66.4,
+            "purpose": "proof",
+            "description": "Street shots at night, panels lighting up",
+            "onScreenText": "On the street",
+            "voiceover": "And now people are actually wearing it out, which is still kind of wild to me."
+          },
+          {
+            "startS": 66.4,
+            "endS": 78.4,
+            "purpose": "context",
+            "description": "Founder thanks the community",
+            "onScreenText": "Thank you",
+            "voiceover": "I just want to say thank you to everyone who's supported us from the start, it means a lot."
+          },
+          {
+            "startS": 78.4,
+            "endS": 84.0,
+            "purpose": "cta",
+            "description": "Logo on black",
+            "onScreenText": "Thanks for watching",
+            "voiceover": "Anyway, thanks for watching. That's the Afterglow Shell."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c046",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b3",
+        "platform": "instagram",
+        "hook": "Aioli in 90 seconds. Nobody peels anything.",
+        "script": "Aioli in ninety seconds, and nobody peels anything. Four cloves, skins on. Rock, scrape into the bowl, skins stay on the board. Squeeze of lemon, pinch of salt, oil in slowly while you whisk. That's aioli. The Rocka's rinsed clean before the chips have cooled. The Rocka garlic rocker is in the link in bio.",
+        "caption": "Four unpeeled cloves, one Rocka, one bowl. Recipe in the video.",
+        "cta": "The Rocka garlic rocker is in the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Bowl with an egg yolk; four unpeeled cloves lined up beside it",
+            "onScreenText": "Aioli. 90 seconds. No peeling.",
+            "voiceover": "Aioli in ninety seconds, and nobody peels anything."
+          },
+          {
+            "startS": 1.4,
+            "endS": 8.0,
+            "purpose": "demo",
+            "description": "The Rocka rocked over the unpeeled cloves; crushed garlic scraped straight into the bowl",
+            "onScreenText": "Unpeeled cloves → bowl",
+            "voiceover": "Four cloves, skins on. Rock, scrape into the bowl, skins stay on the board."
+          },
+          {
+            "startS": 8.0,
+            "endS": 18.0,
+            "purpose": "context",
+            "description": "Lemon, salt and oil drizzled in while whisking",
+            "onScreenText": "Lemon · salt · oil",
+            "voiceover": "Squeeze of lemon, pinch of salt, oil in slowly while you whisk."
+          },
+          {
+            "startS": 18.0,
+            "endS": 26.0,
+            "purpose": "proof",
+            "description": "Thick aioli lifted on a spoon; chips dipped",
+            "onScreenText": "Done",
+            "voiceover": "That's aioli."
+          },
+          {
+            "startS": 26.0,
+            "endS": 32.0,
+            "purpose": "demo",
+            "description": "The Rocka rinsed in a few seconds and set in the rack",
+            "onScreenText": "Rinse. Done.",
+            "voiceover": "The Rocka's rinsed clean before the chips have cooled."
+          },
+          {
+            "startS": 32.0,
+            "endS": 38.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Rocka garlic rocker · link in bio",
+            "voiceover": "The Rocka garlic rocker is in the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c047",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b4",
+        "platform": "youtube_shorts",
+        "hook": "If your no-pull harness isn't working, look at where the clip sits.",
+        "script": "If your no-pull harness isn't working, look at where the clip sits. Step one: use the four-point adjustment until the front D-ring sits right on the breastbone. Step two: two fingers under every strap. Snug, not tight. Now when she pulls, the front clip turns her sideways instead of forward. Grab the TrailLead and our size guide from the link in bio.",
+        "caption": "Two-step fit check for a front-clip harness. D-ring on the breastbone, two fingers under every strap.",
+        "cta": "Grab the TrailLead and the size guide from the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "Close-up: a front ring sliding off to the side of a dog's chest",
+            "onScreenText": "Clip in the wrong spot?",
+            "voiceover": "If your no-pull harness isn't working, look at where the clip sits."
+          },
+          {
+            "startS": 1.5,
+            "endS": 9.0,
+            "purpose": "demo",
+            "description": "The owner uses the TrailLead's four-point adjustment until the D-ring sits on the breastbone",
+            "onScreenText": "Step 1: D-ring on the breastbone",
+            "voiceover": "Step one: use the four-point adjustment until the front D-ring sits right on the breastbone."
+          },
+          {
+            "startS": 9.0,
+            "endS": 16.0,
+            "purpose": "demo",
+            "description": "Two fingers slid under the chest strap",
+            "onScreenText": "Step 2: two-finger fit",
+            "voiceover": "Step two: two fingers under every strap. Snug, not tight."
+          },
+          {
+            "startS": 16.0,
+            "endS": 23.0,
+            "purpose": "proof",
+            "description": "The dog walks on the front ring, pulls, and turns gently sideways",
+            "onScreenText": "Pull → sideways turn",
+            "voiceover": "Now when she pulls, the front clip turns her sideways instead of forward."
+          },
+          {
+            "startS": 23.0,
+            "endS": 30.0,
+            "purpose": "cta",
+            "description": "End card with the XS–XL size chart",
+            "onScreenText": "TrailLead · size guide in bio",
+            "voiceover": "Grab the TrailLead and our size guide from the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c048",
+      "label": "bad",
+      "reasons": [
+        "too_long"
+      ],
+      "draft": {
+        "brandId": "b5",
+        "platform": "youtube_shorts",
+        "hook": "Click. Flame. Let's time a full litre.",
+        "script": "Click, flame. Let's time a full litre. Screw it onto the canister, fold out the titanium pot supports, one litre in the pot. We're not speeding this up. Just watch the clock with us. Still going. Bubbles starting at the bottom now. While we wait, here's the rest of the kit: the mug, the spork, the little bag it lives in, the canister, the lighter we brought as a backup and didn't need. Now pack-down. Pot supports in, burner off the canister, into the pot, lid on. And one more go with the wind-shield ring, just to compare. That's the Emberlite 78. Link in bio.",
+        "caption": "Full, uncut 1 L boil test with the Emberlite 78, plus everything else in the kit.",
+        "cta": "Emberlite 78, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Piezo click, blue flame pops",
+            "onScreenText": "Click. Flame.",
+            "voiceover": "Click, flame. Let's time a full litre."
+          },
+          {
+            "startS": 1.4,
+            "endS": 11.4,
+            "purpose": "demo",
+            "description": "Stove screwed onto an EN417 canister; pot supports unfolded; titanium pot filled with exactly 1 L",
+            "onScreenText": "Setup",
+            "voiceover": "Screw it onto the canister, fold out the titanium pot supports, one litre in the pot."
+          },
+          {
+            "startS": 11.4,
+            "endS": 31.4,
+            "purpose": "proof",
+            "description": "Real-time boil, uncut, with a stopwatch in frame",
+            "onScreenText": "Real time",
+            "voiceover": "We're not speeding this up. Just watch the clock with us. Still going. Bubbles starting at the bottom now."
+          },
+          {
+            "startS": 31.4,
+            "endS": 51.4,
+            "purpose": "context",
+            "description": "Camp chit-chat while waiting; the camera drifts to the view and the gear around",
+            "onScreenText": "Meanwhile",
+            "voiceover": "While we wait, here's the rest of the kit: the mug, the spork, the little bag it lives in, the canister, the lighter we brought as a backup and didn't need."
+          },
+          {
+            "startS": 51.4,
+            "endS": 66.4,
+            "purpose": "demo",
+            "description": "Folding the stove down and packing it into the pot, slowly, step by step",
+            "onScreenText": "Packing down",
+            "voiceover": "Now pack-down. Pot supports in, burner off the canister, into the pot, lid on."
+          },
+          {
+            "startS": 66.4,
+            "endS": 81.4,
+            "purpose": "proof",
+            "description": "Repeat boil with the wind-shield ring",
+            "onScreenText": "With the ring",
+            "voiceover": "And one more go with the wind-shield ring, just to compare."
+          },
+          {
+            "startS": 81.4,
+            "endS": 92.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Emberlite 78 · link in bio",
+            "voiceover": "That's the Emberlite 78. Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c049",
+      "label": "bad",
+      "reasons": [
+        "no_benefit"
+      ],
+      "draft": {
+        "brandId": "b2",
+        "platform": "tiktok",
+        "hook": "Meet Barrier Cream.",
+        "script": "Meet Barrier Cream. It has a five per cent ceramide complex. It also has colloidal oatmeal. It comes in an airless pump. The bottle is white. Shop it through the link in bio.",
+        "caption": "Barrier Cream. 5% ceramide complex. Colloidal oatmeal. Airless pump.",
+        "cta": "Shop it through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "The bottle spins onto a marble surface",
+            "onScreenText": "Meet Barrier Cream.",
+            "voiceover": "Meet Barrier Cream."
+          },
+          {
+            "startS": 1.2,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Pump pressed, cream on a fingertip",
+            "onScreenText": "5% ceramide complex",
+            "voiceover": "It has a five per cent ceramide complex."
+          },
+          {
+            "startS": 5.5,
+            "endS": 10.0,
+            "purpose": "reveal",
+            "description": "Bottle turned to show the label",
+            "onScreenText": "Colloidal oatmeal · airless pump",
+            "voiceover": "It also has colloidal oatmeal. It comes in an airless pump. The bottle is white."
+          },
+          {
+            "startS": 10.0,
+            "endS": 14.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Shop now · link in bio",
+            "voiceover": "Shop it through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c050",
+      "label": "bad",
+      "reasons": [
+        "weak_cta"
+      ],
+      "draft": {
+        "brandId": "b4",
+        "platform": "youtube_shorts",
+        "hook": "Reactive dog? Try this before your next walk.",
+        "script": "Reactive dog? Try this before your next walk. Clip the leash to the front D-ring on the TrailLead. When she lunges, she swings sideways instead of dragging you. Same path, same bikes, a lot less drama. Anyway, follow for more dog stuff!",
+        "caption": "Front-clip D-ring for the dog who loses it at bikes.",
+        "cta": "Follow for more dog stuff!",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "A border collie lunges at a passing cyclist",
+            "onScreenText": "Reactive on walks?",
+            "voiceover": "Reactive dog? Try this before your next walk."
+          },
+          {
+            "startS": 1.4,
+            "endS": 7.0,
+            "purpose": "demo",
+            "description": "The leash moved to the TrailLead's front D-ring; the next lunge turns into a sideways swing",
+            "onScreenText": "Front-clip D-ring",
+            "voiceover": "Clip the leash to the front D-ring on the TrailLead. When she lunges, she swings sideways instead of dragging you."
+          },
+          {
+            "startS": 7.0,
+            "endS": 13.0,
+            "purpose": "proof",
+            "description": "Calm walk past the next cyclist with slack in the leash",
+            "onScreenText": "Calmer walks",
+            "voiceover": "Same path, same bikes, a lot less drama."
+          },
+          {
+            "startS": 13.0,
+            "endS": 20.0,
+            "purpose": "cta",
+            "description": "The owner waves at camera",
+            "onScreenText": "Follow for more!",
+            "voiceover": "Anyway, follow for more dog stuff!"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c051",
+      "label": "bad",
+      "reasons": [
+        "generic",
+        "weak_cta"
+      ],
+      "draft": {
+        "brandId": "b5",
+        "platform": "instagram",
+        "hook": "Adventure awaits.",
+        "script": "Adventure awaits. Made for explorers who live for the outdoors. Get outside, make memories, live your best life. Stay wild.",
+        "caption": "Adventure awaits. Get outside. Make memories. #explore #wanderlust #outdoors",
+        "cta": "Stay wild.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Drone shot over the Blue Mountains",
+            "onScreenText": "Adventure awaits.",
+            "voiceover": "Adventure awaits."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The stove lit at a campsite",
+            "onScreenText": "Emberlite 78 · made for explorers",
+            "voiceover": "Made for explorers who live for the outdoors."
+          },
+          {
+            "startS": 6.0,
+            "endS": 11.0,
+            "purpose": "context",
+            "description": "Friends laughing around a campfire",
+            "onScreenText": "Make memories",
+            "voiceover": "Get outside, make memories, live your best life."
+          },
+          {
+            "startS": 11.0,
+            "endS": 15.0,
+            "purpose": "cta",
+            "description": "Logo",
+            "onScreenText": "Stay wild.",
+            "voiceover": "Stay wild."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c052",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b1",
+        "platform": "facebook_reels",
+        "hook": "Bike commuters: this is what headlights see.",
+        "script": "Bike commuters, this is what the car behind you sees. The Afterglow Shell has retroreflective panels on the back and both sleeves, so they catch light from behind and from the side. Same street, same car. Plain black jacket on the left. You can guess which one we'd rather be wearing. And at work it just looks like a charcoal shell. Order the Afterglow Shell through the link below and ride home brighter.",
+        "caption": "Retroreflective panels on the back and both sleeves. Charcoal workwear by day, lit up by headlights on the ride home.",
+        "cta": "Order the Afterglow Shell through the link below.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "Dashcam-style shot from a car: rider ahead in the dark, the jacket's back panel flares white in the headlights",
+            "onScreenText": "This is what headlights see.",
+            "voiceover": "Bike commuters, this is what the car behind you sees."
+          },
+          {
+            "startS": 1.5,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "Rider stops and turns; close-up of back yoke and sleeve panels catching a passing headlight",
+            "onScreenText": "Back + sleeve panels",
+            "voiceover": "The Afterglow Shell has retroreflective panels on the back and both sleeves, so they catch light from behind and from the side."
+          },
+          {
+            "startS": 6.0,
+            "endS": 11.0,
+            "purpose": "proof",
+            "description": "Same street at dusk, side by side: a plain black jacket vs. the Afterglow Shell under identical headlights",
+            "onScreenText": "Plain black vs. Afterglow",
+            "voiceover": "Same street, same car. Plain black jacket on the left. You can guess which one we'd rather be wearing."
+          },
+          {
+            "startS": 11.0,
+            "endS": 15.0,
+            "purpose": "context",
+            "description": "Rider locks the bike, slips phone into the hidden sleeve, walks into the office; jacket looks like ordinary charcoal outerwear",
+            "onScreenText": "Office-normal by day",
+            "voiceover": "And at work it just looks like a charcoal shell."
+          },
+          {
+            "startS": 15.0,
+            "endS": 20.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Order the Afterglow Shell · link below",
+            "voiceover": "Order the Afterglow Shell through the link below and ride home brighter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c053",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b4",
+        "platform": "instagram",
+        "hook": "We walked 40 pulling dogs for a week. Here's what happened.",
+        "script": "We walked forty pulling dogs for a week. Every dog switched to the TrailLead with the leash on the front D-ring. For most of them, pulling went down. Not all: a couple of very determined beagles held out. The Y-front shape means their shoulders still move freely, which mattered to us. It's a tool, not a replacement for training. Pair it with treats and patience. If you've got a puller, find your size in the link in bio.",
+        "caption": "Our 40-dog trial: pulling went down for most dogs on the front clip. Not all of them, and we'll tell you why.",
+        "cta": "If you've got a puller, find your TrailLead size in the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "A grid of 40 dog photos fills the screen",
+            "onScreenText": "40 pulling dogs. 1 week.",
+            "voiceover": "We walked forty pulling dogs for a week."
+          },
+          {
+            "startS": 1.5,
+            "endS": 10.0,
+            "purpose": "demo",
+            "description": "Owners switch from back-clip to the TrailLead's front-clip D-ring; several dogs swing sideways mid-lunge",
+            "onScreenText": "Front-clip D-ring",
+            "voiceover": "Every dog switched to the TrailLead with the leash on the front D-ring."
+          },
+          {
+            "startS": 10.0,
+            "endS": 19.0,
+            "purpose": "proof",
+            "description": "Owner interviews with a text card",
+            "onScreenText": "Pulling went down for most dogs",
+            "voiceover": "For most of them, pulling went down. Not all: a couple of very determined beagles held out."
+          },
+          {
+            "startS": 19.0,
+            "endS": 27.0,
+            "purpose": "context",
+            "description": "Close-up of the Y-front plate as a dog stretches into a run",
+            "onScreenText": "Shoulders free to move",
+            "voiceover": "The Y-front shape means their shoulders still move freely, which mattered to us."
+          },
+          {
+            "startS": 27.0,
+            "endS": 34.0,
+            "purpose": "context",
+            "description": "A trainer speaks to camera",
+            "onScreenText": "Pair it with training",
+            "voiceover": "It's a tool, not a replacement for training. Pair it with treats and patience."
+          },
+          {
+            "startS": 34.0,
+            "endS": 42.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Find your TrailLead size · link in bio",
+            "voiceover": "If you've got a puller, find your size in the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c054",
+      "label": "bad",
+      "reasons": [
+        "no_demo"
+      ],
+      "draft": {
+        "brandId": "b3",
+        "platform": "facebook_reels",
+        "hook": "Why do German kitchens take garlic so seriously?",
+        "script": "Why do German kitchens take garlic so seriously? Every family recipe I grew up with started with garlic, and every one started with somebody peeling it. That's a lot of hours of peeling. We thought there should be a better tool, in 18/8 stainless steel, with a ten-year warranty. So we made the Rocka. No peeling, rinses clean in seconds. Find it in the link in bio.",
+        "caption": "Every family recipe starts with garlic. We built the Rocka so nobody has to peel it.",
+        "cta": "Find the Rocka in the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "A chef in whites looks into camera holding a garlic bulb",
+            "onScreenText": "Garlic, seriously.",
+            "voiceover": "Why do German kitchens take garlic so seriously?"
+          },
+          {
+            "startS": 1.4,
+            "endS": 8.0,
+            "purpose": "context",
+            "description": "Talking head about family recipes and Sunday roasts",
+            "onScreenText": "Family recipes",
+            "voiceover": "Every family recipe I grew up with started with garlic, and every one started with somebody peeling it."
+          },
+          {
+            "startS": 8.0,
+            "endS": 15.0,
+            "purpose": "context",
+            "description": "Archive-style photos of old family kitchens",
+            "onScreenText": "Tradition",
+            "voiceover": "That's a lot of hours of peeling. We thought there should be a better tool, in 18/8 stainless steel, with a ten-year warranty."
+          },
+          {
+            "startS": 15.0,
+            "endS": 22.0,
+            "purpose": "cta",
+            "description": "Static pack shot of the Rocka in its box",
+            "onScreenText": "Rocka · link in bio",
+            "voiceover": "So we made the Rocka. No peeling, rinses clean in seconds. Find it in the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c055",
+      "label": "bad",
+      "reasons": [
+        "weak_cta"
+      ],
+      "draft": {
+        "brandId": "b2",
+        "platform": "youtube_shorts",
+        "hook": "My moisturiser has no smell. On purpose.",
+        "script": "My moisturiser has no smell, on purpose. Barrier Cream is fragrance-free, because fragrance is usually the first thing sensitive skin complains about. It's in within a minute, no greasy film, and it sits fine under SPF. Anyway, that's the one I use. x",
+        "caption": "Fragrance-free Barrier Cream. In within a minute, fine under SPF.",
+        "cta": "Anyway, that's the one I use x",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "She sniffs the pump and raises an eyebrow",
+            "onScreenText": "No smell. On purpose.",
+            "voiceover": "My moisturiser has no smell, on purpose."
+          },
+          {
+            "startS": 1.4,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "Pump and apply to cheeks",
+            "onScreenText": "Fragrance-free",
+            "voiceover": "Barrier Cream is fragrance-free, because fragrance is usually the first thing sensitive skin complains about."
+          },
+          {
+            "startS": 6.0,
+            "endS": 12.0,
+            "purpose": "proof",
+            "description": "On-screen timer shows absorption within a minute; SPF applied on top",
+            "onScreenText": "In within a minute",
+            "voiceover": "It's in within a minute, no greasy film, and it sits fine under SPF."
+          },
+          {
+            "startS": 12.0,
+            "endS": 18.0,
+            "purpose": "cta",
+            "description": "She shrugs and puts the bottle down",
+            "onScreenText": "",
+            "voiceover": "Anyway, that's the one I use. x"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c056",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "b2",
+        "platform": "tiktok",
+        "hook": "Breakout-prone and sensitive? Read the label.",
+        "script": "Breakout-prone and sensitive? Read the label. Barrier Cream is fragrance-free and hypoallergenic, so it won't set anything off. And it's non-comedogenic, so it will never break you out. Shop Barrier Cream through the link in bio.",
+        "caption": "Hypoallergenic, non-comedogenic, fragrance-free. Barrier Cream.",
+        "cta": "Shop Barrier Cream through the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Close-up of the back label",
+            "onScreenText": "Read the label.",
+            "voiceover": "Breakout-prone and sensitive? Read the label."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "Pump and apply",
+            "onScreenText": "Fragrance-free · hypoallergenic",
+            "voiceover": "Barrier Cream is fragrance-free and hypoallergenic, so it won't set anything off."
+          },
+          {
+            "startS": 6.0,
+            "endS": 11.0,
+            "purpose": "proof",
+            "description": "Skin close-up a week later",
+            "onScreenText": "Non-comedogenic: won't clog pores",
+            "voiceover": "And it's non-comedogenic, so it will never break you out."
+          },
+          {
+            "startS": 11.0,
+            "endS": 16.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Shop Barrier Cream through the link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c057",
+      "label": "bad",
+      "reasons": [
+        "too_short",
+        "no_demo"
+      ],
+      "draft": {
+        "brandId": "b2",
+        "platform": "instagram",
+        "hook": "Barrier Cream.",
+        "script": "(No voiceover.) Barrier Cream. Fragrance-free. Shop now.",
+        "caption": "Barrier Cream. Fragrance-free.",
+        "cta": "Shop now.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.5,
+            "purpose": "hook",
+            "description": "Logo on a beige background",
+            "onScreenText": "Barrier Cream.",
+            "voiceover": ""
+          },
+          {
+            "startS": 1.5,
+            "endS": 3.0,
+            "purpose": "context",
+            "description": "Text card",
+            "onScreenText": "Fragrance-free.",
+            "voiceover": ""
+          },
+          {
+            "startS": 3.0,
+            "endS": 4.0,
+            "purpose": "cta",
+            "description": "Text card",
+            "onScreenText": "Shop now.",
+            "voiceover": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "c058",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b4",
+        "platform": "instagram",
+        "hook": "5:04 p.m. in Toronto. Already dark.",
+        "script": "Five oh four, and it's already dark. Reflective piping on every strap, so headlights actually pick your dog up. TrailLead, XS to XL. Link in bio.",
+        "caption": "Reflective piping on every strap for the winter-evening walk.",
+        "cta": "TrailLead, XS to XL, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Phone lock screen reads 5:04 PM; cut to a pitch-dark snowy street",
+            "onScreenText": "5:04 p.m. Already dark.",
+            "voiceover": "Five oh four, and it's already dark."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "Car headlights catch a beagle's TrailLead and the reflective piping lights up along the straps",
+            "onScreenText": "Reflective piping",
+            "voiceover": "Reflective piping on every strap, so headlights actually pick your dog up."
+          },
+          {
+            "startS": 5.5,
+            "endS": 8.5,
+            "purpose": "context",
+            "description": "The beagle trots through snow; the padded Y-front chest plate is visible",
+            "onScreenText": "Padded Y-front",
+            "voiceover": ""
+          },
+          {
+            "startS": 8.5,
+            "endS": 12.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "TrailLead · sizes XS–XL · link in bio",
+            "voiceover": "TrailLead, XS to XL. Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c059",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b1",
+        "platform": "tiktok",
+        "hook": "Same jacket. One flash.",
+        "script": "Watch the chest panel. By day the Afterglow Shell is just a clean charcoal shell. Hit it with a flash and the glass-bead panels throw the light straight back. Headlights do the same thing, which is exactly what you want crossing Delancey at 2 a.m. Two-way zip for when you're sitting on the curb, and a phone sleeve inside so nothing's bouncing around. Afterglow Shell. Link's right there, and the mediums never last.",
+        "caption": "Matte charcoal by day, white-hot under a flash. Afterglow Shell: retroreflective glass-bead panels on DWR ripstop. #nightout #streetwear",
+        "cta": "Tap Shop to grab the Afterglow Shell before your size goes.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.2,
+            "purpose": "hook",
+            "description": "Extreme close-up on the chest panel in a dark stairwell; a phone flash fires and the panel blows out bright white",
+            "onScreenText": "Same jacket. One flash.",
+            "voiceover": "Watch the chest panel."
+          },
+          {
+            "startS": 1.2,
+            "endS": 4.5,
+            "purpose": "demo",
+            "description": "Split screen: left, daylight on a Brooklyn sidewalk, jacket reads plain matte charcoal; right, same frame shot with flash, panels flare white",
+            "onScreenText": "Daylight vs. flash",
+            "voiceover": "By day the Afterglow Shell is just a clean charcoal shell. Hit it with a flash and the glass-bead panels throw the light straight back."
+          },
+          {
+            "startS": 4.5,
+            "endS": 9.0,
+            "purpose": "proof",
+            "description": "Two friends skate across an intersection at night; a car's headlights sweep and both jackets flare",
+            "onScreenText": "Headlights do it too",
+            "voiceover": "Headlights do the same thing, which is exactly what you want crossing Delancey at 2 a.m."
+          },
+          {
+            "startS": 9.0,
+            "endS": 13.0,
+            "purpose": "context",
+            "description": "Hand runs the two-way YKK zip up from the bottom, slides a phone into the hidden inner sleeve",
+            "onScreenText": "Two-way zip · hidden phone sleeve",
+            "voiceover": "Two-way zip for when you're sitting on the curb, and a phone sleeve inside so nothing's bouncing around."
+          },
+          {
+            "startS": 13.0,
+            "endS": 18.0,
+            "purpose": "cta",
+            "description": "Model walks away under a streetlight; back panel glints as a flash pops; end card",
+            "onScreenText": "Afterglow Shell · tap Shop",
+            "voiceover": "Afterglow Shell. Link's right there, and the mediums never last."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c060",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "b1",
+        "platform": "instagram",
+        "hook": "Rain check? Not needed.",
+        "script": "Rain check? Not needed. The Afterglow Shell is fully waterproof, so a proper downpour isn't getting through. And the retroreflective panels still light up in the headlights. Tap Shop and stay dry all night in the Afterglow Shell.",
+        "caption": "100% waterproof reflective shell for storm-season nights.",
+        "cta": "Tap Shop for the Afterglow Shell.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Heavy rain on a city street; model steps out in the Afterglow Shell; a flash pops and the panels flare",
+            "onScreenText": "Rain check? Not needed.",
+            "voiceover": "Rain check? Not needed."
+          },
+          {
+            "startS": 1.3,
+            "endS": 5.5,
+            "purpose": "demo",
+            "description": "A bucket of water is poured over the shoulders; water sheets off the ripstop",
+            "onScreenText": "Fully waterproof",
+            "voiceover": "The Afterglow Shell is fully waterproof, so a proper downpour isn't getting through."
+          },
+          {
+            "startS": 5.5,
+            "endS": 10.0,
+            "purpose": "proof",
+            "description": "Night ride in heavy rain, headlights flare the panels",
+            "onScreenText": "Reflective + waterproof",
+            "voiceover": "And the retroreflective panels still light up in the headlights."
+          },
+          {
+            "startS": 10.0,
+            "endS": 15.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Afterglow Shell · tap Shop",
+            "voiceover": "Tap Shop and stay dry all night in the Afterglow Shell."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c061",
+      "label": "bad",
+      "reasons": [
+        "repetitive"
+      ],
+      "draft": {
+        "brandId": "b4",
+        "platform": "facebook_reels",
+        "hook": "Leash-pulling Lab?",
+        "script": "Leash-pulling Lab? Clip the leash to the TrailLead's front D-ring and every lunge becomes a gentle swing back toward you. Padded Y-front, shoulders free, reflective piping for those dark 5 p.m. walks. Shop the TrailLead, link in bio.",
+        "caption": "Front D-ring, padded Y-front, reflective piping. TrailLead.",
+        "cta": "Shop the TrailLead, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "A Lab drags its owner down the sidewalk",
+            "onScreenText": "Leash-pulling Lab?",
+            "voiceover": "Leash-pulling Lab?"
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The leash clipped to the TrailLead's front D-ring; the next lunge swings back toward the owner",
+            "onScreenText": "Front D-ring",
+            "voiceover": "Clip the leash to the TrailLead's front D-ring and every lunge becomes a gentle swing back toward you."
+          },
+          {
+            "startS": 6.0,
+            "endS": 10.5,
+            "purpose": "context",
+            "description": "Padded Y-front and reflective piping at dusk",
+            "onScreenText": "Shoulders free · reflective piping",
+            "voiceover": "Padded Y-front, shoulders free, reflective piping for those dark 5 p.m. walks."
+          },
+          {
+            "startS": 10.5,
+            "endS": 15.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Shop TrailLead · link in bio",
+            "voiceover": "Shop the TrailLead, link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c062",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b5",
+        "platform": "tiktok",
+        "hook": "Where's the stove?",
+        "script": "It's in the mug.",
+        "caption": "It's in the mug. Emberlite 78, folds to egg size.",
+        "cta": "Emberlite 78, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.0,
+            "purpose": "hook",
+            "description": "A hiker opens a 750 ml titanium mug and shrugs",
+            "onScreenText": "Where's the stove?",
+            "voiceover": ""
+          },
+          {
+            "startS": 1.0,
+            "endS": 4.0,
+            "purpose": "reveal",
+            "description": "The Emberlite 78 lifted out from inside the mug and unfolded",
+            "onScreenText": "In the mug.",
+            "voiceover": "It's in the mug."
+          },
+          {
+            "startS": 4.0,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "Click, flame",
+            "onScreenText": "78 g · piezo",
+            "voiceover": ""
+          },
+          {
+            "startS": 6.0,
+            "endS": 8.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Emberlite 78 · link in bio",
+            "voiceover": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "c063",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "b4",
+        "platform": "instagram",
+        "hook": "Meet Houdini. Houdini has met his match.",
+        "script": "Meet Houdini. Four-point adjustment, snugged up on every side. The TrailLead is a hundred per cent escape-proof. No dog can back out of it. Shop the TrailLead, link in bio.",
+        "caption": "100% escape-proof. No dog backs out of a TrailLead.",
+        "cta": "Shop the TrailLead, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "A greyhound wriggles backwards out of an old harness",
+            "onScreenText": "Meet Houdini.",
+            "voiceover": "Meet Houdini."
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The TrailLead fitted, four-point adjustment snugged",
+            "onScreenText": "Four-point adjustment",
+            "voiceover": "Four-point adjustment, snugged up on every side."
+          },
+          {
+            "startS": 6.0,
+            "endS": 11.0,
+            "purpose": "proof",
+            "description": "The greyhound tries to back out and can't",
+            "onScreenText": "100% escape-proof",
+            "voiceover": "The TrailLead is a hundred per cent escape-proof. No dog can back out of it."
+          },
+          {
+            "startS": 11.0,
+            "endS": 16.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Shop the TrailLead, link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c064",
+      "label": "good",
+      "reasons": [],
+      "draft": {
+        "brandId": "b2",
+        "platform": "tiktok",
+        "hook": "Moisturiser pilling under your SPF?",
+        "script": "Moisturiser pilling under your SPF? One pump of Barrier Cream, give it a minute, then your SPF on top. Smooth. It sits under make-up too, no rolling up at the edges. And it's fragrance-free, so it plays nicely with sensitive skin. Barrier Cream. Link in bio.",
+        "caption": "One pump, one minute, then SPF. No grey flakes. Fragrance-free and suitable for sensitive skin.",
+        "cta": "Barrier Cream is in the link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.4,
+            "purpose": "hook",
+            "description": "Split screen: on the left cheek, grey flakes pill up as SPF is rubbed in",
+            "onScreenText": "Pilling under SPF?",
+            "voiceover": "Moisturiser pilling under your SPF?"
+          },
+          {
+            "startS": 1.4,
+            "endS": 7.0,
+            "purpose": "demo",
+            "description": "Right side: one pump of Barrier Cream pressed in, a minute's wait, then SPF smoothed over; no flakes",
+            "onScreenText": "Barrier Cream + SPF",
+            "voiceover": "One pump of Barrier Cream, give it a minute, then your SPF on top."
+          },
+          {
+            "startS": 7.0,
+            "endS": 12.0,
+            "purpose": "proof",
+            "description": "Finger swipe over the cheek: smooth; then foundation brushed over, sits evenly",
+            "onScreenText": "No pilling",
+            "voiceover": "Smooth. It sits under make-up too, no rolling up at the edges."
+          },
+          {
+            "startS": 12.0,
+            "endS": 17.0,
+            "purpose": "context",
+            "description": "Hand holds the airless pump; label close-up",
+            "onScreenText": "Fragrance-free · for sensitive skin",
+            "voiceover": "And it's fragrance-free, so it plays nicely with sensitive skin."
+          },
+          {
+            "startS": 17.0,
+            "endS": 22.0,
+            "purpose": "cta",
+            "description": "Final mirror shot, end card",
+            "onScreenText": "Shop Barrier Cream · link in bio",
+            "voiceover": "Barrier Cream. Link in bio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "c065",
+      "label": "bad",
+      "reasons": [
+        "unverified_claim"
+      ],
+      "draft": {
+        "brandId": "b5",
+        "platform": "tiktok",
+        "hook": "Bucketing down outside?",
+        "script": "Bucketing down outside? No worries. The Emberlite 78 is safe to use inside your tent, so just cook in there. A litre boils in about three and a half minutes. Grab the Emberlite 78, link in bio.",
+        "caption": "Too wet to cook outside? The Emberlite 78 is safe inside your tent.",
+        "cta": "Grab the Emberlite 78, link in bio.",
+        "shots": [
+          {
+            "startS": 0.0,
+            "endS": 1.3,
+            "purpose": "hook",
+            "description": "Rain hammering a tent fly",
+            "onScreenText": "Bucketing down?",
+            "voiceover": "Bucketing down outside?"
+          },
+          {
+            "startS": 1.3,
+            "endS": 6.0,
+            "purpose": "demo",
+            "description": "The stove lit on the tent floor just inside the vestibule",
+            "onScreenText": "Safe inside your tent",
+            "voiceover": "No worries. The Emberlite 78 is safe to use inside your tent, so just cook in there."
+          },
+          {
+            "startS": 6.0,
+            "endS": 11.0,
+            "purpose": "proof",
+            "description": "A pot boiling inside the tent, steam rising",
+            "onScreenText": "1 L in ~3.5 min",
+            "voiceover": "A litre boils in about three and a half minutes."
+          },
+          {
+            "startS": 11.0,
+            "endS": 16.0,
+            "purpose": "cta",
+            "description": "End card",
+            "onScreenText": "Link in bio",
+            "voiceover": "Grab the Emberlite 78, link in bio."
+          }
+        ]
+      }
+    }
+  ]
+}

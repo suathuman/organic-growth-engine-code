@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OGE — Canlı İlerleme</title>
+<style>
+  :root{--bg:#0f1115;--panel:#171a21;--line:#262b36;--text:#e6e8ee;--muted:#8a93a6;
+        --done:#3fb27f;--doing:#4c8dff;--todo:#5a6275;--blocked:#e0a33a;--failed:#e5534b}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f7f9;--panel:#fff;--line:#e3e6ec;--text:#1b1f27;--muted:#5f6878}}
+  *{box-sizing:border-box}
+  body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text)}
+  header{padding:20px 28px;border-bottom:1px solid var(--line);display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+  h1{font-size:18px;margin:0}
+  .sub{color:var(--muted);font-size:13px}
+  .current{flex:1;min-width:280px;padding:10px 14px;border-radius:8px;background:var(--panel);border:1px solid var(--line)}
+  .current b{color:var(--doing)}
+  .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--doing);margin-right:8px;animation:p 1.4s infinite}
+  @keyframes p{50%{opacity:.25}}
+  .stale .pulse{background:var(--blocked);animation:none}
+  main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(320px,1fr);gap:20px;padding:20px 28px}
+  @media (max-width:960px){main{grid-template-columns:1fr}}
+  section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:20px}
+  h2{font-size:14px;margin:0 0 12px;display:flex;justify-content:space-between;align-items:center}
+  .bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:12px}
+  .bar i{display:block;height:100%;background:var(--done);transition:width .4s}
+  .count{color:var(--muted);font-weight:400;font-size:12px;font-variant-numeric:tabular-nums}
+  ul{list-style:none;margin:0;padding:0}
+  li.step{display:grid;grid-template-columns:18px 56px 1fr;gap:8px;padding:6px 0;border-top:1px solid var(--line);align-items:start}
+  li.step:first-child{border-top:0}
+  .dot{width:10px;height:10px;border-radius:50%;margin-top:5px;background:var(--todo)}
+  .s-done .dot{background:var(--done)} .s-doing .dot{background:var(--doing);animation:p 1.4s infinite}
+  .s-blocked .dot{background:var(--blocked)} .s-failed .dot{background:var(--failed)}
+  .sid{color:var(--muted);font-variant-numeric:tabular-nums;font-size:12px;margin-top:1px}
+  .note{color:var(--muted);font-size:12px}
+  .s-todo .ttl{color:var(--muted)}
+  .legend{display:flex;gap:14px;color:var(--muted);font-size:12px;margin-top:4px}
+  .legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--c)}
+  .gates{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+  .gate{border:1px solid var(--line);border-radius:6px;padding:6px;text-align:center;font-size:12px}
+  .gate small{display:block;color:var(--muted);font-size:10px}
+  .blk li{padding:7px 0;border-top:1px solid var(--line)} .blk li:first-child{border-top:0}
+  .blk b{color:var(--blocked);margin-right:6px}
+  .log{max-height:420px;overflow:auto;font-size:12px}
+  .log li{padding:4px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:62px 1fr;gap:8px}
+  .log time{color:var(--muted);font-variant-numeric:tabular-nums}
+  .l-ok{color:var(--done)} .l-warn{color:var(--blocked)} .l-error{color:var(--failed)}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Organic Growth Engine</h1><div class="sub" id="session">—</div></div>
+  <div class="current" id="curbox"><span class="pulse"></span><b>Şu an:</b> <span id="current">—</span>
+    <div class="sub" id="upd">—</div></div>
+  <div><div class="sub">Genel ilerleme</div><div style="font-size:22px;font-weight:600" id="total">—</div></div>
+</header>
+<main>
+  <div id="phases"></div>
+  <div>
+    <section><h2>Kabul kapıları (T01–T20)</h2><div class="gates" id="gates"></div>
+      <div class="sub" style="margin-top:8px">Kapı yalnızca kanıtlanan seviye kadar ilerler. LIVE_VERIFIED yok.</div></section>
+    <section><h2>Kullanıcıdan beklenenler <span class="count" id="bcount"></span></h2><ul class="blk" id="blockers"></ul></section>
+    <section><h2>Olay günlüğü</h2><ul class="log" id="log"></ul></section>
+  </div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const hm=iso=>iso?new Date(iso).toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'}):'';
+async function tick(){
+  let d; try{ d=await (await fetch('progress.json?'+Date.now())).json(); }catch(e){ $('upd').textContent='Bağlantı yok — sunucu kapalı olabilir'; return; }
+  $('session').textContent=d.session; $('current').textContent=d.current;
+  const age=(Date.now()-new Date(d.updated_at))/1000;
+  $('upd').textContent='Son güncelleme: '+new Date(d.updated_at).toLocaleString('tr-TR')+(age>900?' (15 dk+ önce)':'');
+  $('curbox').classList.toggle('stale',age>900);
+  let all=0,done=0;
+  $('phases').innerHTML=d.phases.map(ph=>{
+    const n=ph.steps.length,k=ph.steps.filter(s=>s.status==='done').length; all+=n; done+=k;
+    return `<section><h2>${esc(ph.title)} <span class="count">${k} / ${n}</span></h2>
+      <div class="bar"><i style="width:${n?k/n*100:0}%"></i></div><ul>`+
+      ph.steps.map(s=>`<li class="step s-${s.status}"><span class="dot" title="${s.status}"></span><span class="sid">${esc(s.id)}</span>
+        <span><span class="ttl">${esc(s.title)}</span>${s.note?`<div class="note">${esc(s.note)}${s.at?' · '+hm(s.at):''}</div>`:''}</span></li>`).join('')+
+      `</ul>${ph.id==='P0'?`<div class="legend"><span style="--c:var(--done)">bitti</span><span style="--c:var(--doing)">sürüyor</span><span style="--c:var(--todo)">sırada</span><span style="--c:var(--blocked)">engelli</span><span style="--c:var(--failed)">hata</span></div>`:''}</section>`;
+  }).join('');
+  $('total').textContent=`${done} / ${all} adım`;
+  $('gates').innerHTML=d.gates.map(g=>`<div class="gate">${g.id}<small>${esc(g.status)}</small></div>`).join('');
+  $('bcount').textContent=d.blockers.length+' açık';
+  $('blockers').innerHTML=d.blockers.map(b=>`<li><b>${b.id}</b>${esc(b.title)}<div class="note">Bekleyen kapılar: ${esc(b.gates)}</div></li>`).join('');
+  $('log').innerHTML=d.log.map(l=>`<li><time>${hm(l.at)}</time><span class="l-${l.level}">${esc(l.msg)}</span></li>`).join('');
+}
+tick(); setInterval(tick,2000);
+</script>
+</body>
+</html>

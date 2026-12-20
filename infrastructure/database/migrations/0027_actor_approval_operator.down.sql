@@ -1,0 +1,1 @@
+DO $$ BEGIN EXECUTE replace(pg_get_functiondef('oge.actor_decision_guard()'::regprocedure), 'IF NOT oge.operator_session() THEN RAISE EXCEPTION ''approval is an operator decision (oge_operator role)''', 'IF NOT oge.tenant_session() THEN RAISE EXCEPTION ''approval is an operator (tenant session) decision'''); END $$;

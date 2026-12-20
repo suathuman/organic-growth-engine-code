@@ -1,0 +1,33 @@
+# Never commit secrets (ADR: secrets only in macOS Keychain)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+# Environments / caches
+.pixi/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+dist/
+coverage/
+.vitest-cache/
+# Runtime data lives outside code/ (../daten) — defensive excludes anyway
+pgdata/
+daten/
+ergebnisse/
+*.log
+ops/dashboard/*.tmp
+# Re-run working copies (results recorded in reconciliation.json; originals tracked)
+evidence/runs/*/work/
+# large rendered media stay on the SSD, not in git
+evidence/runs/*/media/
+
+# mutation testing sandbox
+.stryker-tmp/
+reports/mutation/
+# raw Stryker reports (1+ MB, contain synthetic test secrets verbatim) stay on disk; report.md is the tracked summary
+evidence/runs/*/mutation.json
+evidence/runs/*/mutation-*.json

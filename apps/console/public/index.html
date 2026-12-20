@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="oge-approver-origin" content="http://127.0.0.1:55472">
+<title>Komuta Duvarı · OGE</title>
+<link rel="stylesheet" href="/console/app.css">
+<script src="/console/app.js" defer></script>
+<script src="/console/approve-all.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#wall">Kartlara geç</a>
+
+<div id="demo" class="demo" hidden>
+  <strong>DEMO</strong><span>Sentetik test verisi gösteriliyor (<span data-env-db></span>). Gerçek hesap değildir.</span>
+</div>
+
+<header class="top">
+  <div class="brandmark" aria-label="OGE Komuta Duvarı">
+    <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="word">OGE<b>Komuta Duvarı</b></span>
+  </div>
+
+  <dl class="totals" id="totals" aria-label="Özet">
+    <div><dt>Hesap</dt><dd data-t="accounts">–</dd></div>
+    <div><dt>Yayına hazır</dt><dd data-t="eligible">–</dd></div>
+    <div data-tone="stop"><dt>Durdurulmuş</dt><dd data-t="stopped">–</dd></div>
+    <div data-tone="crit"><dt>Kritik</dt><dd data-t="critical">–</dd></div>
+    <div data-tone="warn"><dt>Belirsiz sonuç</dt><dd data-t="unclear">–</dd></div>
+    <div class="q"><dt>Kuyruk</dt><dd><span data-t="waiting">–</span><small>bekliyor</small> <span data-t="running">–</span><small>çalışıyor</small> <span data-t="shared7d">–</span><small>7 günde paylaşıldı</small></dd></div>
+  </dl>
+
+  <button class="meter" id="meter" type="button" aria-haspopup="dialog" aria-controls="budget" title="Harcama">
+    <svg viewBox="0 0 36 36" aria-hidden="true"><circle class="trk" cx="18" cy="18" r="15.5"/><circle class="val" cx="18" cy="18" r="15.5" pathLength="100"/></svg>
+    <span class="pct" data-meter-pct>–</span><span class="lbl">bütçe</span>
+  </button>
+
+  <button class="ghost tasksbtn" id="tasksBtn" type="button" aria-haspopup="dialog" aria-controls="tasks" title="Açık insan görevleri">Görevler <span class="badge" data-task-count>–</span></button>
+
+  <div class="status" aria-live="polite"><span class="dot" data-live></span><span data-updated>bağlanıyor…</span></div>
+  <button class="ghost" id="logout" type="button" title="Token'ı bu sekmeden sil">Çıkış</button>
+</header>
+
+<nav class="bar" aria-label="Süzgeçler">
+  <div class="chips" id="brands" role="group" aria-label="Marka"></div>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Platform" id="platforms">
+      <button type="button" data-p="" aria-pressed="true">Tümü</button>
+      <button type="button" data-p="instagram" aria-pressed="false">IG</button>
+      <button type="button" data-p="tiktok" aria-pressed="false">TT</button>
+      <button type="button" data-p="youtube" aria-pressed="false">YT</button>
+      <button type="button" data-p="facebook" aria-pressed="false">FB</button>
+    </div>
+    <label class="toggle"><input type="checkbox" id="onlyIssues"> <span>Yalnız sorunlu</span></label>
+    <label class="search"><span class="sr">Ara</span><input id="q" type="search" placeholder="Hesap ara   /" autocomplete="off" spellcheck="false"></label>
+    <div class="seg" role="group" aria-label="Görünüm" id="views">
+      <button type="button" data-v="grid" aria-pressed="true">Grid</button>
+      <button type="button" data-v="focus" aria-pressed="false">Focus</button>
+      <button type="button" data-v="phones" aria-pressed="false">Telefon</button>
+    </div>
+    <button class="ghost" id="helpBtn" type="button" aria-haspopup="dialog" title="Kısayollar (?)">?</button>
+  </div>
+</nav>
+
+<main id="wall" tabindex="-1">
+  <section id="approveAllPanel" class="aa" aria-label="Tümünü onayla" hidden></section>
+  <section id="grid" class="grid" aria-label="Hesaplar" role="listbox" aria-multiselectable="true"></section>
+  <section id="focus" class="focus" aria-label="Seçili hesap" hidden></section>
+  <section id="phones" class="phones" aria-label="Hesap ekranları" hidden></section>
+  <section id="empty" class="empty" hidden></section>
+</main>
+
+<aside id="dock" class="dock" hidden aria-label="Seçim">
+  <span><b data-sel-count>0</b> hesap seçili</span>
+  <button type="button" id="staggerBtn">Kademeli plan <kbd>Alt S</kbd></button>
+  <button type="button" id="pauseBtn" class="danger">Durdur… <kbd>Alt P</kbd></button>
+  <button type="button" class="ghost" id="clearSel">Temizle <kbd>Esc</kbd></button>
+</aside>
+
+<dialog id="login" class="sheet">
+  <form method="dialog" id="loginForm">
+    <h2>Komuta Duvarı</h2>
+    <p>API token'ını yapıştır. Yalnız bu sekmede tutulur; sekme kapanınca silinir. Token'ı Anahtar Zinciri'nden al (<code>oge/api/&lt;etiket&gt;</code>), sohbete veya dosyaya yazma.</p>
+    <label>Token<input id="tok" type="password" autocomplete="off" spellcheck="false" minlength="32" required></label>
+    <p class="err" data-login-err hidden></p>
+    <menu><button type="submit" class="primary">Bağlan</button></menu>
+  </form>
+</dialog>
+
+<dialog id="card" class="sheet wide" aria-labelledby="cardTitle">
+  <div class="sheet-in">
+    <h2 id="cardTitle">Onay kartı</h2>
+    <div data-card-body></div>
+    <menu>
+      <button type="button" class="ghost" data-close>Vazgeç</button>
+      <button type="button" class="danger" data-card-go disabled>Onayla ve durdur</button>
+    </menu>
+  </div>
+</dialog>
+
+<dialog id="stagger" class="sheet wide" aria-labelledby="stTitle">
+  <form id="stForm">
+    <h2 id="stTitle">Kademeli plan <small>önizleme</small></h2>
+    <p class="muted">Seçili hesaplar aynı içeriği belirlenen aralıkla paylaşsaydı her biri ne zaman giderdi? Bu ekran hiçbir şey zamanlamaz.</p>
+    <div class="row">
+      <label>Gün<input type="date" id="stDate" required></label>
+      <label>Saat<input type="time" id="stTime" step="900" required></label>
+      <label>Aralık<select id="stGap"><option>15</option><option selected>30</option><option>45</option><option>60</option><option>90</option><option>120</option><option>180</option></select></label>
+      <label>Saat dilimi<input id="stZone" required pattern="[A-Za-z_]+/[A-Za-z_]+(/[A-Za-z_]+)?"></label>
+    </div>
+    <div data-st-out class="st-out"></div>
+    <menu><button type="button" class="ghost" data-close>Kapat</button><button type="submit" class="primary">Hesapla</button></menu>
+  </form>
+</dialog>
+
+<dialog id="budget" class="sheet wide" aria-labelledby="bTitle">
+  <div class="sheet-in">
+    <h2 id="bTitle">Harcama</h2>
+    <p class="muted">Kalan pay, son 7 günün ortalama harcaması ve bu hızla kaç gün yeteceği. Salt okunur.</p>
+    <div data-budget-body></div>
+    <menu><button type="button" class="ghost" data-close>Kapat</button></menu>
+  </div>
+</dialog>
+
+<dialog id="tasks" class="sheet wide" aria-labelledby="tkTitle">
+  <div class="sheet-in">
+    <h2 id="tkTitle">Açık görevler</h2>
+    <p class="muted">İnsan kararı bekleyen işler ve her birini çözen operatör komutu. Salt okunur: kararlar yalnız <code>scripts/operator.ts</code> ile (operatör rolü) verilir.</p>
+    <div data-tasks-body></div>
+    <menu><button type="button" class="ghost" data-close>Kapat</button></menu>
+  </div>
+</dialog>
+
+<dialog id="help" class="sheet" aria-labelledby="hTitle">
+  <div class="sheet-in">
+    <h2 id="hTitle">Kısayollar</h2>
+    <dl class="keys">
+      <dt><kbd>Alt</kbd> <kbd>1</kbd>–<kbd>9</kbd></dt><dd>O sıradaki kartı seç</dd>
+      <dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Önceki / sonraki kart</dd>
+      <dt><kbd>Enter</kbd></dt><dd>Grid ↔ Focus</dd>
+      <dt><kbd>Alt</kbd> <kbd>T</kbd></dt><dd>Telefon görünümü (profil ekranları)</dd>
+      <dt><kbd>Space</kbd></dt><dd>Kartı seçime ekle / çıkar</dd>
+      <dt><kbd>/</kbd></dt><dd>Ara</dd>
+      <dt><kbd>Alt</kbd> <kbd>P</kbd></dt><dd>Seçilenler için durdurma kartı</dd>
+      <dt><kbd>Alt</kbd> <kbd>S</kbd></dt><dd>Seçilenler için kademeli plan</dd>
+      <dt><kbd>Alt</kbd> <kbd>B</kbd></dt><dd>Harcama</dd>
+      <dt><kbd>Esc</kbd></dt><dd>Seçimi temizle / kapat</dd>
+    </dl>
+    <p class="muted">Puan tavsiye niteliğindedir; yayını engelleyen kurallar sunucuda (preflight) uygulanır. Rozetler yalnız sistemin gerçekten uyguladığı durumları gösterir.</p>
+    <menu><button type="button" class="ghost" data-close>Kapat</button></menu>
+  </div>
+</dialog>
+</body>
+</html>

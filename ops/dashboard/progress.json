@@ -1,0 +1,1086 @@
+{
+ "project": "Organic Growth Engine",
+ "session": "Oturum 1 — P0 + P1",
+ "current": "Tam CI: main d811ec4 (0037 dahil)",
+ "updated_at": "2026-12-02T00:31:24+00:00",
+ "phases": [
+  {
+   "id": "P0",
+   "title": "P0 — Keşif ve tüzük",
+   "steps": [
+    {
+     "id": "P0.1",
+     "title": "SSD proje iskeleti (neues-projekt.sh)",
+     "status": "done",
+     "note": "PROJEKTE/organic-growth-engine",
+     "at": "2026-11-27T21:13:15+00:00"
+    },
+    {
+     "id": "P0.2",
+     "title": "Spec + zip kopyala, SHA-256 doğrula",
+     "status": "done",
+     "note": "spec 85ba9b84…, 54 dosya",
+     "at": "2026-11-27T21:13:15+00:00"
+    },
+    {
+     "id": "P0.3",
+     "title": "pixi + PostgreSQL 17.12 + pgvector 0.8.1",
+     "status": "done",
+     "note": "127.0.0.1:55432, SSD pgdata",
+     "at": "2026-11-27T21:13:15+00:00"
+    },
+    {
+     "id": "P0.4",
+     "title": "Referans denetimleri Python 3.12 ile yeniden koş",
+     "status": "done",
+     "note": "9/9 exit 0; 30.550 kontrol mutabık",
+     "at": "2026-11-27T21:13:15+00:00"
+    },
+    {
+     "id": "P0.5",
+     "title": "Bağlayıcı envanteri (salt okunur)",
+     "status": "done",
+     "note": "Higgsfield 542,15 kr; n8n boş; Shopify re-auth; Winninghunter 1 kredi düştü",
+     "at": "2026-11-27T21:13:15+00:00"
+    },
+    {
+     "id": "P0.6",
+     "title": "Takip ekranı (localhost:55480)",
+     "status": "done",
+     "note": "http://127.0.0.1:55480 (yalnız loopback)",
+     "at": "2026-11-27T21:13:47+00:00"
+    },
+    {
+     "id": "P0.7",
+     "title": "git init + .gitignore",
+     "status": "done",
+     "note": "main branch, yalnız yerel; .gitignore secrets/daten/.pixi dışlar",
+     "at": "2026-11-27T21:14:03+00:00"
+    },
+    {
+     "id": "P0.8",
+     "title": "CLAUDE.md tüzük",
+     "status": "done",
+     "note": "CLAUDE.md",
+     "at": "2026-11-27T21:14:44+00:00"
+    },
+    {
+     "id": "P0.9",
+     "title": "ADR-001…011",
+     "status": "done",
+     "note": "ADR-001…012 (009 pixi, 010 SSD, 011 py3.12, 012 n8n ertelendi)",
+     "at": "2026-11-27T21:14:44+00:00"
+    },
+    {
+     "id": "P0.10",
+     "title": "Acceptance register T01–T20",
+     "status": "done",
+     "note": "T01–T20; T13/T15 yalnız REFERENCE_TESTED (önceki sentetik)",
+     "at": "2026-11-27T21:15:09+00:00"
+    },
+    {
+     "id": "P0.11",
+     "title": "Devlog + denetim bulguları",
+     "status": "done",
+     "note": "devlog + önceki denetimde 8 zayıflık",
+     "at": "2026-11-27T21:15:35+00:00"
+    },
+    {
+     "id": "P0.12",
+     "title": "Toplu engelleyici listesi",
+     "status": "done",
+     "note": "B1–B6 docs/acceptance/blockers.md",
+     "at": "2026-11-27T21:15:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "title": "P1 — Temel altyapı (gerçek PostgreSQL)",
+   "steps": [
+    {
+     "id": "P1.1",
+     "title": "pnpm/TypeScript monorepo + vitest/fast-check",
+     "status": "done",
+     "note": "pnpm 11, TS 5.9, vitest 5.1, fast-check 4.11, pg, fastify 5",
+     "at": "2026-11-27T21:19:36+00:00"
+    },
+    {
+     "id": "P1.2",
+     "title": "Migration runner + çekirdek şema (§3.1)",
+     "status": "done",
+     "note": "0001_core: 30 tablo, checksum'lı runner, pre-apply pg_dump",
+     "at": "2026-11-27T21:19:36+00:00"
+    },
+    {
+     "id": "P1.3",
+     "title": "RLS: oge_owner / oge_app, FORCE RLS",
+     "status": "done",
+     "note": "23/23 RLS testi oge_app rolüyle",
+     "at": "2026-11-27T21:23:55+00:00"
+    },
+    {
+     "id": "P1.4",
+     "title": "Görev motoru: SKIP LOCKED, lease, fencing",
+     "status": "done",
+     "note": "14/14 test: 16 worker yarışı, fencing, retry/DLQ, STOP, kill -9 (2 senaryo)",
+     "at": "2026-11-27T21:23:55+00:00"
+    },
+    {
+     "id": "P1.5",
+     "title": "Outbox / inbox + Shopify HMAC doğrulayıcı",
+     "status": "done",
+     "note": "Shopify HMAC (ham byte, sabit zaman) + yarış-güvenli inbox",
+     "at": "2026-11-27T23:02:46+00:00"
+    },
+    {
+     "id": "P1.6",
+     "title": "Hiyerarşik atomik bütçe defteri",
+     "status": "done",
+     "note": "zincir kilidi kökten; 16+ bağlantı yarışı testli",
+     "at": "2026-11-27T23:02:46+00:00"
+    },
+    {
+     "id": "P1.7",
+     "title": "Guardian: A0–A4, scope, epoch, STOP, imzalı onay",
+     "status": "done",
+     "note": "autonomy A0–A4, HMAC onay (sonlu TTL, sabit zaman), STOP + epoch",
+     "at": "2026-11-27T23:05:34+00:00"
+    },
+    {
+     "id": "P1.8",
+     "title": "Yayın kapısı: kanonik manifest + birleşik preflight",
+     "status": "done",
+     "note": "birleşik preflight 33 hata → doğru kodla; teslim + readback",
+     "at": "2026-11-27T23:05:34+00:00"
+    },
+    {
+     "id": "P1.9",
+     "title": "Market/DST, coverage, geo, ledger, SSRF, redaction",
+     "status": "done",
+     "note": "market/DST/geo/coverage/ledger/baseline/SSRF/redaction; testli",
+     "at": "2026-11-27T23:02:46+00:00"
+    },
+    {
+     "id": "P1.10",
+     "title": "REST v1 (loopback, scoped token)",
+     "status": "done",
+     "note": "REST v1: 4 uç, loopback, hash'li token, kapsam, katı şema; 11 test",
+     "at": "2026-11-27T23:08:09+00:00"
+    },
+    {
+     "id": "P1.11",
+     "title": "n8n WF01–WF13 JSON iskeletleri",
+     "status": "done",
+     "note": "WF01–WF13 JSON + örnek girdi; 14 test (secret yok, hata dalı)",
+     "at": "2026-11-27T23:10:54+00:00"
+    },
+    {
+     "id": "P1.12",
+     "title": "Araştırma hattı: Apify sözleşmesi + video segment şeması",
+     "status": "done",
+     "note": "Apify sözleşmesi (11 test) + medya probe decode (4 test) + Chase Heaven planı",
+     "at": "2026-11-27T23:10:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "T",
+   "title": "Testler ve kanıt",
+   "steps": [
+    {
+     "id": "T.1",
+     "title": "§18.2 regresyon kaydı — 10 madde",
+     "status": "done",
+     "note": "§18.2 10/10 madde yeni kapıya karşı",
+     "at": "2026-11-27T23:05:34+00:00"
+    },
+    {
+     "id": "T.2",
+     "title": "T04 çapraz-tenant negatif testleri",
+     "status": "done",
+     "note": "RLS 23/23",
+     "at": "2026-11-27T21:25:38+00:00"
+    },
+    {
+     "id": "T.3",
+     "title": "T17 eşzamanlılık / bütçe / güvenlik",
+     "status": "done",
+     "note": "T17: bütçe yarışı, fencing, HMAC, SSRF/redaction, kapı; kilit mutasyon testi",
+     "at": "2026-11-28T09:28:17+00:00"
+    },
+    {
+     "id": "T.4",
+     "title": "T19 kill -9 kurtarma + backup/restore",
+     "status": "done",
+     "note": "kill -9 2/2 + restore drill 7.711 satır birebir (ADR-013)",
+     "at": "2026-11-27T23:07:00+00:00"
+    },
+    {
+     "id": "T.5",
+     "title": "Bağımsız gözden geçirme (loki / heimdall)",
+     "status": "done",
+     "note": "15 bulgu: 11 düzeltildi, 4 açık (P7 öncesi zorunlu)",
+     "at": "2026-11-27T23:20:08+00:00"
+    },
+    {
+     "id": "T.6",
+     "title": "Kanıt JSON + register güncelle + rapor",
+     "status": "done",
+     "note": "summary.json 245/245, register + review kaydı",
+     "at": "2026-11-27T23:20:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "R",
+   "title": "İnceleme açıklarını kapatma (P7 öncesi)",
+   "steps": [
+    {
+     "id": "R.1",
+     "title": "Tasarım + danışman incelemesi (migration 0004 planı)",
+     "status": "done",
+     "note": "plan: docs/devlog.md 2026-11-28 R",
+     "at": "2026-11-28T08:07:55+00:00"
+    },
+    {
+     "id": "R.2",
+     "title": "#9 bileşik tenant/brand FK + evidence_ids tetikleyicisi (NOT VALID→VALIDATE)",
+     "status": "done",
+     "note": "26 bileşik FK validate edildi (eski veri temiz); evidence trigger",
+     "at": "2026-11-28T09:05:42+00:00"
+    },
+    {
+     "id": "R.3",
+     "title": "#14b strict brand predicate + bütçe brand_id + limit değiştirme tetikleyicisi",
+     "status": "done",
+     "note": "scope_strict; bütçe brand_id + guard; #14b kısmi (üst hesaplar okunur)",
+     "at": "2026-11-28T09:05:42+00:00"
+    },
+    {
+     "id": "R.4",
+     "title": "#10 rate limit (scope FOR UPDATE), paid_partnership etiketi, rezervasyon bağı, caption↔claims",
+     "status": "done",
+     "note": "rate limit (kilit mutasyon testiyle kanıtlı), paid_partnership, rezervasyon bağı, caption↔claims (sözcüksel)",
+     "at": "2026-11-28T09:08:53+00:00"
+    },
+    {
+     "id": "R.5",
+     "title": "#13 Idempotency-Key kalıcı yanıt + audit aynı transaction",
+     "status": "done",
+     "note": "kalıcı anahtar + tek transaction; eşzamanlı 6 istek → 1 etki",
+     "at": "2026-11-28T09:11:33+00:00"
+    },
+    {
+     "id": "R.6",
+     "title": "CAS: adapter doğrulanmış byte alır; onarım = karantina kopyası",
+     "status": "done",
+     "note": "adapter doğrulanmış Buffer alır; repair karantina kopyası",
+     "at": "2026-11-28T09:08:53+00:00"
+    },
+    {
+     "id": "R.7",
+     "title": "Regresyon testleri + RLS + restore drill yeniden; yeni kanıt klasörü",
+     "status": "done",
+     "note": "270/270, restore oge_test 44.925 satır birebir",
+     "at": "2026-11-28T09:11:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "title": "Medya analiz hattı (offline, REFERENCE_TESTED tavanı)",
+   "steps": [
+    {
+     "id": "M.1",
+     "title": "tesseract/whisper proje-yerel kurulum (pixi/uv, önbellek SSD)",
+     "status": "done",
+     "note": "pixi: ffmpeg 8.1.2, tesseract 5.5.4, whisper.cpp 1.9.3; ggml-small hash doğrulandı",
+     "at": "2026-11-28T09:18:59+00:00"
+    },
+    {
+     "id": "M.2",
+     "title": "Sentetik ground-truth fixture (ffmpeg kesim/drawtext, say)",
+     "status": "done",
+     "note": "ffmpeg drawtext + say; kesim/yazı/konuşma zamanları bilinen fixture",
+     "at": "2026-11-28T09:18:59+00:00"
+    },
+    {
+     "id": "M.3",
+     "title": "Sahne tespiti → [start_ms,end_ms) segmentleri",
+     "status": "done",
+     "note": "scdet: 1500/3500 → 1520/3520 ms (±1 kare)",
+     "at": "2026-11-28T09:18:59+00:00"
+    },
+    {
+     "id": "M.4",
+     "title": "Transkripsiyon + OCR + Python lisans kontrolü",
+     "status": "done",
+     "note": "OCR ±500ms, onset 503ms, transkript; lisans kapısı CI'da; 278/278",
+     "at": "2026-11-28T09:18:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "Extension 001 — Facebook (4. platform) + bağımsız denetim",
+   "steps": [
+    {
+     "id": "F.0",
+     "title": "Yönerge kalıcı kayıt (docs/spec/EXTENSION-001)",
+     "status": "done",
+     "note": "",
+     "at": "2026-11-28T16:03:20+00:00"
+    },
+    {
+     "id": "F.1",
+     "title": "Meta Graph / Page Reels / Insights / targeting resmi doküman araştırması",
+     "status": "done",
+     "note": "v27.0; is_ai_generated; 30/24h; sponsor_id yok; targeting belgesiz; docs/research/facebook-graph-api.md",
+     "at": "2026-11-28T16:14:39+00:00"
+    },
+    {
+     "id": "F.2",
+     "title": "Bağımsız denetim (P0/P1/R/M) — §7 listesi",
+     "status": "done",
+     "note": "C1 + H1–H4 + M-1…M-11 + zayıf testler; docs/acceptance/audit-2026-11-28-ext001-raw.md",
+     "at": "2026-11-28T16:17:38+00:00"
+    },
+    {
+     "id": "F.3",
+     "title": "Platform-bağımsız kayıt: facebook platformu, capability, medya/disclosure kuralları (migration 0006)",
+     "status": "done",
+     "note": "0006 + platform registry + ownership/crosspost kontrolleri (testler F.5'te)",
+     "at": "2026-11-28T16:14:39+00:00"
+    },
+    {
+     "id": "F.4",
+     "title": "Facebook Reels adapter: START/upload/FINISH, zamanlama, readback, hata sınıflama (sahte Graph ile)",
+     "status": "done",
+     "note": "sahte Graph ile 24 sözleşme testi; canlı değil",
+     "at": "2026-11-28T16:14:39+00:00"
+    },
+    {
+     "id": "F.5",
+     "title": "IG→FB otomatik paylaşım çift-yayın koruması",
+     "status": "done",
+     "note": "simetrik HOLD; 'off' yalnız kanıtla; 6 test",
+     "at": "2026-11-28T16:09:58+00:00"
+    },
+    {
+     "id": "F.6",
+     "title": "Page provisioning (assisted) + sahiplik/izin doğrulama + profil yöneticisi",
+     "status": "done",
+     "note": "yaşam döngüsü + sahiplik/izin doğrulama (B4 için assisted)",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "F.7",
+     "title": "Insights + geo normalizasyonu → Global Market Engine",
+     "status": "done",
+     "note": "insights normalizasyonu + ülke payı",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "F.8",
+     "title": "Community manager (yorum okuma/yanıt outbox üzerinden)",
+     "status": "done",
+     "note": "yorum niyeti + onaylı idempotent yanıt",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "F.9",
+     "title": "Apify Facebook actor adayları + sözleşme",
+     "status": "done",
+     "note": "apify/facebook-reels-scraper eşlemesi (unverified)",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "F.10",
+     "title": "Denetim bulgularını düzelt + negatif/fault/eşzamanlılık testleri",
+     "status": "done",
+     "note": "C1, H1, H3, H4, M-1/4/6/9/10/11 FIXED; H2, M-2/3/7/8 PARTIAL; M-5 OPEN — docs/acceptance/review-2026-11-28-ext001.md",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "F.11",
+     "title": "T21/T22 + kapı genişletme, B4 genişletme, rapor",
+     "status": "done",
+     "note": "T21–T27 + B4 genişletildi",
+     "at": "2026-11-28T17:22:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "V",
+   "title": "Extension 002 — Görsel Zekâ, Hiperrealizm, Prompt Araştırma",
+   "steps": [
+    {
+     "id": "V.0",
+     "title": "Disk kurtarma (doğrulanmış 103 test klasörü) + Storage Guardian",
+     "status": "done",
+     "note": "167 MiB; manifest kaydedildi; SSD-only",
+     "at": "2026-11-28T16:47:42+00:00"
+    },
+    {
+     "id": "V.1",
+     "title": "C1 PostgreSQL kimlik doğrulama düzeltmesi",
+     "status": "done",
+     "note": "trust yok; şifresiz/yanlış şifre reddedildi; testler canlı yapılandırmaya karşı",
+     "at": "2026-11-28T16:57:30+00:00"
+    },
+    {
+     "id": "V.2",
+     "title": "0007 tamamla + 113 başarısız testi tek tek incele",
+     "status": "done",
+     "note": "113 başarısız test tek tek: 7 disk, 1 soket yolu (gerçek hata), kalan fixture yetkisi; 366/366",
+     "at": "2026-11-28T16:55:13+00:00"
+    },
+    {
+     "id": "V.3",
+     "title": "Kalan denetim bulguları (M-4…M-11, zayıf testler)",
+     "status": "done",
+     "note": "ayrıntı: review-2026-11-28-ext001.md (kısmi maddeler açıkça listelendi)",
+     "at": "2026-11-28T17:04:22+00:00"
+    },
+    {
+     "id": "V.4",
+     "title": "Ai MODA korpusu: sayımlar, kapsam kaydı, öncelikli mesajlar, mekanizmalar",
+     "status": "done",
+     "note": "sayımlar birebir; 16 gönderi tam okundu; 7/15 öncelikli sayfa görüldü; 58/59 video makine analizi",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "V.5",
+     "title": "Product Asset Factory (kanıt vs sentetik ayrımı)",
+     "status": "done",
+     "note": "0009 ürün varlık kuralları",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "V.6",
+     "title": "Görsel Zekâ kütüphaneleri (sürümlü, kategori-bağımsız)",
+     "status": "done",
+     "note": "18 grup, kaynaklı",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "V.7",
+     "title": "Dış araştırma (Higgsfield, Google Veo, Runway, ARRI, VBench)",
+     "status": "done",
+     "note": "Higgsfield/Veo/Runway/ARRI/VBench raporu",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "V.8",
+     "title": "Prompt Compiler 2.0 (sahne şeması → model derleyicileri)",
+     "status": "done",
+     "note": "rota başına derleyici, yetenek kapısı",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "V.9",
+     "title": "Görsel değerlendirme çerçevesi + ≥100 benchmark şartnamesi",
+     "status": "done",
+     "note": "108 şartname + makine metrikleri",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "V.10",
+     "title": "Prompt Learning Lab (lineage, sürüm, rollout/rollback)",
+     "status": "done",
+     "note": "terfi/aktivasyon kuralları",
+     "at": "2026-11-28T17:22:25+00:00"
+    },
+    {
+     "id": "V.11",
+     "title": "Kabul kriterleri (T23+), FB comments/Apify/T21-T22, rapor",
+     "status": "done",
+     "note": "T23–T27",
+     "at": "2026-11-28T17:22:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "title": "Directive 003 — düzeltme ve operasyonel otonomi",
+   "steps": [
+    {
+     "id": "D3.1",
+     "title": "Güvenlik: H2, M-2, M-3, M-5, M-7, M-8 kapandı; C1b kısmi",
+     "status": "done",
+     "note": "admin keychain operatör adımı bekliyor",
+     "at": "2026-11-28T18:24:25+00:00"
+    },
+    {
+     "id": "D3.2",
+     "title": "Disk kök neden teşhisi",
+     "status": "done",
+     "note": "swap 12 GB + macOS güncelleme anlık görüntüleri",
+     "at": "2026-11-28T18:24:25+00:00"
+    },
+    {
+     "id": "D3.3",
+     "title": "Ai MODA tam kapsam",
+     "status": "done",
+     "note": "219/219 metin, 1.110/1.110 medya (model incelemesi), 59/59 video",
+     "at": "2026-11-28T18:24:25+00:00"
+    },
+    {
+     "id": "D3.4",
+     "title": "Prompt Lab kanıt bütünlüğü + Mac görsel QA",
+     "status": "done",
+     "note": "OpenCV/MediaPipe; P 0,91 / R 0,72",
+     "at": "2026-11-28T18:24:25+00:00"
+    },
+    {
+     "id": "D3.5",
+     "title": "Kademeli brief otonomisi",
+     "status": "done",
+     "note": "imzalı düşük risk; yüksek risk insan",
+     "at": "2026-11-28T18:24:25+00:00"
+    },
+    {
+     "id": "D3.6",
+     "title": "AI etiket doğrulama rotası",
+     "status": "done",
+     "note": "pilot ile doğrulama; canlı pilot B4",
+     "at": "2026-11-28T18:24:25+00:00"
+    },
+    {
+     "id": "D3.7",
+     "title": "Shopify webhook→sipariş + mutabakat",
+     "status": "done",
+     "note": "fixture ile; canlı B5",
+     "at": "2026-11-28T18:24:25+00:00"
+    }
+   ]
+  }
+ ],
+ "blockers": [
+  {
+   "id": "B1",
+   "title": "Apify token (Keychain) + aylık USD tavanı + Chase Heaven toplama onayı",
+   "gates": "T01, T02"
+  },
+  {
+   "id": "B2",
+   "title": "Higgsfield API anahtarı + API kredisi (web aboneliğinden ayrı) + test tavanı",
+   "gates": "T06"
+  },
+  {
+   "id": "B3",
+   "title": "Kendi marka: ad, yasal sahip/ülke, ilk ürün + gerçek ürün kanıtları, pazar, platform",
+   "gates": "T05, T08"
+  },
+  {
+   "id": "B4",
+   "title": "Meta dev app + IG profesyonel hesap; Google Cloud + YouTube kanal; TikTok rota kararı",
+   "gates": "T08–T12"
+  },
+  {
+   "id": "B5",
+   "title": "Shopify mağazası + minimum özel uygulama kapsamı (bağlayıcı yeniden giriş istiyor)",
+   "gates": "T15"
+  },
+  {
+   "id": "B6",
+   "title": "7 YouTube eğitim videosu: kullanıcı sağlamalı (indirme yok)",
+   "gates": "T02"
+  }
+ ],
+ "gates": [
+  {
+   "id": "T01",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T02",
+   "status": "BLOCKED"
+  },
+  {
+   "id": "T03",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T04",
+   "status": "REFERENCE_TESTED (yerel)"
+  },
+  {
+   "id": "T05",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T06",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T07",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T08",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T09",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T10",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T11",
+   "status": "BLOCKED"
+  },
+  {
+   "id": "T12",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T13",
+   "status": "REFERENCE_TESTED (önceki)"
+  },
+  {
+   "id": "T14",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T15",
+   "status": "REFERENCE_TESTED (önceki)"
+  },
+  {
+   "id": "T16",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T17",
+   "status": "REFERENCE_TESTED (yerel)"
+  },
+  {
+   "id": "T18",
+   "status": "DESIGNED"
+  },
+  {
+   "id": "T19",
+   "status": "REFERENCE_TESTED (yerel)"
+  },
+  {
+   "id": "T20",
+   "status": "DESIGNED"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-02T00:06:52+00:00",
+   "level": "info",
+   "msg": "H4 kalanı (0037: onaylı brief kapısı + kurgu soyu + preflight zinciri) yazıldı, testler yeşil; tam CI koşuyor"
+  },
+  {
+   "at": "2026-12-02T00:06:52+00:00",
+   "level": "ok",
+   "msg": "WP-4 (ADR-025) main'de; CI 1519/1520 (tek kırmızı bilinen TikTok kapısı)"
+  },
+  {
+   "at": "2026-12-02T00:06:52+00:00",
+   "level": "ok",
+   "msg": "Çökme sonrası devam: H4 Guardian başarısı main'de; dueFor gece yarısı penceresi hatası düzeltildi; CI 1513/1514"
+  },
+  {
+   "at": "2026-12-01T21:11:19+00:00",
+   "level": "ok",
+   "msg": "Komuta Duvarı (ADR-023) commit 5e84175: hedefli testler 52/52; tam CI calismadi (dahili disk 0.4 GiB, swap 11 GB)"
+  },
+  {
+   "at": "2026-12-01T20:46:17+00:00",
+   "level": "ok",
+   "msg": "OrganikFlow referans analizi tamamlandi: docs/research/organikflow-analysis-2026-12-01.md (ham arsiv 69 dosya, sha256 OK)"
+  },
+  {
+   "at": "2026-11-29T06:37:57+00:00",
+   "level": "warn",
+   "msg": "Re-audit 2026-11-29: NOT PRE_LIVE_READY — open: admin keychain (user), H-NEW-1..4 (operator conn in worker, no approver/reviewer tools, TikTok Business OAuth, Guardian readbacks), H4, G5/G7"
+  },
+  {
+   "at": "2026-11-28T21:50:33+00:00",
+   "level": "info",
+   "msg": "Winninghunter: first real research (43 calls, ~41 credits); Anthropic key must be re-entered in Terminal"
+  },
+  {
+   "at": "2026-11-28T21:50:33+00:00",
+   "level": "warn",
+   "msg": "Independent re-audit: NOT PRE_LIVE_READY (0 pre-live, 0 live); open: admin keychain (user), H1-DB/H2/H3 second signer, OAuth, runner wiring"
+  },
+  {
+   "at": "2026-11-28T21:50:33+00:00",
+   "level": "ok",
+   "msg": "Pre-live directive: worker runtime, onboarding+Chrome workspaces, generation, editing, commerce, 4 adapters, Apify pipeline, experiments, critic, LLM gateway, MCP, encrypted backups; 0016-0027"
+  },
+  {
+   "at": "2026-11-28T17:33:08+00:00",
+   "level": "ok",
+   "msg": "Ext 001–004 temel uygulama + ikinci gözden geçirme düzeltmeleri; testler ve kanıt: evidence/runs/2026-11-28-ext002-final"
+  },
+  {
+   "at": "2026-11-28T17:08:58+00:00",
+   "level": "info",
+   "msg": "[V.4] Ai MODA korpusu: sayımlar, kapsam kaydı, öncelikli mesajlar, mekanizmalar → doing — sayımlar birebir; 1.110/1.110 medya mevcut; öncelikli görsel inceleme; video analizi sürüyor"
+  },
+  {
+   "at": "2026-11-28T17:04:22+00:00",
+   "level": "ok",
+   "msg": "[V.3] Kalan denetim bulguları (M-4…M-11, zayıf testler) → done — M-3,4,6,8,9,10,11 + zayıf testler; M-5 dokümante; 400/400"
+  },
+  {
+   "at": "2026-11-28T16:57:30+00:00",
+   "level": "info",
+   "msg": "[V.3] Kalan denetim bulguları (M-4…M-11, zayıf testler) → doing"
+  },
+  {
+   "at": "2026-11-28T16:57:30+00:00",
+   "level": "ok",
+   "msg": "[V.1] C1 PostgreSQL kimlik doğrulama düzeltmesi → done — trust yok; şifresiz/yanlış şifre reddedildi; testler canlı yapılandırmaya karşı"
+  },
+  {
+   "at": "2026-11-28T16:55:13+00:00",
+   "level": "info",
+   "msg": "[V.1] C1 PostgreSQL kimlik doğrulama düzeltmesi → doing"
+  },
+  {
+   "at": "2026-11-28T16:55:13+00:00",
+   "level": "ok",
+   "msg": "[V.2] 0007 tamamla + 113 başarısız testi tek tek incele → done — 113 başarısız test tek tek: 7 disk, 1 soket yolu (gerçek hata), kalan fixture yetkisi; 366/366"
+  },
+  {
+   "at": "2026-11-28T16:17:38+00:00",
+   "level": "info",
+   "msg": "[F.10] Denetim bulgularını düzelt + negatif/fault/eşzamanlılık testleri → doing"
+  },
+  {
+   "at": "2026-11-28T16:17:38+00:00",
+   "level": "ok",
+   "msg": "[F.2] Bağımsız denetim (P0/P1/R/M) — §7 listesi → done — C1 + H1–H4 + M-1…M-11 + zayıf testler; docs/acceptance/audit-2026-11-28-ext001-raw.md"
+  },
+  {
+   "at": "2026-11-28T16:14:39+00:00",
+   "level": "ok",
+   "msg": "[F.3] Platform-bağımsız kayıt: facebook platformu, capability, medya/disclosure kuralları (migration 0006) → done"
+  },
+  {
+   "at": "2026-11-28T16:14:39+00:00",
+   "level": "ok",
+   "msg": "[F.4] Facebook Reels adapter: START/upload/FINISH, zamanlama, readback, hata sınıflama (sahte Graph ile) → done — sahte Graph ile 24 sözleşme testi; canlı değil"
+  },
+  {
+   "at": "2026-11-28T16:14:39+00:00",
+   "level": "ok",
+   "msg": "[F.1] Meta Graph / Page Reels / Insights / targeting resmi doküman araştırması → done — v27.0; is_ai_generated; 30/24h; sponsor_id yok; targeting belgesiz; docs/research/facebook-graph-api.md"
+  },
+  {
+   "at": "2026-11-28T16:09:58+00:00",
+   "level": "ok",
+   "msg": "[F.5] IG→FB otomatik paylaşım çift-yayın koruması → done — simetrik HOLD; 'off' yalnız kanıtla; 6 test"
+  },
+  {
+   "at": "2026-11-28T16:07:09+00:00",
+   "level": "info",
+   "msg": "[F.3] Platform-bağımsız kayıt: facebook platformu, capability, medya/disclosure kuralları (migration 0006) → doing — 0006 + platform registry + ownership/crosspost kontrolleri (testler F.5'te)"
+  },
+  {
+   "at": "2026-11-28T09:28:17+00:00",
+   "level": "ok",
+   "msg": "0005 FK oracle kapatıldı; VAD ile uydurma transkript 2/6→0/6; 282/282"
+  },
+  {
+   "at": "2026-11-28T09:28:17+00:00",
+   "level": "ok",
+   "msg": "[T.3] T17 eşzamanlılık / bütçe / güvenlik → done — T17: bütçe yarışı, fencing, HMAC, SSRF/redaction, kapı; kilit mutasyon testi"
+  },
+  {
+   "at": "2026-11-28T09:18:59+00:00",
+   "level": "ok",
+   "msg": "[M.4] Transkripsiyon + OCR + Python lisans kontrolü → done — OCR ±500ms, onset 503ms, transkript; lisans kapısı CI'da; 278/278"
+  },
+  {
+   "at": "2026-11-28T09:18:59+00:00",
+   "level": "ok",
+   "msg": "[M.3] Sahne tespiti → [start_ms,end_ms) segmentleri → done — scdet: 1500/3500 → 1520/3520 ms (±1 kare)"
+  },
+  {
+   "at": "2026-11-28T09:18:59+00:00",
+   "level": "ok",
+   "msg": "[M.2] Sentetik ground-truth fixture (ffmpeg kesim/drawtext, say) → done — ffmpeg drawtext + say; kesim/yazı/konuşma zamanları bilinen fixture"
+  },
+  {
+   "at": "2026-11-28T09:18:59+00:00",
+   "level": "ok",
+   "msg": "[M.1] tesseract/whisper proje-yerel kurulum (pixi/uv, önbellek SSD) → done — pixi: ffmpeg 8.1.2, tesseract 5.5.4, whisper.cpp 1.9.3; ggml-small hash doğrulandı"
+  },
+  {
+   "at": "2026-11-28T09:11:33+00:00",
+   "level": "info",
+   "msg": "[M.1] tesseract/whisper proje-yerel kurulum (pixi/uv, önbellek SSD) → doing"
+  },
+  {
+   "at": "2026-11-28T09:11:33+00:00",
+   "level": "ok",
+   "msg": "[R.7] Regresyon testleri + RLS + restore drill yeniden; yeni kanıt klasörü → done — 270/270, restore oge_test 44.925 satır birebir"
+  },
+  {
+   "at": "2026-11-28T09:11:33+00:00",
+   "level": "ok",
+   "msg": "[R.5] #13 Idempotency-Key kalıcı yanıt + audit aynı transaction → done — kalıcı anahtar + tek transaction; eşzamanlı 6 istek → 1 etki"
+  },
+  {
+   "at": "2026-11-28T09:08:53+00:00",
+   "level": "info",
+   "msg": "[R.5] #13 Idempotency-Key kalıcı yanıt + audit aynı transaction → doing"
+  },
+  {
+   "at": "2026-11-28T09:08:53+00:00",
+   "level": "ok",
+   "msg": "[R.6] CAS: adapter doğrulanmış byte alır; onarım = karantina kopyası → done — adapter doğrulanmış Buffer alır; repair karantina kopyası"
+  },
+  {
+   "at": "2026-11-28T09:08:53+00:00",
+   "level": "ok",
+   "msg": "[R.4] #10 rate limit (scope FOR UPDATE), paid_partnership etiketi, rezervasyon bağı, caption↔claims → done — rate limit (kilit mutasyon testiyle kanıtlı), paid_partnership, rezervasyon bağı, caption↔claims (sözcüksel)"
+  },
+  {
+   "at": "2026-11-28T09:05:42+00:00",
+   "level": "info",
+   "msg": "[R.4] #10 rate limit (scope FOR UPDATE), paid_partnership etiketi, rezervasyon bağı, caption↔claims → doing"
+  },
+  {
+   "at": "2026-11-28T09:05:42+00:00",
+   "level": "ok",
+   "msg": "[R.3] #14b strict brand predicate + bütçe brand_id + limit değiştirme tetikleyicisi → done — scope_strict; bütçe brand_id + guard; #14b kısmi (üst hesaplar okunur)"
+  },
+  {
+   "at": "2026-11-28T09:05:42+00:00",
+   "level": "ok",
+   "msg": "[R.2] #9 bileşik tenant/brand FK + evidence_ids tetikleyicisi (NOT VALID→VALIDATE) → done — 26 bileşik FK validate edildi (eski veri temiz); evidence trigger"
+  },
+  {
+   "at": "2026-11-28T09:01:12+00:00",
+   "level": "info",
+   "msg": "[R.2] #9 bileşik tenant/brand FK + evidence_ids tetikleyicisi (NOT VALID→VALIDATE) → doing"
+  },
+  {
+   "at": "2026-11-27T23:20:08+00:00",
+   "level": "warn",
+   "msg": "Açık: bileşik FK, rate-limit/paid_partnership/rezervasyon bağı, idempotency replay, NULL-brand kapsamı"
+  },
+  {
+   "at": "2026-11-27T23:20:08+00:00",
+   "level": "ok",
+   "msg": "[T.6] Kanıt JSON + register güncelle + rapor → done — summary.json 245/245, register + review kaydı"
+  },
+  {
+   "at": "2026-11-27T23:20:08+00:00",
+   "level": "ok",
+   "msg": "[T.5] Bağımsız gözden geçirme (loki / heimdall) → done — 15 bulgu: 11 düzeltildi, 4 açık (P7 öncesi zorunlu)"
+  },
+  {
+   "at": "2026-11-27T23:15:50+00:00",
+   "level": "info",
+   "msg": "[T.5] Bağımsız gözden geçirme (loki / heimdall) → doing — inceleme: 1 kritik + 5 yüksek bulgu; düzeltiliyor"
+  },
+  {
+   "at": "2026-11-27T23:12:34+00:00",
+   "level": "info",
+   "msg": "[T.5] Bağımsız gözden geçirme (loki / heimdall) → doing — bağımsız adversarial inceleme sürüyor"
+  },
+  {
+   "at": "2026-11-27T23:12:29+00:00",
+   "level": "ok",
+   "msg": "Tam koşu 232/232 + CI OK (typecheck, secret scan, lisans)"
+  },
+  {
+   "at": "2026-11-27T23:10:54+00:00",
+   "level": "ok",
+   "msg": "[P1.12] Araştırma hattı: Apify sözleşmesi + video segment şeması → done — Apify sözleşmesi (11 test) + medya probe decode (4 test) + Chase Heaven planı"
+  },
+  {
+   "at": "2026-11-27T23:10:54+00:00",
+   "level": "ok",
+   "msg": "[P1.11] n8n WF01–WF13 JSON iskeletleri → done — WF01–WF13 JSON + örnek girdi; 14 test (secret yok, hata dalı)"
+  },
+  {
+   "at": "2026-11-27T23:08:09+00:00",
+   "level": "ok",
+   "msg": "[P1.10] REST v1 (loopback, scoped token) → done — REST v1: 4 uç, loopback, hash'li token, kapsam, katı şema; 11 test"
+  },
+  {
+   "at": "2026-11-27T23:07:00+00:00",
+   "level": "ok",
+   "msg": "[T.4] T19 kill -9 kurtarma + backup/restore → done — kill -9 2/2 + restore drill 7.711 satır birebir (ADR-013)"
+  },
+  {
+   "at": "2026-11-27T23:05:34+00:00",
+   "level": "ok",
+   "msg": "[T.1] §18.2 regresyon kaydı — 10 madde → done — §18.2 10/10 madde yeni kapıya karşı"
+  },
+  {
+   "at": "2026-11-27T23:05:34+00:00",
+   "level": "ok",
+   "msg": "[P1.8] Yayın kapısı: kanonik manifest + birleşik preflight → done — birleşik preflight 33 hata → doğru kodla; teslim + readback"
+  },
+  {
+   "at": "2026-11-27T23:05:34+00:00",
+   "level": "ok",
+   "msg": "[P1.7] Guardian: A0–A4, scope, epoch, STOP, imzalı onay → done — autonomy A0–A4, HMAC onay (sonlu TTL, sabit zaman), STOP + epoch"
+  },
+  {
+   "at": "2026-11-27T23:02:46+00:00",
+   "level": "ok",
+   "msg": "Toplam test: 139/139 (7+2 dosya)"
+  },
+  {
+   "at": "2026-11-27T23:02:46+00:00",
+   "level": "ok",
+   "msg": "[P1.5] Outbox / inbox + Shopify HMAC doğrulayıcı → done — Shopify HMAC (ham byte, sabit zaman) + yarış-güvenli inbox"
+  },
+  {
+   "at": "2026-11-27T23:02:46+00:00",
+   "level": "ok",
+   "msg": "[P1.6] Hiyerarşik atomik bütçe defteri → done — zincir kilidi kökten; 16+ bağlantı yarışı testli"
+  },
+  {
+   "at": "2026-11-27T23:02:46+00:00",
+   "level": "ok",
+   "msg": "[P1.9] Market/DST, coverage, geo, ledger, SSRF, redaction → done — market/DST/geo/coverage/ledger/baseline/SSRF/redaction; testli"
+  },
+  {
+   "at": "2026-11-27T21:25:38+00:00",
+   "level": "info",
+   "msg": "[T.4] T19 kill -9 kurtarma + backup/restore → doing — kill -9 2/2 geçti; backup/restore ölçümü kaldı"
+  },
+  {
+   "at": "2026-11-27T21:25:38+00:00",
+   "level": "ok",
+   "msg": "[T.2] T04 çapraz-tenant negatif testleri → done — RLS 23/23"
+  },
+  {
+   "at": "2026-11-27T21:25:38+00:00",
+   "level": "info",
+   "msg": "[P1.8] Yayın kapısı: kanonik manifest + birleşik preflight → doing — manifest.ts yazıldı; preflight + teslim kaldı"
+  },
+  {
+   "at": "2026-11-27T21:25:38+00:00",
+   "level": "info",
+   "msg": "[P1.7] Guardian: A0–A4, scope, epoch, STOP, imzalı onay → doing — autonomy/approval/stop yazıldı, test yok"
+  },
+  {
+   "at": "2026-11-27T21:25:38+00:00",
+   "level": "warn",
+   "msg": "[P1.5] Outbox / inbox + Shopify HMAC doğrulayıcı → blocked — alt ajan durduruldu; doğrulanmadı"
+  },
+  {
+   "at": "2026-11-27T21:25:38+00:00",
+   "level": "warn",
+   "msg": "[P1.6] Hiyerarşik atomik bütçe defteri → blocked — alt ajan durduruldu; doğrulanmadı"
+  },
+  {
+   "at": "2026-11-27T21:25:38+00:00",
+   "level": "warn",
+   "msg": "[P1.9] Market/DST, coverage, geo, ledger, SSRF, redaction → blocked — alt ajan kullanım limiti nedeniyle durduruldu; dosyalar doğrulanmadı"
+  },
+  {
+   "at": "2026-11-27T21:23:55+00:00",
+   "level": "ok",
+   "msg": "[P1.3] RLS: oge_owner / oge_app, FORCE RLS → done — 23/23 RLS testi oge_app rolüyle"
+  },
+  {
+   "at": "2026-11-27T21:23:55+00:00",
+   "level": "ok",
+   "msg": "[P1.4] Görev motoru: SKIP LOCKED, lease, fencing → done — 14/14 test: 16 worker yarışı, fencing, retry/DLQ, STOP, kill -9 (2 senaryo)"
+  },
+  {
+   "at": "2026-11-27T21:21:54+00:00",
+   "level": "info",
+   "msg": "[P1.5] Outbox / inbox + Shopify HMAC doğrulayıcı → doing — alt ajan: inbox + Shopify HMAC"
+  },
+  {
+   "at": "2026-11-27T21:21:54+00:00",
+   "level": "info",
+   "msg": "[P1.6] Hiyerarşik atomik bütçe defteri → doing — alt ajan: hiyerarşik bütçe (gerçek PG)"
+  },
+  {
+   "at": "2026-11-27T21:21:54+00:00",
+   "level": "info",
+   "msg": "[P1.9] Market/DST, coverage, geo, ledger, SSRF, redaction → doing — alt ajan: saf kütüphaneler + property testleri"
+  },
+  {
+   "at": "2026-11-27T21:21:53+00:00",
+   "level": "info",
+   "msg": "[P1.4] Görev motoru: SKIP LOCKED, lease, fencing → doing — kod hazır, testler yazılıyor"
+  },
+  {
+   "at": "2026-11-27T21:19:36+00:00",
+   "level": "info",
+   "msg": "[P1.3] RLS: oge_owner / oge_app, FORCE RLS → doing — 29/29 tenant tablo FORCE RLS; testler bekliyor"
+  },
+  {
+   "at": "2026-11-27T21:19:36+00:00",
+   "level": "ok",
+   "msg": "[P1.2] Migration runner + çekirdek şema (§3.1) → done — 0001_core: 30 tablo, checksum'lı runner, pre-apply pg_dump"
+  },
+  {
+   "at": "2026-11-27T21:19:36+00:00",
+   "level": "ok",
+   "msg": "[P1.1] pnpm/TypeScript monorepo + vitest/fast-check → done — pnpm 11, TS 5.9, vitest 5.1, fast-check 4.11, pg, fastify 5"
+  },
+  {
+   "at": "2026-11-27T21:15:35+00:00",
+   "level": "ok",
+   "msg": "[P0.11] Devlog + denetim bulguları → done — devlog + önceki denetimde 8 zayıflık"
+  },
+  {
+   "at": "2026-11-27T21:15:09+00:00",
+   "level": "ok",
+   "msg": "[P0.12] Toplu engelleyici listesi → done — B1–B6 docs/acceptance/blockers.md"
+  },
+  {
+   "at": "2026-11-27T21:15:09+00:00",
+   "level": "ok",
+   "msg": "[P0.10] Acceptance register T01–T20 → done — T01–T20; T13/T15 yalnız REFERENCE_TESTED (önceki sentetik)"
+  },
+  {
+   "at": "2026-11-27T21:14:44+00:00",
+   "level": "ok",
+   "msg": "[P0.9] ADR-001…011 → done — ADR-001…012 (009 pixi, 010 SSD, 011 py3.12, 012 n8n ertelendi)"
+  },
+  {
+   "at": "2026-11-27T21:14:44+00:00",
+   "level": "ok",
+   "msg": "[P0.8] CLAUDE.md tüzük → done — CLAUDE.md"
+  },
+  {
+   "at": "2026-11-27T21:14:03+00:00",
+   "level": "ok",
+   "msg": "[P0.7] git init + .gitignore → done — main branch, yalnız yerel; .gitignore secrets/daten/.pixi dışlar"
+  },
+  {
+   "at": "2026-11-27T21:13:47+00:00",
+   "level": "ok",
+   "msg": "[P0.6] Takip ekranı (localhost:55480) → done — http://127.0.0.1:55480 (yalnız loopback)"
+  },
+  {
+   "at": "2026-11-27T21:13:15+00:00",
+   "level": "warn",
+   "msg": "Winninghunter check_credits çağrısı 1 kredi düşürdü (credit_charged=true) — bir daha çağrılmayacak"
+  },
+  {
+   "at": "2026-11-27T21:13:15+00:00",
+   "level": "ok",
+   "msg": "Referans denetim yeniden koşusu: 9/9 exit 0, 28.502 + 2.048 = 30.550"
+  },
+  {
+   "at": "2026-11-27T21:13:15+00:00",
+   "level": "ok",
+   "msg": "PostgreSQL 17.12 + pgvector 0.8.1 SSD üzerinde çalışıyor"
+  }
+ ]
+}

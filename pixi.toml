@@ -1,0 +1,17 @@
+[workspace]
+name = "organic-growth-engine"
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+
+[dependencies]
+postgresql = "17.*"
+pgvector = "0.8.*"
+tesseract = "5.5.*"
+"whisper.cpp" = "1.9.*"
+ffmpeg = "8.*"
+
+[tasks]
+pg-init = "bash scripts/pg.sh init"
+pg-start = "bash scripts/pg.sh start"
+pg-stop = "bash scripts/pg.sh stop"
+pg-status = "bash scripts/pg.sh status"

@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oge.local/schemas/agent-result-manifest.v1.schema.json",
+  "title": "OGE agent bridge result manifest, version 1",
+  "description": "Written by the runner (never by the executing agent) after each attempt. File hashes are computed by the runner.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["manifest_version", "task_id", "brand", "task_type", "attempt", "status", "dry_run", "started_at", "finished_at", "executor", "output_dir", "files", "provider_jobs", "credits_spent", "qc", "logs", "errors", "summary"],
+  "properties": {
+    "manifest_version": { "const": "1" },
+    "task_id": { "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" },
+    "brand": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,62}$" },
+    "task_type": { "type": "string", "pattern": "^[a-z]+\\.[a-z_]{2,40}$" },
+    "attempt": { "type": "integer", "minimum": 1 },
+    "status": { "enum": ["done", "planned", "failed", "declined"] },
+    "dry_run": { "type": "boolean" },
+    "started_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$" },
+    "finished_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$" },
+    "executor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["agent", "cli_version", "exit_code", "timed_out", "sandbox", "network"],
+      "properties": {
+        "agent": { "enum": ["codex", "fake-codex", "claude", "human"] },
+        "cli_version": { "type": ["string", "null"], "maxLength": 200 },
+        "model": { "type": ["string", "null"], "maxLength": 200 },
+        "exit_code": { "type": ["integer", "null"] },
+        "timed_out": { "type": "boolean" },
+        "sandbox": { "enum": ["read-only", "workspace-write"] },
+        "network": { "type": "boolean" }
+      }
+    },
+    "output_dir": { "type": "string", "pattern": "^/Volumes/MENTIS SSD/[^\\u0000]+$" },
+    "files": {
+      "type": "array", "maxItems": 500,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "sha256", "bytes", "kind"],
+        "properties": {
+          "path": { "type": "string", "minLength": 1, "pattern": "^(?!/)(?!.*(^|/)\\.\\.(/|$)).+$", "description": "Relative to output_dir." },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "bytes": { "type": "integer", "minimum": 0 },
+          "kind": { "enum": ["image", "video", "audio", "json", "text", "other"] },
+          "description": { "type": "string", "maxLength": 1000 }
+        }
+      }
+    },
+    "provider_jobs": {
+      "type": "array", "maxItems": 200,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["provider", "job_id", "credits"],
+        "properties": {
+          "provider": { "type": "string", "pattern": "^[a-z0-9_-]{2,32}$" },
+          "job_id": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "model": { "type": ["string", "null"], "maxLength": 200 },
+          "credits": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "credits_spent": { "type": "number", "minimum": 0 },
+    "qc": {
+      "type": "array", "maxItems": 100,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["check_id", "passed"],
+        "properties": {
+          "check_id": { "type": "string", "pattern": "^[a-z0-9_-]{1,40}$" },
+          "passed": { "type": ["boolean", "null"] },
+          "note": { "type": "string", "maxLength": 2000 }
+        }
+      }
+    },
+    "logs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["events", "stderr", "last_message", "instructions"],
+      "properties": {
+        "events": { "type": "string" },
+        "stderr": { "type": "string" },
+        "last_message": { "type": "string" },
+        "instructions": { "type": "string" }
+      }
+    },
+    "errors": { "type": "array", "maxItems": 50, "items": { "type": "string", "maxLength": 4000 } },
+    "summary": { "type": "string", "maxLength": 8000 }
+  }
+}

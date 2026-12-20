@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oge.local/schemas/brand-context.v1.schema.json",
+  "title": "OGE shared brand context, version 1",
+  "description": "Pointers to the files both agents read for one brand. Lives in code/config/brands/<slug>.json; the brand project itself is never modified by the bridge.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "slug", "display_name", "project_root", "brief", "product_references", "prompt_library", "output_root", "budget"],
+  "properties": {
+    "schema_version": { "const": "1" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,62}$" },
+    "display_name": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "status": { "enum": ["active", "onboarding", "reference_only"] },
+    "project_root": { "type": "string", "pattern": "^/Volumes/MENTIS SSD/" },
+    "brief": { "type": "array", "items": { "type": "string", "pattern": "^/Volumes/MENTIS SSD/" } },
+    "research": { "type": "array", "items": { "type": "string", "pattern": "^/Volumes/MENTIS SSD/" } },
+    "product_references": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["catalogue", "photo_dir"],
+      "properties": {
+        "catalogue": { "type": ["string", "null"], "pattern": "^/Volumes/MENTIS SSD/" },
+        "photo_dir": { "type": ["string", "null"], "pattern": "^/Volumes/MENTIS SSD/" },
+        "note": { "type": "string" }
+      }
+    },
+    "prompt_library": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["templates_file", "template_id_regex"],
+      "properties": {
+        "templates_file": { "type": ["string", "null"], "pattern": "^/Volumes/MENTIS SSD/" },
+        "template_id_regex": { "type": "string", "minLength": 3, "description": "Multiline regex with one capture group: the template id, e.g. ^### ([A-Z][0-9]+) " },
+        "extra": { "type": "array", "items": { "type": "string", "pattern": "^/Volumes/MENTIS SSD/" } }
+      }
+    },
+    "output_root": { "type": "string", "pattern": "^/Volumes/MENTIS SSD/" },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["credit_unit", "suggested_daily_credit_cap"],
+      "properties": {
+        "credit_unit": { "type": "string" },
+        "suggested_daily_credit_cap": { "type": "number", "minimum": 0 },
+        "note": { "type": "string" }
+      }
+    },
+    "providers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["interface"],
+        "properties": { "interface": { "enum": ["cli", "http", "none"] }, "binary": { "type": "string" }, "note": { "type": "string" } }
+      }
+    },
+    "notes": { "type": "string" }
+  }
+}

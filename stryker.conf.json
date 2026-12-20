@@ -1,0 +1,57 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "testRunner": "vitest",
+  "vitest": {
+    "configFile": "vitest.mutation.config.ts",
+    "related": false
+  },
+  "mutate": [
+    "infrastructure/security/url-guard.ts",
+    "infrastructure/security/redact.ts",
+    "guardian/permissions/approval.ts",
+    "guardian/permissions/evidence-attest.ts",
+    "libraries/canonical/canonical-json.ts",
+    "engines/learning/experiments.ts",
+    "engines/global-market/schedule.ts",
+    "engines/global-market/geo.ts",
+    "engines/deep-research/coverage.ts"
+  ],
+  "reporters": [
+    "clear-text",
+    "json",
+    "progress"
+  ],
+  "jsonReporter": {
+    "fileName": "evidence/runs/2026-11-29-mutation/mutation.json"
+  },
+  "tempDirName": ".stryker-tmp",
+  "concurrency": 4,
+  "timeoutMS": 60000,
+  "thresholds": {
+    "high": 85,
+    "low": 70,
+    "break": null
+  },
+  "ignoreStatic": false,
+  "ignorePatterns": [
+    ".pixi",
+    "evidence",
+    "docs",
+    "workflows",
+    "ops",
+    ".stryker-tmp",
+    "reports",
+    "**/*.mp4",
+    "**/*.png",
+    "tests/e2e",
+    "tests/integration",
+    "apps",
+    "workers",
+    "integrations",
+    "scripts"
+  ],
+  "plugins": [
+    "@stryker-mutator/vitest-runner"
+  ],
+  "coverageAnalysis": "perTest"
+}

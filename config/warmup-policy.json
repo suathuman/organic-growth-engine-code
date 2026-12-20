@@ -1,0 +1,886 @@
+{
+  "schema": "oge.warmup_policy.v1",
+  "version": 1,
+  "note": "Governs ONLY what OGE publishes and watches account health (ADR-029). No likes/follows/comments/scrolling/view simulation, no fingerprint/location tricks (ADR-023, A4). Every value carries status = playbook evidence tag ([R] official page read, R-ö official snippet, REP press, HEURISTIC own rule, UNVERIFIED) and its source. UNVERIFIED/HEURISTIC limits still enforce because they only restrict.",
+  "platforms": {
+    "instagram": {
+      "quietDays": {
+        "value": 3,
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.1-2.2 (Gün 1-2 post yok, Gün 3 = ilk post; owner default 3 quiet days; no platform publishes a schedule)"
+      },
+      "ramp": {
+        "value": [
+          {
+            "fromDay": 4,
+            "toDay": 7,
+            "maxPostsPerDay": 1
+          },
+          {
+            "fromDay": 8,
+            "toDay": 14,
+            "maxPostsPerDay": 2
+          },
+          {
+            "fromDay": 15,
+            "toDay": 30,
+            "maxPostsPerDay": 3
+          }
+        ],
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 (days 3-7: 1 post/platform/day), §2.6 (days 8-14: 1-2/day, cap = 2), §2.6 row 14 (week 3: 2-3/day, cap = 3). Buffer data §2.6 is REP vendor data only. Day N = account age in days + 1 (age = floor(hours since account_registry.created_at / 24), same as planner warmupStage)."
+      },
+      "warmupEndsDay": {
+        "value": 30,
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §4 (first-30-days metric window); wp3 warmupStage treats age > 30 as warm"
+      },
+      "minSpacingMinutes": {
+        "value": 240,
+        "status": "HEURISTIC",
+        "source": "derived: AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §3.3 slots B 13:00 / C 19:00 are 6 h apart; wp3 research account-warmup-2026-12.md cadence gap 4 h (HEURISTIC)"
+      },
+      "windows": {
+        "value": [
+          {
+            "from": "08:00",
+            "to": "10:00"
+          },
+          {
+            "from": "13:00",
+            "to": "15:00"
+          },
+          {
+            "from": "19:00",
+            "to": "21:00"
+          },
+          {
+            "from": "21:00",
+            "to": "22:30"
+          }
+        ],
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §3.3 starting slots A 08:00 / B 13:00 / C 19:00 / D 21:00 CET (= 07/12/18/20 UTC winter), each widened to a 2 h window (D 1.5 h). Basis: Comscore UK heat map [REP]; no TikTok Europe data. Local wall time in the BRAND timezone (brands.timezone)."
+      },
+      "content": {
+        "forbidLinks": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.0 (no links in other people's comments), §2.2 (no sales language first 5 posts), §0.1 (health/sales profile elements cost recommendation eligibility [R-ö])"
+        },
+        "forbidCta": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 \"Ürün: ilk 5 postta ürün yok; satış dili yok\""
+        },
+        "forbidBioLinkCta": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §1.5 / §2.2 (no sales framing during warm-up); the manifest has no bio field, so this is a caption phrase check"
+        },
+        "forbidHealthClaims": {
+          "value": true,
+          "status": "R",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §0.5 (TikTok: harmful health misinformation FYF-ineligible [R]; YouTube harmful alternatives [R]; Instagram miracle-cure claims not recommended [R])"
+        },
+        "maxHashtags": {
+          "value": 5,
+          "status": "REP",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 \"IG sınır 5 [REP]\""
+        },
+        "ctaPhrases": {
+          "value": [
+            "buy now",
+            "shop now",
+            "order now",
+            "order today",
+            "get yours",
+            "get it now",
+            "add to cart",
+            "use code",
+            "promo code",
+            "discount code",
+            "limited offer",
+            "limited time",
+            "free shipping",
+            "percent off",
+            "sale ends",
+            "dm me to order",
+            "dm to order",
+            "tap the link",
+            "click the link",
+            "swipe up",
+            "money back",
+            "kaufen",
+            "jetzt bestellen",
+            "jetzt kaufen",
+            "rabatt",
+            "gutschein",
+            "angebot",
+            "acheter",
+            "commander",
+            "code promo",
+            "reduction",
+            "comprar",
+            "descuento",
+            "oferta",
+            "acquista",
+            "ordina",
+            "sconto",
+            "offerta",
+            "satin al",
+            "indirim",
+            "siparis",
+            "kampanya",
+            "kopen",
+            "bestel nu",
+            "korting",
+            "kup teraz",
+            "rabat"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list (en/de/fr/es/it/tr/nl/pl), derived from the playbook categories; extend per brand"
+        },
+        "bioLinkPhrases": {
+          "value": [
+            "link in bio",
+            "link in my bio",
+            "link in profile",
+            "bio link",
+            "link in der bio",
+            "link im profil",
+            "lien en bio",
+            "lien dans la bio",
+            "enlace en la bio",
+            "enlace en mi bio",
+            "link in biografia",
+            "linkje in bio",
+            "link w bio",
+            "biyografideki link",
+            "profilimdeki link"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list"
+        },
+        "healthClaimPhrases": {
+          "value": [
+            "cure",
+            "cures",
+            "regrow",
+            "regrows",
+            "regrowth",
+            "stop hair loss",
+            "stops hair loss",
+            "reverse hair loss",
+            "hair loss cure",
+            "guaranteed",
+            "guarantee",
+            "clinically proven",
+            "proven to",
+            "blocks dht",
+            "block dht",
+            "dht blocker",
+            "miracle",
+            "permanent solution",
+            "heilt",
+            "heilung",
+            "garantiert",
+            "klinisch bewiesen",
+            "haarausfall stoppen",
+            "gueri",
+            "garanti",
+            "cliniquement prouve",
+            "stopper la chute",
+            "garantizado",
+            "clinicamente probado",
+            "detener la caida",
+            "garantito",
+            "clinicamente provato",
+            "tedavi",
+            "kesin sonuc",
+            "dokulmeyi durdur"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list, categories from AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §0.5 / §2.0 (\"cure / regrow / stop hair loss / guaranteed / clinically proven\")"
+        }
+      }
+    },
+    "tiktok": {
+      "quietDays": {
+        "value": 3,
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.1-2.2 (Gün 1-2 post yok, Gün 3 = ilk post; owner default 3 quiet days; no platform publishes a schedule)"
+      },
+      "ramp": {
+        "value": [
+          {
+            "fromDay": 4,
+            "toDay": 7,
+            "maxPostsPerDay": 1
+          },
+          {
+            "fromDay": 8,
+            "toDay": 14,
+            "maxPostsPerDay": 2
+          },
+          {
+            "fromDay": 15,
+            "toDay": 30,
+            "maxPostsPerDay": 3
+          }
+        ],
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 (days 3-7: 1 post/platform/day), §2.6 (days 8-14: 1-2/day, cap = 2), §2.6 row 14 (week 3: 2-3/day, cap = 3). Buffer data §2.6 is REP vendor data only. Day N = account age in days + 1 (age = floor(hours since account_registry.created_at / 24), same as planner warmupStage)."
+      },
+      "warmupEndsDay": {
+        "value": 30,
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §4 (first-30-days metric window); wp3 warmupStage treats age > 30 as warm"
+      },
+      "minSpacingMinutes": {
+        "value": 240,
+        "status": "HEURISTIC",
+        "source": "derived: AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §3.3 slots B 13:00 / C 19:00 are 6 h apart; wp3 research account-warmup-2026-12.md cadence gap 4 h (HEURISTIC)"
+      },
+      "windows": {
+        "value": [
+          {
+            "from": "08:00",
+            "to": "10:00"
+          },
+          {
+            "from": "13:00",
+            "to": "15:00"
+          },
+          {
+            "from": "19:00",
+            "to": "21:00"
+          },
+          {
+            "from": "21:00",
+            "to": "22:30"
+          }
+        ],
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §3.3 starting slots A 08:00 / B 13:00 / C 19:00 / D 21:00 CET (= 07/12/18/20 UTC winter), each widened to a 2 h window (D 1.5 h). Basis: Comscore UK heat map [REP]; no TikTok Europe data. Local wall time in the BRAND timezone (brands.timezone)."
+      },
+      "content": {
+        "forbidLinks": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.0 (no links in other people's comments), §2.2 (no sales language first 5 posts), §0.1 (health/sales profile elements cost recommendation eligibility [R-ö])"
+        },
+        "forbidCta": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 \"Ürün: ilk 5 postta ürün yok; satış dili yok\""
+        },
+        "forbidBioLinkCta": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §1.5 / §2.2 (no sales framing during warm-up); the manifest has no bio field, so this is a caption phrase check"
+        },
+        "forbidHealthClaims": {
+          "value": true,
+          "status": "R",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §0.5 (TikTok: harmful health misinformation FYF-ineligible [R]; YouTube harmful alternatives [R]; Instagram miracle-cure claims not recommended [R])"
+        },
+        "maxHashtags": {
+          "value": 5,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 \"en fazla 3-5 hashtag\""
+        },
+        "ctaPhrases": {
+          "value": [
+            "buy now",
+            "shop now",
+            "order now",
+            "order today",
+            "get yours",
+            "get it now",
+            "add to cart",
+            "use code",
+            "promo code",
+            "discount code",
+            "limited offer",
+            "limited time",
+            "free shipping",
+            "percent off",
+            "sale ends",
+            "dm me to order",
+            "dm to order",
+            "tap the link",
+            "click the link",
+            "swipe up",
+            "money back",
+            "kaufen",
+            "jetzt bestellen",
+            "jetzt kaufen",
+            "rabatt",
+            "gutschein",
+            "angebot",
+            "acheter",
+            "commander",
+            "code promo",
+            "reduction",
+            "comprar",
+            "descuento",
+            "oferta",
+            "acquista",
+            "ordina",
+            "sconto",
+            "offerta",
+            "satin al",
+            "indirim",
+            "siparis",
+            "kampanya",
+            "kopen",
+            "bestel nu",
+            "korting",
+            "kup teraz",
+            "rabat"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list (en/de/fr/es/it/tr/nl/pl), derived from the playbook categories; extend per brand"
+        },
+        "bioLinkPhrases": {
+          "value": [
+            "link in bio",
+            "link in my bio",
+            "link in profile",
+            "bio link",
+            "link in der bio",
+            "link im profil",
+            "lien en bio",
+            "lien dans la bio",
+            "enlace en la bio",
+            "enlace en mi bio",
+            "link in biografia",
+            "linkje in bio",
+            "link w bio",
+            "biyografideki link",
+            "profilimdeki link"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list"
+        },
+        "healthClaimPhrases": {
+          "value": [
+            "cure",
+            "cures",
+            "regrow",
+            "regrows",
+            "regrowth",
+            "stop hair loss",
+            "stops hair loss",
+            "reverse hair loss",
+            "hair loss cure",
+            "guaranteed",
+            "guarantee",
+            "clinically proven",
+            "proven to",
+            "blocks dht",
+            "block dht",
+            "dht blocker",
+            "miracle",
+            "permanent solution",
+            "heilt",
+            "heilung",
+            "garantiert",
+            "klinisch bewiesen",
+            "haarausfall stoppen",
+            "gueri",
+            "garanti",
+            "cliniquement prouve",
+            "stopper la chute",
+            "garantizado",
+            "clinicamente probado",
+            "detener la caida",
+            "garantito",
+            "clinicamente provato",
+            "tedavi",
+            "kesin sonuc",
+            "dokulmeyi durdur"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list, categories from AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §0.5 / §2.0 (\"cure / regrow / stop hair loss / guaranteed / clinically proven\")"
+        }
+      }
+    },
+    "youtube": {
+      "quietDays": {
+        "value": 3,
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.1-2.2 (Gün 1-2 post yok, Gün 3 = ilk post; owner default 3 quiet days; no platform publishes a schedule)"
+      },
+      "ramp": {
+        "value": [
+          {
+            "fromDay": 4,
+            "toDay": 7,
+            "maxPostsPerDay": 1
+          },
+          {
+            "fromDay": 8,
+            "toDay": 14,
+            "maxPostsPerDay": 2
+          },
+          {
+            "fromDay": 15,
+            "toDay": 30,
+            "maxPostsPerDay": 3
+          }
+        ],
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 (days 3-7: 1 post/platform/day), §2.6 (days 8-14: 1-2/day, cap = 2), §2.6 row 14 (week 3: 2-3/day, cap = 3). Buffer data §2.6 is REP vendor data only. Day N = account age in days + 1 (age = floor(hours since account_registry.created_at / 24), same as planner warmupStage)."
+      },
+      "warmupEndsDay": {
+        "value": 30,
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §4 (first-30-days metric window); wp3 warmupStage treats age > 30 as warm"
+      },
+      "minSpacingMinutes": {
+        "value": 240,
+        "status": "HEURISTIC",
+        "source": "derived: AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §3.3 slots B 13:00 / C 19:00 are 6 h apart; wp3 research account-warmup-2026-12.md cadence gap 4 h (HEURISTIC)"
+      },
+      "windows": {
+        "value": [
+          {
+            "from": "08:00",
+            "to": "10:00"
+          },
+          {
+            "from": "13:00",
+            "to": "15:00"
+          },
+          {
+            "from": "19:00",
+            "to": "21:00"
+          },
+          {
+            "from": "21:00",
+            "to": "22:30"
+          }
+        ],
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §3.3 starting slots A 08:00 / B 13:00 / C 19:00 / D 21:00 CET (= 07/12/18/20 UTC winter), each widened to a 2 h window (D 1.5 h). Basis: Comscore UK heat map [REP]; no TikTok Europe data. Local wall time in the BRAND timezone (brands.timezone)."
+      },
+      "content": {
+        "forbidLinks": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.0 (no links in other people's comments), §2.2 (no sales language first 5 posts), §0.1 (health/sales profile elements cost recommendation eligibility [R-ö])"
+        },
+        "forbidCta": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 \"Ürün: ilk 5 postta ürün yok; satış dili yok\""
+        },
+        "forbidBioLinkCta": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §1.5 / §2.2 (no sales framing during warm-up); the manifest has no bio field, so this is a caption phrase check"
+        },
+        "forbidHealthClaims": {
+          "value": true,
+          "status": "R",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §0.5 (TikTok: harmful health misinformation FYF-ineligible [R]; YouTube harmful alternatives [R]; Instagram miracle-cure claims not recommended [R])"
+        },
+        "maxHashtags": {
+          "value": 5,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 \"en fazla 3-5 hashtag\""
+        },
+        "ctaPhrases": {
+          "value": [
+            "buy now",
+            "shop now",
+            "order now",
+            "order today",
+            "get yours",
+            "get it now",
+            "add to cart",
+            "use code",
+            "promo code",
+            "discount code",
+            "limited offer",
+            "limited time",
+            "free shipping",
+            "percent off",
+            "sale ends",
+            "dm me to order",
+            "dm to order",
+            "tap the link",
+            "click the link",
+            "swipe up",
+            "money back",
+            "kaufen",
+            "jetzt bestellen",
+            "jetzt kaufen",
+            "rabatt",
+            "gutschein",
+            "angebot",
+            "acheter",
+            "commander",
+            "code promo",
+            "reduction",
+            "comprar",
+            "descuento",
+            "oferta",
+            "acquista",
+            "ordina",
+            "sconto",
+            "offerta",
+            "satin al",
+            "indirim",
+            "siparis",
+            "kampanya",
+            "kopen",
+            "bestel nu",
+            "korting",
+            "kup teraz",
+            "rabat"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list (en/de/fr/es/it/tr/nl/pl), derived from the playbook categories; extend per brand"
+        },
+        "bioLinkPhrases": {
+          "value": [
+            "link in bio",
+            "link in my bio",
+            "link in profile",
+            "bio link",
+            "link in der bio",
+            "link im profil",
+            "lien en bio",
+            "lien dans la bio",
+            "enlace en la bio",
+            "enlace en mi bio",
+            "link in biografia",
+            "linkje in bio",
+            "link w bio",
+            "biyografideki link",
+            "profilimdeki link"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list"
+        },
+        "healthClaimPhrases": {
+          "value": [
+            "cure",
+            "cures",
+            "regrow",
+            "regrows",
+            "regrowth",
+            "stop hair loss",
+            "stops hair loss",
+            "reverse hair loss",
+            "hair loss cure",
+            "guaranteed",
+            "guarantee",
+            "clinically proven",
+            "proven to",
+            "blocks dht",
+            "block dht",
+            "dht blocker",
+            "miracle",
+            "permanent solution",
+            "heilt",
+            "heilung",
+            "garantiert",
+            "klinisch bewiesen",
+            "haarausfall stoppen",
+            "gueri",
+            "garanti",
+            "cliniquement prouve",
+            "stopper la chute",
+            "garantizado",
+            "clinicamente probado",
+            "detener la caida",
+            "garantito",
+            "clinicamente provato",
+            "tedavi",
+            "kesin sonuc",
+            "dokulmeyi durdur"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list, categories from AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §0.5 / §2.0 (\"cure / regrow / stop hair loss / guaranteed / clinically proven\")"
+        }
+      }
+    },
+    "facebook": {
+      "quietDays": {
+        "value": 3,
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.1-2.2 (Gün 1-2 post yok, Gün 3 = ilk post; owner default 3 quiet days; no platform publishes a schedule)"
+      },
+      "ramp": {
+        "value": [
+          {
+            "fromDay": 4,
+            "toDay": 7,
+            "maxPostsPerDay": 1
+          },
+          {
+            "fromDay": 8,
+            "toDay": 14,
+            "maxPostsPerDay": 2
+          },
+          {
+            "fromDay": 15,
+            "toDay": 30,
+            "maxPostsPerDay": 3
+          }
+        ],
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 (days 3-7: 1 post/platform/day), §2.6 (days 8-14: 1-2/day, cap = 2), §2.6 row 14 (week 3: 2-3/day, cap = 3). Buffer data §2.6 is REP vendor data only. Day N = account age in days + 1 (age = floor(hours since account_registry.created_at / 24), same as planner warmupStage)."
+      },
+      "warmupEndsDay": {
+        "value": 30,
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §4 (first-30-days metric window); wp3 warmupStage treats age > 30 as warm"
+      },
+      "minSpacingMinutes": {
+        "value": 240,
+        "status": "HEURISTIC",
+        "source": "derived: AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §3.3 slots B 13:00 / C 19:00 are 6 h apart; wp3 research account-warmup-2026-12.md cadence gap 4 h (HEURISTIC)"
+      },
+      "windows": {
+        "value": [
+          {
+            "from": "08:00",
+            "to": "10:00"
+          },
+          {
+            "from": "13:00",
+            "to": "15:00"
+          },
+          {
+            "from": "19:00",
+            "to": "21:00"
+          },
+          {
+            "from": "21:00",
+            "to": "22:30"
+          }
+        ],
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §3.3 starting slots A 08:00 / B 13:00 / C 19:00 / D 21:00 CET (= 07/12/18/20 UTC winter), each widened to a 2 h window (D 1.5 h). Basis: Comscore UK heat map [REP]; no TikTok Europe data. Local wall time in the BRAND timezone (brands.timezone)."
+      },
+      "content": {
+        "forbidLinks": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.0 (no links in other people's comments), §2.2 (no sales language first 5 posts), §0.1 (health/sales profile elements cost recommendation eligibility [R-ö])"
+        },
+        "forbidCta": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 \"Ürün: ilk 5 postta ürün yok; satış dili yok\""
+        },
+        "forbidBioLinkCta": {
+          "value": true,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §1.5 / §2.2 (no sales framing during warm-up); the manifest has no bio field, so this is a caption phrase check"
+        },
+        "forbidHealthClaims": {
+          "value": true,
+          "status": "R",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §0.5 (TikTok: harmful health misinformation FYF-ineligible [R]; YouTube harmful alternatives [R]; Instagram miracle-cure claims not recommended [R])"
+        },
+        "maxHashtags": {
+          "value": 5,
+          "status": "HEURISTIC",
+          "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §2.2 \"en fazla 3-5 hashtag\"; Facebook has no own warm-up section (page still being created)"
+        },
+        "ctaPhrases": {
+          "value": [
+            "buy now",
+            "shop now",
+            "order now",
+            "order today",
+            "get yours",
+            "get it now",
+            "add to cart",
+            "use code",
+            "promo code",
+            "discount code",
+            "limited offer",
+            "limited time",
+            "free shipping",
+            "percent off",
+            "sale ends",
+            "dm me to order",
+            "dm to order",
+            "tap the link",
+            "click the link",
+            "swipe up",
+            "money back",
+            "kaufen",
+            "jetzt bestellen",
+            "jetzt kaufen",
+            "rabatt",
+            "gutschein",
+            "angebot",
+            "acheter",
+            "commander",
+            "code promo",
+            "reduction",
+            "comprar",
+            "descuento",
+            "oferta",
+            "acquista",
+            "ordina",
+            "sconto",
+            "offerta",
+            "satin al",
+            "indirim",
+            "siparis",
+            "kampanya",
+            "kopen",
+            "bestel nu",
+            "korting",
+            "kup teraz",
+            "rabat"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list (en/de/fr/es/it/tr/nl/pl), derived from the playbook categories; extend per brand"
+        },
+        "bioLinkPhrases": {
+          "value": [
+            "link in bio",
+            "link in my bio",
+            "link in profile",
+            "bio link",
+            "link in der bio",
+            "link im profil",
+            "lien en bio",
+            "lien dans la bio",
+            "enlace en la bio",
+            "enlace en mi bio",
+            "link in biografia",
+            "linkje in bio",
+            "link w bio",
+            "biyografideki link",
+            "profilimdeki link"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list"
+        },
+        "healthClaimPhrases": {
+          "value": [
+            "cure",
+            "cures",
+            "regrow",
+            "regrows",
+            "regrowth",
+            "stop hair loss",
+            "stops hair loss",
+            "reverse hair loss",
+            "hair loss cure",
+            "guaranteed",
+            "guarantee",
+            "clinically proven",
+            "proven to",
+            "blocks dht",
+            "block dht",
+            "dht blocker",
+            "miracle",
+            "permanent solution",
+            "heilt",
+            "heilung",
+            "garantiert",
+            "klinisch bewiesen",
+            "haarausfall stoppen",
+            "gueri",
+            "garanti",
+            "cliniquement prouve",
+            "stopper la chute",
+            "garantizado",
+            "clinicamente probado",
+            "detener la caida",
+            "garantito",
+            "clinicamente provato",
+            "tedavi",
+            "kesin sonuc",
+            "dokulmeyi durdur"
+          ],
+          "status": "UNVERIFIED",
+          "source": "own phrase list, categories from AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §0.5 / §2.0 (\"cure / regrow / stop hair loss / guaranteed / clinically proven\")"
+        }
+      }
+    }
+  },
+  "slowdown": {
+    "cadenceFactor": {
+      "value": 0.5,
+      "status": "HEURISTIC",
+      "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §4.3 item 5 (\"takip/beğeni/yorum aktivitesini %50 azaltın\"), applied here to OUR post cadence per level"
+    },
+    "extendDays": {
+      "value": 3,
+      "status": "UNVERIFIED",
+      "source": "own rule: each level moves the policy phase back 3 days (never into the quiet days)"
+    },
+    "maxLevel": {
+      "value": 3,
+      "status": "UNVERIFIED",
+      "source": "own bound so a slow-down can never become permanent"
+    },
+    "cooldownHours": {
+      "value": 72,
+      "status": "UNVERIFIED",
+      "source": "own rule on a detected restriction signal; AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §4.3 item 5 asks for 3-5 clean posts while an appeal runs"
+    },
+    "minHoursBetween": {
+      "value": 72,
+      "status": "UNVERIFIED",
+      "source": "own rule: one tightening per window, makes the watch idempotent"
+    }
+  },
+  "health": {
+    "views": {
+      "minBaselinePosts": {
+        "value": 5,
+        "status": "UNVERIFIED",
+        "source": "own rule: median needs >= 5 mature posts"
+      },
+      "consecutive": {
+        "value": 3,
+        "status": "HEURISTIC",
+        "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §4.2 \"3+ ardışık özgün postta\""
+      },
+      "ratio": {
+        "value": 0.25,
+        "status": "UNVERIFIED",
+        "source": "own rule: each of the last 3 posts below 25% of the account's own median"
+      },
+      "maturityHours": {
+        "value": 48,
+        "status": "HEURISTIC",
+        "source": "same fixed-age bucket the planner uses (views @age=48h)"
+      }
+    },
+    "forYouShareMin": {
+      "value": 0.2,
+      "status": "HEURISTIC",
+      "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §4.2 TikTok For You share < 20% on 3+ consecutive posts. Not collected today -> reported as not_evaluable"
+    },
+    "nonFollowerReachShareMin": {
+      "value": 0.3,
+      "status": "HEURISTIC",
+      "source": "AVRUPA_ISINMA_PLAYBOOK_2026-12-03.md §4.2 IG non-follower reach < 30%. Not collected today -> not_evaluable. Alone it is only a warning (Account Status is not API-readable)"
+    },
+    "publishErrors7dMax": {
+      "value": 3,
+      "status": "UNVERIFIED",
+      "source": "own rule: rejected / unclear publications in 7 days"
+    },
+    "restrictionLookbackDays": {
+      "value": 14,
+      "status": "HEURISTIC",
+      "source": "same 14-day window as the Command Wall restriction count (ADR-023)"
+    }
+  }
+}
